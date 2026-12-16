@@ -142,14 +142,14 @@ def main():
         for m in alle:
             if "_auszug" in m and not m.get("text"):
                 je.setdefault(m["thema"], []).append(m)
-        grenz = NEU_JE_TAG if vorher else NEU_ERSTMALS
+        grenz = NEU_JE_TAG if len(vorher) > 20 else NEU_ERSTMALS
         wahl = [l[i] for i in range(60) for l in je.values() if i < len(l)][:int(grenz * 1.5)]
         with ThreadPoolExecutor(8) as ex:
             for m, t in zip(wahl, ex.map(artikel, wahl)):
                 m["_text"] = t if len(t) > 350 else ""
         wahl = [m for m in wahl if m["_text"]][:grenz]
-        pakete = [wahl[i:i + 6] for i in range(0, len(wahl), 6)]
-        with ThreadPoolExecutor(3) as ex:
+        pakete = [wahl[i:i + 3] for i in range(0, len(wahl), 3)]
+        with ThreadPoolExecutor(5) as ex:
             n = sum(ex.map(lambda p: kurzinfos(p, a["hl"]), pakete))
         print(a["datei"], "Kurzinfos neu", n, "von", len(wahl), "| vorhanden", len(vorher), flush=True)
         json.dump({"aktualisiert": jetzt.isoformat(), "meldungen": [{k: v for k, v in m.items() if k[0] != "_"} for m in alle]}, open(ziel, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
