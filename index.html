@@ -108,7 +108,7 @@ form{display:grid;grid-template-columns:1fr 1fr;gap:14px 20px}form label{font-we
 <div class="chips" id="rreg"></div><div class="key"><span><i class="b"></i>in Betrieb</span><span><i></i>im Bau, Wert beim Vollausbau</span><span><i class="g"></i>geplant</span></div><div class="bars" id="rl"></div><p class="sm mut" style="margin-top:14px">Antippen öffnet den Standort auf der Karte. Deutschland kommt 2026 auf rund 670 MW für KI und Hochleistungsrechnen, sagt der Bitkom (<a href="https://www.christos.studio/ki-rechenzentren-deutschland/" target="_blank" rel="noopener">Quelle</a>). Europas größte angekündigte KI-Standorte ergeben zusammen 7,2 GW (<a href="https://stackpath.ie/europe/ai-compute" target="_blank" rel="noopener">Quelle</a>).</p></section></div>
 
 <style>.lan article{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.7fr);gap:10px 48px;padding:30px 0;border-top:1px solid var(--line)}.lan .k{color:var(--link);font-weight:700}.lan h3{font-size:clamp(24px,3vw,32px)}.lan p{margin:0 0 12px;max-width:66ch}@media(max-width:760px){.lan article{grid-template-columns:minmax(0,1fr)}}</style>
-<div data-v="laender"><section><h2>Kurz berichtet aus fünf Ländern</h2><p class="lead">Wie KI dort Arbeit, Verwaltung und Wirtschaft verändert.</p><div class="lan" id="lal"></div></section></div>
+<div data-v="laender"><section><h2>Kurz berichtet aus sechs Ländern</h2><p class="lead">Wie KI dort Arbeit, Verwaltung und Wirtschaft verändert.</p><div class="lan" id="lal"></div></section></div>
 
 <style>
 table{width:100%;border-collapse:collapse}th,td{text-align:left;vertical-align:top;padding:13px 12px 13px 0;border-top:1px solid var(--line)}thead th{border:0;font-size:14px;color:var(--mut)}td b{font-size:18px}
@@ -158,12 +158,13 @@ table{width:100%;border-collapse:collapse}th,td{text-align:left;vertical-align:t
 const $=i=>document.getElementById(i),e=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';'),uniq=a=>[...new Set(a)];
 const ext=(u,t,r='')=>`<a href="${u}" target="_blank" rel="noopener ${r}">${t}</a>`,src=q=>`<span class="sm mut">Quelle: ${ext(q[1],e(q[0]))}</span>`;
 const chips=(id,list,fn,on=0)=>{const b=$(id);b.innerHTML=list.map((x,i)=>`<button type="button" aria-pressed="${i==on}">${x}</button>`).join('');b.onclick=ev=>{const t=ev.target.closest('button');if(!t)return;for(const c of b.children)c.setAttribute('aria-pressed',c===t);fn(t.textContent.trim())}};
-const REG={Welt:[[-35,-125],[68,150]],Deutschland:[[47.3,5.8],[55,15.1]],Europa:[[36,-10],[70,30]],USA:[[25,-124],[48,-68]],China:[[19,98],[45,126]],Japan:[[31,129],[45,146]],Indien:[[7,67],[33,92]],Golf:[[15,40],[32,58]]};
+const H='Deutschland',EU=['Europa','Deutschland','Österreich'],inR=(k,r)=>k.r==r||(r==EU[0]&&EU.includes(k.r)),home=a=>[...a].sort((x,y)=>inR(y,H)-inR(x,H));
+const REG={Welt:[[-35,-125],[68,150]],Deutschland:[[47.3,5.8],[55,15.1]],Österreich:[[46.3,9.5],[49.1,17.2]],Europa:[[36,-10],[70,30]],USA:[[25,-124],[48,-68]],China:[[19,98],[45,126]],Japan:[[31,129],[45,146]],Indien:[[7,67],[33,92]],Golf:[[15,40],[32,58]]};
 const FARB={Hersteller:'#ff6a3d',Erfahrungen:'#0b8f87','Läden':'#d4a106',Fahren:'#2f6bff',Rechenzentren:'#7b3fe4'};
 // Karte
-let map,gr,ea='Alle',re='Deutschland',ms=[];
+let map,gr,ea='Alle',re=H,ms=[];
 const pop=k=>`${k.b?`<img src="bilder/${k.b}" alt="">`:''}<div><b>${e(k.n)}</b><br><span class="sm mut">${e(k.o)}</span><p>${k.mw?`<b>${k.mw.toLocaleString('de')} MW</b>, ${k.st}. `:k.st?`<b>${k.st}</b>. `:''}${e(k.t)}</p>${src(k.q)}</div>`;
-const sicht=()=>KARTE.filter(k=>(ea=='Alle'||k.e==ea)&&(re=='Welt'||k.r==re||(re=='Europa'&&k.r=='Deutschland')));
+const sicht=()=>KARTE.filter(k=>(ea=='Alle'||k.e==ea)&&(re=='Welt'||inR(k,re)));
 const liste=()=>{const s=sicht();$('mz').textContent=s.length?s.length+(s.length==1?' Ort':' Orte'):'Hier haben wir noch keinen Eintrag.';$('ml').innerHTML=s.map(k=>`<button type="button" data-i="${KARTE.indexOf(k)}"><b><i class="dot" style="background:${FARB[k.e]}"></i>${e(k.n)}</b><span class="sm mut">${e(k.o)}${k.mw?' · '+k.mw.toLocaleString('de')+' MW':''}</span></button>`).join('')};
 function karte(fit=1){if(!map){if(!window.L){$('map').textContent='Die Karte konnte nicht geladen werden. Die Liste darunter funktioniert trotzdem.';return liste()}
 map=L.map('map',{attributionControl:false,minZoom:1,maxZoom:9,zoomSnap:.25,worldCopyJump:true});map.fitBounds(REG.Welt);
@@ -174,7 +175,7 @@ const zeig=k=>{const x=ms.find(m=>m[0]===k);if(!x)return;$('map').scrollIntoView
 $('ml').onclick=ev=>{const b=ev.target.closest('button');if(b&&map)zeig(KARTE[b.dataset.i])};
 const dot=x=>FARB[x]?`<i class="dot" style="background:${FARB[x]}"></i>${x}`:x,EB=['Alle',...Object.keys(FARB)];
 const setA=x=>{ea=x;chips('mart',EB.map(dot),y=>{ea=y;karte(0)},EB.indexOf(x))};setA('Alle');
-const setR=x=>{re=x;chips('mreg',Object.keys(REG),y=>{re=y;karte()},Object.keys(REG).indexOf(x))};setR('Deutschland');
+const setR=x=>{re=x;chips('mreg',Object.keys(REG),y=>{re=y;karte()},Object.keys(REG).indexOf(x))};setR(H);
 // Ansichten
 const vs=[...document.querySelectorAll('[data-v]')];
 const zeigV=()=>{let h=location.hash.slice(1);if(!vs.some(v=>v.dataset.v==h))h='start';vs.forEach(v=>v.hidden=v.dataset.v!=h);for(const a of $('menu').children){const on=a.hash=='#'+h;on?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current');if(on)$('menu').scrollLeft=a.offsetLeft-$('menu').offsetLeft-60}
@@ -184,21 +185,21 @@ const li=a=>a.map(x=>`<li>${e(x)}</li>`).join('');
 const dev=a=>$('dl').innerHTML=GERAETE.filter(g=>a=='Alle'||g.a==a).map(g=>`<article class="card">${g.b?`<figure class="ph"><img src="bilder/${g.b}" alt="${e(g.n)}" loading="lazy"><figcaption>${g.bl||'Computerbild'}</figcaption></figure>`:`<div class="ph no">${e(g.n)}</div>`}<div class="in"><div><h3>${g.n}</h3><p class="sm mut">${g.t}</p><p class="pr">${g.pr}</p></div><div class="pm"><div><h4>Klappt</h4><ul>${li(g.p)}</ul></div><div><h4>Klappt nicht</h4><ul>${li(g.m)}</ul></div></div><p class="ver">${g.v}</p><div class="ft"><span class="mut">Quellen: ${g.q.map(q=>ext(q[1],q[0])).join(', ')}</span>${ext(g.u,'Zum Hersteller').replace('<a ','<a class="btn pri" ')}</div></div></article>`).join('');
 chips('dart',['Alle',...uniq(GERAETE.map(g=>g.a))],dev);dev('Alle');$('gl').innerHTML=GERAETE.map(g=>`<option value="${g.n}">`).join('');
 // Erfahrungen, Läden
-const erf=l=>$('el').innerHTML=KARTE.filter(k=>k.e=='Erfahrungen'&&(l=='Alle Länder'||k.r==l)).map(k=>`<article><h3>${e(k.n)}</h3><span class="sm"><b>${e(k.o)}</b></span><p>${e(k.t)}</p>${src(k.q)}</article>`).join('');
-chips('eland',['Alle Länder',...uniq(KARTE.filter(k=>k.e=='Erfahrungen').map(k=>k.r))],erf,1);erf('Deutschland');
+const erf=l=>$('el').innerHTML=KARTE.filter(k=>k.e=='Erfahrungen'&&(l=='Alle Länder'||inR(k,l))).map(k=>`<article><h3>${e(k.n)}</h3><span class="sm"><b>${e(k.o)}</b></span><p>${e(k.t)}</p>${src(k.q)}</article>`).join('');
+chips('eland',['Alle Länder',...uniq([H,...KARTE.filter(k=>k.e=='Erfahrungen').map(k=>k.r)])],erf,1);erf(H);
 $('sl').innerHTML=KARTE.filter(k=>k.e=='Läden').map(k=>`<article><h3>${e(k.n)}</h3><span class="sm mut">${e(k.o)}</span><p>${e(k.t)}</p>${src(k.q)}</article>`).join('');
 // Fahren
-const F0=KARTE.filter(k=>k.e=='Fahren'),fah=s=>$('fll').innerHTML=F0.filter(k=>s=='Alle'||k.st==s).map(k=>`<article><div class="st ${k.st=='fahrerlos'?'f':k.st=='geplant'?'g':''}">${k.st}</div><div><h3>${e(k.n)}</h3><span class="sm mut">${e(k.o)}</span><p>${e(k.t)}</p>${src(k.q)}</div></article>`).join('');chips('fst',['Alle',...uniq(F0.map(k=>k.st))],fah);fah('Alle');
+const F0=home(KARTE.filter(k=>k.e=='Fahren')),fah=s=>$('fll').innerHTML=F0.filter(k=>s=='Alle'||k.st==s).map(k=>`<article><div class="st ${k.st=='fahrerlos'?'f':k.st=='geplant'?'g':''}">${k.st}</div><div><h3>${e(k.n)}</h3><span class="sm mut">${e(k.o)}</span><p>${e(k.t)}</p>${src(k.q)}</div></article>`).join('');chips('fst',['Alle',...uniq(F0.map(k=>k.st))],fah);fah('Alle');
 // Rechenzentren
-const rz=r=>{const a=KARTE.filter(k=>k.mw&&(r=='Alle'||k.r==r)).sort((x,y)=>y.mw-x.mw),m=a[0].mw;$('rl').innerHTML=a.map(k=>`<a href="#karte" data-i="${KARTE.indexOf(k)}"><span><b>${e(k.n)}</b><br><span class="sm mut">${e(k.o)}</span></span><div><i class="${k.st=='in Betrieb'?'b':k.st=='geplant'?'g':''}" style="width:${k.mw/m*100}%"></i></div><em>${k.mw.toLocaleString('de')}</em></a>`).join('')};
-chips('rreg',['Alle',...uniq(KARTE.filter(k=>k.mw).map(k=>k.r))],rz);rz('Alle');
+const rz=r=>{const a=KARTE.filter(k=>k.mw&&(r=='Alle'||inR(k,r))).sort((x,y)=>y.mw-x.mw),m=a[0].mw;$('rl').innerHTML=a.map(k=>`<a href="#karte" data-i="${KARTE.indexOf(k)}"><span><b>${e(k.n)}</b><br><span class="sm mut">${e(k.o)}</span></span><div><i class="${k.st=='in Betrieb'?'b':k.st=='geplant'?'g':''}" style="width:${k.mw/m*100}%"></i></div><em>${k.mw.toLocaleString('de')}</em></a>`).join('')};
+chips('rreg',['Alle',...uniq([H,...KARTE.filter(k=>k.mw).map(k=>k.r)])],rz);rz('Alle');
 $('rl').onclick=ev=>{const a=ev.target.closest('a');if(!a)return;const k=KARTE[a.dataset.i];setA('Rechenzentren');setR('Welt');setTimeout(()=>{if(map){karte(0);zeig(k)}},80)};
 $('lal').innerHTML=LAENDER.map(l=>`<article><div><span class="k">${l[0]}</span><h3>${l[1]}</h3></div><div>${l[2].map(p=>`<p>${e(p)}</p>`).join('')}<span class="sm mut">Quellen: ${l[3].map(q=>ext(q[1],q[0])).join(', ')}</span></div></article>`).join('');
 // Zollrechner
-const eur=n=>n.toLocaleString('de',{style:'currency',currency:'EUR'}),calc=()=>{const w=Math.max(0,+$('cp').value||0)+Math.max(0,+$('cv').value||0),z=w*$('cz').value/100,s=(w+z)*.19;$('co').innerHTML=`<b>${eur(w+z+s)}</b>davon ${eur(z)} Zoll und ${eur(s)} Einfuhrumsatzsteuer (19 %)`};$('calc').oninput=calc;calc();
+const eur=n=>n.toLocaleString('de',{style:'currency',currency:'EUR'}),calc=()=>{const w=Math.max(0,+$('cp').value||0)+Math.max(0,+$('cv').value||0),z=w*$('cz').value/100,m=$('ct')?+$('ct').value:19,s=(w+z)*m/100;$('co').innerHTML=`<b>${eur(w+z+s)}</b>davon ${eur(z)} Zoll und ${eur(s)} Einfuhrumsatzsteuer (${m.toLocaleString('de')} %)`};$('calc').oninput=calc;calc();
 // Nachrichten
 let nt='Alle';const news=()=>{const l=$('nland').value,q=$('nq').value.toLowerCase(),r=NEWS.filter(n=>(nt=='Alle'||n[2]==nt)&&(!l||n[1]==l)&&n.slice(0,5).join(' ').toLowerCase().includes(q));$('nz').textContent=r.length?r.length+(r.length==1?' Meldung':' Meldungen'):'Keine Meldung passt. Filter ändern oder Suche leeren.';$('nl').innerHTML=r.map(n=>`<li><span class="sm"><b>${n[1]}</b> · ${n[2]}</span>${ext(n[5],e(n[3]))}<span class="sm mut">${n[0]} · ${e(n[4])}</span></li>`).join('')};
-$('ln').innerHTML=NEWS.filter(n=>n[6]).slice(0,3).map(n=>ext(n[5],`<div class="ph"><img src="bilder/${n[6]}" alt="" loading="lazy"></div><span class="sm mut">${n[0]} · ${n[1]} · ${e(n[4])}</span><h3>${e(n[3])}</h3>`)).join('');
+$('ln').innerHTML=[...NEWS].sort((a,b)=>(b[1]==H)-(a[1]==H)).filter(n=>n[6]).slice(0,3).map(n=>ext(n[5],`<div class="ph"><img src="bilder/${n[6]}" alt="" loading="lazy"></div><span class="sm mut">${n[0]} · ${n[1]} · ${e(n[4])}</span><h3>${e(n[3])}</h3>`)).join('');
 $('nland').innerHTML='<option value="">Alle Länder</option>'+uniq(NEWS.map(n=>n[1])).sort().map(x=>`<option>${x}</option>`).join('');chips('nthema',['Alle',...uniq(NEWS.map(n=>n[2]))],x=>{nt=x;news()});$('nland').onchange=$('nq').oninput=news;news();
 // Tägliche Meldungen aus news.json
 fetch('news.json').then(r=>r.ok?r.json():0).then(j=>{if(!j||!j.meldungen||!j.meldungen.length)return;const M=j.meldungen,z=t=>$('al').innerHTML=M.filter(m=>t=='Alle'||m.thema==t).slice(0,40).map(m=>`<li><span class="sm"><b>${e(m.thema)}</b></span>${/^https?:/.test(m.link)?ext(e(m.link),e(m.titel)):e(m.titel)}<span class="sm mut">${new Date(m.datum).toLocaleDateString('de-DE',{day:'numeric',month:'long'})} · ${e(m.quelle)}</span></li>`).join('');
