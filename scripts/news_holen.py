@@ -2,7 +2,7 @@
 """Sammelt taeglich Meldungen je Thema (Google News und Bing News) und schreibt news*.json. Nur Standardbibliothek.
 Fuer Meldungen mit erreichbarem Artikel schreibt die KI (eigener Proxy) eine Kurzinfo von 50 bis 60 Woertern, nur aus dem Artikeltext.
 Schon geschriebene Kurzinfos bleiben erhalten. Ohne KI oder Artikel bleibt es bei der Ueberschrift."""
-import html, json, os, re, sys, urllib.parse, urllib.request
+import html, json, os, re, sys, time, urllib.parse, urllib.request
 import xml.etree.ElementTree as ET
 from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timedelta, timezone
@@ -57,7 +57,7 @@ def artikel(m):
 
 def ki(prompt):
     for modell in MODELLE:
-        r = urllib.request.Request(PROXY, data=json.dumps({"model": modell, "max_tokens": 4000, "messages": [{"role": "user", "content": prompt}]}).encode(),
+        r = urllib.request.Request(PROXY, data=json.dumps({"model": modell, "max_tokens": 12000, "messages": [{"role": "user", "content": prompt}]}).encode(),
                                    headers={"Content-Type": "application/json", "Origin": "https://eu-b2r.com", "User-Agent": "pai-bot/1.0"})
         try:
             with urllib.request.urlopen(r, timeout=180) as a:
@@ -98,9 +98,10 @@ def main():
     for a in c["ausgaben"]:
         ziel = os.path.join(B, a["datei"])
         try:
-            vorher = [m for m in json.load(open(ziel, encoding="utf-8"))["meldungen"] if m.get("text") and datetime.fromisoformat(m["datum"]) >= grenze]
+            frueher = [m for m in json.load(open(ziel, encoding="utf-8"))["meldungen"] if datetime.fromisoformat(m["datum"]) >= grenze]
         except Exception:
-            vorher = []
+            frueher = []
+        vorher = [m for m in frueher if m.get("text")]
         alle, gesehen = list(vorher), {re.sub(r"\W+", "", m["titel"].lower())[:80] for m in vorher}
         for t in a["themen"]:
             g = urllib.parse.quote(f'{t["suche"]} when:{c["max_alter_tage"]}d')
@@ -109,10 +110,17 @@ def main():
             funde = []
             for u in (f"https://www.bing.com/news/search?q={b}&qft=interval%3d%228%22&format=rss&mkt={mkt}&count=40",
                       f"https://news.google.com/rss/search?q={g}&hl={a['hl']}&gl={a['gl']}&ceid={a['ceid']}"):
-                try:
-                    funde += parse(hole(u, 4000000, 25)[0], t["thema"], grenze)
-                except Exception as ex:
-                    print("!", a["datei"], t["thema"], u[:28], ex)
+                for versuch in range(3):
+                    try:
+                        funde += parse(hole(u, 4000000, 25)[0], t["thema"], grenze)
+                        break
+                    except Exception as ex:
+                        fehler = ex
+                        time.sleep(4 + 8 * versuch)
+                else:
+                    print("!", a["datei"], t["thema"], u[:28], fehler)
+                time.sleep(1.5)
+            funde += [m for m in frueher if m["thema"] == t["thema"]]   # faellt eine Quelle aus, bleibt das Bisherige stehen
             je_tag, n, nb = {}, 0, 0
             for m in funde:
                 k = re.sub(r"\W+", "", m["titel"].lower())[:80]
