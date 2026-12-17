@@ -116,10 +116,12 @@ def main():
     # Sitemap
     heute = f"{datetime.now(CET):%Y-%m-%d}"
     U = [("", heute), ("china/", heute), (NEWS + "/", heute), ("videos/", None), (w("zukunft.html", "future.html"), None), (ROB + "/", None)]
-    for f in sorted(glob.glob(os.path.join(B, ROB + "/*.html"))):
-        if not f.endswith("index.html"):
+    for ordner in (ROB, "industrie"):
+        for f in sorted(glob.glob(os.path.join(B, ordner, "*.html"))):
             d = re.search(r'"dateModified": "([\d-]+)"', open(f, encoding="utf-8").read())
-            U.append((ROB + "/" + os.path.basename(f), d and d[1]))
+            n = "" if f.endswith("index.html") else os.path.basename(f)
+            if n or ordner != ROB:
+                U.append((ordner + "/" + n, d and d[1]))
     open(os.path.join(B, "sitemap.xml"), "w").write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">' + "".join(f"<url><loc>{S}{u}</loc>" + (f"<lastmod>{d}</lastmod>" if d else "") + "</url>" for u, d in U) + "</urlset>\n")
     print("gebaut: china", len(cm), "nachrichten", len(nm))
 
