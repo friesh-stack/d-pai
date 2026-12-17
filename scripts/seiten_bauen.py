@@ -1,0 +1,115 @@
+#!/usr/bin/env python3
+"""Baut aus china.json und news.json feste HTML-Seiten (china/, nachrichten/, videos/), den Feed, die Sitemap und den China-Teil der Startseite.
+Fester Text steht im Quelltext, damit Google und KI-Suchen ihn ohne JavaScript lesen. Nur Standardbibliothek."""
+import glob, html, json, os, re, sys, urllib.request
+from datetime import datetime, timedelta, timezone
+from email.utils import format_datetime
+B = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+S = "https://d-pai.de/"
+E = lambda x: html.escape(str(x), quote=True)
+MON = "Januar Februar März April Mai Juni Juli August September Oktober November Dezember".split()
+TAG = "Montag Dienstag Mittwoch Donnerstag Freitag Samstag Sonntag".split()
+CET = timezone(timedelta(hours=1))
+KANAELE = [("Unitree", "UUsMbp4V8oxzHCMdOUP-3oWw", "Humanoide und Roboterhunde aus Hangzhou", "p_g1"), ("AGIBOT", "UUuKcqTxz_fe1PbrsIAQXr5A", "Humanoide aus Shanghai", "halle"), ("UBTECH", "UUdYzpvcdKkvlfTc-Abe6cJQ", "Fabrik- und Begleitroboter aus Shenzhen", "apollo"),
+           ("Boston Dynamics", "UU7vVhkEfw4nOGp8TyDk7RcQ", "Atlas und Spot aus den USA", "spot"), ("Figure", "UUYlq-KmwPjc1DtsGmthFqSQ", "Humanoide aus Kalifornien", "start"), ("1X", "UUoHslVexR2q57wUoCRfdUsg", "NEO, der Roboter für zu Hause", "kueche"), ("NEURA Robotics", "UUouT2GDMApsGo-NdKtlW9yQ", "Roboter aus Metzingen", "autowerk")]
+lade = lambda f: (json.load(open(os.path.join(B, f), encoding="utf-8")) if os.path.exists(os.path.join(B, f)) else {"aktualisiert": datetime.now(timezone.utc).isoformat(), "meldungen": []})
+zeit = lambda s: datetime.fromisoformat(s).astimezone(CET)
+datum = lambda d: f"{d.day}. {MON[d.month - 1]} {d.year}"
+tag = lambda d: f"{TAG[d.weekday()]}, {d.day}. {MON[d.month - 1]}"
+vorlage = open(os.path.join(B, "roboter/index.html"), encoding="utf-8").read()
+GRUND = re.search(r"<style>.*?</style>", vorlage, re.S)[0]
+FUSS = re.search(r"<footer.*?</footer>", vorlage, re.S)[0]
+CSS = """<style>.m{display:grid;grid-template-columns:minmax(0,320px) minmax(0,1fr);gap:8px 26px;padding:26px 0;border-top:1px solid var(--line);scroll-margin-top:70px}main article.m{max-width:1060px;margin:0;padding:26px 0}.m figure{margin:0;position:relative;align-self:start}.m img{width:100%;aspect-ratio:16/10;object-fit:cover;object-position:50% 20%;border-radius:14px}.m figcaption,.vd small{position:absolute;right:8px;bottom:8px;background:#0b1220c9;color:#fff;font-size:12px;padding:2px 8px;border-radius:8px}.m h3{font-size:24px;margin:2px 0 8px}.m p{margin:0 0 10px;max-width:68ch}.m .art{color:var(--link);font-weight:600;font-size:14px}.k .m{grid-template-columns:minmax(0,1fr)}@media(max-width:700px){.m{grid-template-columns:minmax(0,1fr)}}
+.vg{display:grid;gap:22px;grid-template-columns:repeat(auto-fill,minmax(min(100%,330px),1fr))}.vd h3{margin:10px 0 2px}.vd p{font-size:15px;margin:0}.vd button{all:unset;box-sizing:border-box;cursor:pointer;display:block;position:relative;width:100%;aspect-ratio:16/9;border-radius:14px;overflow:hidden;background:#0b1220}.vd button:focus-visible{outline:3px solid var(--acc);outline-offset:2px}.vd button img{width:100%;height:100%;object-fit:cover;object-position:50% 20%;opacity:.72}.vd button span{position:absolute;inset:0;margin:auto;width:max-content;height:48px;display:flex;align-items:center;background:#1f5eff;color:#fff;font-weight:600;font-size:15px;padding:0 18px;border-radius:14px}.vd iframe{width:100%;aspect-ratio:16/9;border:0;border-radius:14px;display:block}</style>"""
+VJS = """<script>document.querySelectorAll('.vd button').forEach(b=>b.onclick=()=>{const f=document.createElement('iframe');f.src='https://www.youtube-nocookie.com/embed/videoseries?list='+b.dataset.l;f.title=b.dataset.t;f.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';f.allowFullscreen=true;f.referrerPolicy='strict-origin-when-cross-origin';b.replaceWith(f);f.focus()})</script>"""
+
+
+def videos(K):
+    return '<div class="vg">' + "".join(f'<div class="vd"><button type="button" data-l="{l}" data-t="Neueste Videos von {E(n)}"><img src="../bilder/{b}.jpg" alt="" loading="lazy"><span>Neueste Videos laden</span><small>Symbolbild</small></button><h3>{E(n)}</h3><p class="mut">{E(t)}</p></div>' for n, l, t, b in K) + '</div><p class="sm mut" style="margin-top:14px">Die Videos kommen von den Kanälen der Hersteller. Erst beim Antippen wird YouTube geladen und erfährt Ihre IP-Adresse.</p>'
+
+
+def seite(pfad, titel, desc, h1, lead, body, stand, bild, liste=()):
+    u = S + pfad
+    ld = {"@context": "https://schema.org", "@type": "CollectionPage", "name": titel, "description": desc, "url": u, "inLanguage": "de", "dateModified": stand.isoformat(), "publisher": {"@type": "Organization", "name": "d-pai.de", "url": S},
+          "mainEntity": {"@type": "ItemList", "itemListElement": [{"@type": "ListItem", "position": i + 1, "name": t, "url": l} for i, (t, l) in enumerate(liste)]}}
+    os.makedirs(os.path.join(B, pfad), exist_ok=True)
+    nav = '<a href="../china/">China</a><a href="../nachrichten/">News</a><a href="../videos/">Videos</a><a href="../roboter/">Porträts</a>'
+    open(os.path.join(B, pfad, "index.html"), "w", encoding="utf-8").write(f'<!DOCTYPE html><html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{E(titel)}</title><meta name="description" content="{E(desc)}"><meta name="robots" content="max-image-preview:large"><link rel="canonical" href="{u}"><link rel="alternate" type="application/rss+xml" title="d-pai.de" href="{S}feed.xml"><meta property="og:title" content="{E(titel)}"><meta property="og:description" content="{E(desc)}"><meta property="og:image" content="{S}bilder/{bild}.jpg"><meta property="og:url" content="{u}"><link rel="stylesheet" href="../fonts/fonts.css">{GRUND}{CSS}<script type="application/ld+json">{json.dumps(ld, ensure_ascii=False).replace("</", "<\\/")}</script></head><body><header class="top"><nav><a class="logo" href="../"><span>d-</span>pai<span>.de</span></a>{nav}</nav></header><main><div class="kopf"><div><div><p class="pf mut">Zuletzt geprüft am {datum(stand)}, {stand:%H:%M} Uhr</p><h1>{h1}</h1><p class="l">{lead}</p></div></div></div><div class="breit">{body}</div></main>{FUSS}{VJS if "data-l=" in body else ""}</body></html>')
+
+
+def anker(m):
+    return "m" + format(abs(int.from_bytes(m["link"].encode(), "big")) % 16 ** 8, "x")
+
+
+def gruppen(M, f):
+    out, alt = "", None
+    for m in M:
+        d = zeit(m["datum"])
+        if d.date() != alt:
+            alt = d.date()
+            out += f'<h2>{tag(d)}</h2>'
+        out += f(m)
+    return out
+
+
+def main():
+    C, W = lade("china.json"), lade("news.json")
+    cm = C["meldungen"]
+    # Nie dasselbe Bild in vier Meldungen hintereinander
+    POOL = {"Humanoide": ["p_h2", "start", "p_t1", "halle", "vorstadt", "p_g1"], "Roboterhunde": ["hund", "spot", "p_go2"], "Industrie": ["autowerk", "apollo", "labor", "halle"], "KI und Chips": ["netz", "rechenzentrum", "labor", "werkbank", "flur", "greifer"], "Regeln": ["halle", "schule", "start", "p_t1", "regal"], "Selbstfahrend": ["robotaxi", "lkw"]}
+    z = []
+    for m in cm:
+        if m["bild"] in z[-4:]:
+            m["bild"] = next((b for b in POOL.get(m["art"], []) + ["labor", "schule", "werkbank", "p_t1", "flur"] if b not in z[-4:]), m["bild"])
+        z.append(m["bild"])
+    link = lambda m: f'<p class="sm mut">Quelle: <a href="{E(m["link"])}" target="_blank" rel="noopener">{E(m["quelle"])}</a></p>'
+    if cm:
+        karte = lambda m: f'<article class="m" id="{anker(m)}"><figure><img src="../bilder/{m["bild"]}.jpg" alt="" loading="lazy"><figcaption>Symbolbild</figcaption></figure><div><span class="art">{E(m["art"])}</span><h3>{E(m["titel"])}</h3><p>{E(m["text"])}</p>{link(m)}</div></article>'
+        seite("china/", "Roboter aus China: Nachrichten auf Deutsch, jeden Tag neu", "Neue Humanoide, Roboterhunde und fahrerlose Autos aus China. Täglich aus chinesischen Quellen ausgewählt und auf Deutsch zusammengefasst.",
+              "Roboter aus China", "Was in Shenzhen, Hangzhou und Shanghai gerade passiert. Jeden Morgen aus chinesischen Quellen ausgewählt und auf Deutsch zusammengefasst.",
+              gruppen(cm, karte) + '<h2>Direkt von den Herstellern</h2>' + videos(KANAELE[:3]) + '<p class="sm mut" style="margin-top:34px">Auswahl und Zusammenfassung mit KI. Maßgeblich ist immer die verlinkte Quelle. Fehler entdeckt? Schreiben Sie uns über den <a href="../rechtliches.html#kontakt">Kontakt</a>.</p>', zeit(C["aktualisiert"]), cm[0]["bild"], [(m["titel"], S + "china/#" + anker(m)) for m in cm[:20]])
+    nm = [m for m in W["meldungen"] if m.get("text") and re.match("https?:", m["link"])]
+    if nm:
+        karte = lambda m: f'<article class="m" id="{anker(m)}"><div><span class="art">{E(m["thema"])}</span><h3>{E(m["titel"])}</h3><p>{E(m["text"])}</p>{link(m)}</div></article>'
+        seite("nachrichten/", "Nachrichten zu Robotern, KI und Robotaxis", "Roboter, selbstfahrende Autos, Chips und Rechenzentren: die Meldungen der letzten Tage, kurz zusammengefasst und mit Quelle.",
+              "Nachrichten", "Roboter, selbstfahrende Autos, Chips und Rechenzentren. Kurz zusammengefasst, immer mit Link zum Original.", '<p style="margin-top:24px"><a class="btn" href="../china/">Nur China lesen</a></p><div class="k">' + gruppen(nm, karte) + '</div><p class="sm mut">Zusammenfassungen mit KI erstellt. Maßgeblich ist die verlinkte Quelle.</p>', zeit(W["aktualisiert"]), "autowerk", [(m["titel"], S + "nachrichten/#" + anker(m)) for m in nm[:20]])
+    seite("videos/", "Robotervideos der Hersteller: Unitree, AGIBOT, Figure, NEURA", "Die neuesten Videos von Unitree, AGIBOT, UBTECH, Boston Dynamics, Figure, 1X und NEURA an einem Ort.", "Roboter in Bewegung", "Die neuesten Videos direkt von den Herstellern. Werbefilme zeigen meist die beste Aufnahme, nicht den Alltag.",
+          '<div style="padding-top:28px">' + videos(KANAELE) + '</div>', datetime.now(CET), "spot")
+    # Startseite: feste China-Karten
+    p = os.path.join(B, "index.html")
+    x = open(p, encoding="utf-8").read()
+    if cm:
+        k = "".join(f'<a href="china/#{anker(m)}"><img src="bilder/{m["bild"]}.jpg" alt="" loading="lazy"><div><h3>{E(m["titel"])}</h3><span>{tag(zeit(m["datum"]))}</span></div></a>' for m in cm[:6])
+        neu = f'<!--CHINA--><section id="china"><h2>Heute aus China</h2><p class="lead">Aus chinesischen Quellen, auf Deutsch zusammengefasst. Die Bilder sind Symbolbilder.</p><div class="mosa">{k}</div><a class="btn mehr" href="china/">Alle China-Meldungen</a> <a class="btn mehr" href="videos/">Videos der Hersteller</a></section><!--/CHINA-->\n'
+        x = re.sub(r"<!--CHINA-->.*?<!--/CHINA-->\n", "", x, flags=re.S)
+        m = '<section class="gelb" id="aktuell">'
+        assert x.count(m) == 1
+        x = x.replace(m, neu + m)
+        open(p, "w", encoding="utf-8").write(x)
+    # Feed
+    alle = sorted([(m, "china/") for m in cm[:30]] + [(m, "nachrichten/") for m in nm[:30]], key=lambda z: z[0]["datum"], reverse=True)[:40]
+    open(os.path.join(B, "feed.xml"), "w", encoding="utf-8").write(f'<?xml version="1.0" encoding="UTF-8"?>\n<rss version="2.0"><channel><title>d-pai.de: Roboter und Physical AI</title><link>{S}</link><description>Täglich neue Meldungen aus China, den USA und Europa</description><language>de</language>' + "".join(f'<item><title>{E(m["titel"])}</title><link>{S}{q}#{anker(m)}</link><guid>{S}{q}#{anker(m)}</guid><pubDate>{format_datetime(datetime.fromisoformat(m["datum"]))}</pubDate><description>{E(m["text"])}</description></item>' for m, q in alle) + "</channel></rss>\n")
+    # Sitemap
+    heute = f"{datetime.now(CET):%Y-%m-%d}"
+    U = [("", heute), ("china/", heute), ("nachrichten/", heute), ("videos/", None), ("zukunft.html", None), ("roboter/", None)]
+    for f in sorted(glob.glob(os.path.join(B, "roboter/*.html"))):
+        if not f.endswith("index.html"):
+            d = re.search(r'"dateModified": "([\d-]+)"', open(f, encoding="utf-8").read())
+            U.append(("roboter/" + os.path.basename(f), d and d[1]))
+    open(os.path.join(B, "sitemap.xml"), "w").write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">' + "".join(f"<url><loc>{S}{u}</loc>" + (f"<lastmod>{d}</lastmod>" if d else "") + "</url>" for u, d in U) + "</urlset>\n")
+    print("gebaut: china", len(cm), "nachrichten", len(nm))
+
+
+def melden():
+    """IndexNow: sagt Bing und Partnern, welche Seiten sich geaendert haben."""
+    k = os.path.basename(glob.glob(os.path.join(B, "indexnow-*.txt"))[0])
+    d = json.dumps({"host": "d-pai.de", "key": open(os.path.join(B, k)).read().strip(), "keyLocation": S + k, "urlList": re.findall(r"<loc>(.*?)</loc>", open(os.path.join(B, "sitemap.xml")).read())}).encode()
+    try:
+        with urllib.request.urlopen(urllib.request.Request("https://api.indexnow.org/indexnow", data=d, headers={"Content-Type": "application/json; charset=utf-8"}), timeout=30) as r:
+            print("IndexNow", r.status)
+    except Exception as ex:
+        print("IndexNow", ex)
+
+
+if __name__ == "__main__":
+    melden() if "melden" in sys.argv else main()
