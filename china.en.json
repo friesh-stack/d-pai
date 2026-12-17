@@ -1,6 +1,16 @@
 {
- "aktualisiert": "2026-12-17T07:09:14.618968+00:00",
+ "aktualisiert": "2026-12-17T07:26:53.842966+00:00",
  "meldungen": [
+  {
+   "titel": "Waymo robotaxis logged 546 million km autonomously, 95% fewer serious crashes",
+   "text": "IT Home reports, citing Waymo, the robotaxi unit of Alphabet, on safety data through September 2026. According to the report, the vehicles drove a total of 339.1 million miles, about 546 million kilometers. The rate of serious injury crashes was 0.01 per million miles, compared with 0.23 for human drivers. Waymo says that is about 95 percent fewer. For all crashes involving injuries, the rate was 0.63 instead of 4.00. On the same routes, human drivers would have caused 71 more serious crashes. There were also 1,080 fewer injury crashes (84 percent) and 467 fewer crashes that deployed airbags (83 percent). The data is based on reports to the US agency NHTSA and police reports from four US cities, excluding freeways.",
+   "art": "Selbstfahrend",
+   "bild": "robotaxi",
+   "original": "谷歌 Waymo 无人驾驶里程达 5.46 亿公里，重伤事故较人类低 95%",
+   "quelle": "IT之家",
+   "link": "https://www.ithome.com/1/043/448.htm",
+   "datum": "2026-12-17T06:50:42+00:00"
+  },
   {
    "titel": "XRZero-G1 learns tasks from human movements: 740 trials, 18 tasks",
    "text": "The Chinese startup X Square Robot has unveiled the XRZero-G1 system. The robot learns new tasks from demonstrations by humans, so real robots do not have to be shown the tasks. A head-mounted device and two handheld devices capture movements, images, and touch feedback during contact. The data can be transferred to robots with a different body structure. In 740 trials covering 18 tasks, the system achieved an average success rate of 80 percent on four tasks requiring precise physical contact, according to the company. On six tabletop tasks, such as folding towels and unscrewing bottle caps, the rate was 93.3 percent. The company also published a collection of 100 hours of training data on Hugging Face, a platform for AI models and data.",
@@ -110,6 +120,16 @@
    "quelle": "TechNode",
    "link": "https://technode.com/2026/12/15/seres-launches-airob-robotics-brand-with-consumer-robot-dog-due-december-17/",
    "datum": "2026-12-15T09:09:28+00:00"
+  },
+  {
+   "titel": "Nio gets permit to test Level 3 driving on ES9 at up to 120 km/h",
+   "text": "The Chinese automaker Nio says it has received road test permits for conditional autonomous driving (Level 3) for its flagship SUV, the ES9, in Shanghai and Hefei. Testing may run at speeds up to 120 km/h, the highest permitted speed on Chinese highways. Tests are allowed on highways and expressways in non-extreme weather, including lane changes and entering and exiting. Nio wants to use these tests to check how well the system detects its surroundings and makes decisions at higher speeds. Production cars still need approved rules and product certification, since test permits are not enough. The six-seat SUV, which sits above the ES8, went on sale in China on May 27. By November 11, a total of 40,000 units had been delivered.",
+   "art": "Selbstfahrend",
+   "bild": "lkw",
+   "original": "Nio ES9 cleared for L3 autonomous driving tests at China's maximum highway speed limit",
+   "quelle": "CnEVPost",
+   "link": "https://cnevpost.com/2026/12/15/nio-es9-cleared-l3-tests-maximum-highway-speed-limit/",
+   "datum": "2026-12-15T07:58:01+00:00"
   },
   {
    "titel": "Noetix Robotics unveils full body version of humanlike X-Head 1 robot",

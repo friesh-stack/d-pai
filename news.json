@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-17T07:08:31.492832+00:00",
+ "aktualisiert": "2026-12-17T07:26:15.094292+00:00",
  "meldungen": [
   {
    "titel": "Menschenähnliche Roboter und Datenschutz: Ein KIT-Experte erklärt, wie das in Deutschland geht",
@@ -30,10 +30,25 @@
    "thema": "Selbstfahrend"
   },
   {
+   "titel": "Teslas Cybercab-Robotaxi verirrt sich in Fussgänger-Promenade",
+   "quelle": "Nau.ch",
+   "link": "https://www.nau.ch/news/wirtschaft/teslas-cybercab-robotaxi-verirrt-sich-in-fussganger-promenade-67216681",
+   "datum": "2026-12-16T23:13:00+00:00",
+   "thema": "Selbstfahrend",
+   "text": "Ein fahrerloses Cybercab-Robotaxi von Tesla geriet in Miami Beach auf eine Strandpromenade für Fussgänger und Radfahrer. Laut einem Augenzeugen mussten Spaziergänger und Jogger ausweichen, bis ein Radfahrer den Wagen stoppte. Ein Polizeisprecher warnte, jemand hätte erfasst werden können. Tesla äusserte sich zunächst nicht. Laut der Polizei war die Firma kooperativ und ein Mitarbeiter kam, um ihn manuell zu steuern."
+  },
+  {
    "titel": "Autonomes Fahren - Die nächste Revolution im Auto beginnt – und Mercedes ist schneller als Tesla",
    "quelle": "WELT via MSN",
    "link": "https://www.msn.com/de-de/nachrichten/other/autonomes-fahren-die-n%C3%A4chste-revolution-im-auto-beginnt-und-mercedes-ist-schneller-als-tesla/ar-AA2jBOav",
    "datum": "2026-12-16T22:48:13+00:00",
+   "thema": "Selbstfahrend"
+  },
+  {
+   "titel": "Hätte tragisch ausgehen können: Robotaxi von Tesla fährt auf Fußgängerpromenade",
+   "quelle": "n-tv via MSN",
+   "link": "https://www.msn.com/de-de/technik/allgemein/h%C3%A4tte-tragisch-ausgehen-k%C3%B6nnen-robotaxi-von-tesla-f%C3%A4hrt-auf-fu%C3%9Fg%C3%A4ngerpromenade/ar-AA2jJRCV",
+   "datum": "2026-12-16T22:30:53+00:00",
    "thema": "Selbstfahrend"
   },
   {
@@ -42,7 +57,7 @@
    "link": "https://www.bluewin.ch/de/news/teslas-cybercab-robotaxi-verirrt-sich-in-fussgaenger-promenade-li.3714649",
    "datum": "2026-12-16T22:10:00+00:00",
    "thema": "Selbstfahrend",
-   "text": "Ein fahrerloses Cybercab von Tesla ist in Miami Beach auf eine Fussgängerpromenade gefahren. Spaziergänger und Jogger mussten ausweichen. Laut einem Augenzeugen stellte sich ein Radfahrer dem Wagen in den Weg, woraufhin dieser anhielt. Die Polizei sagte, der Vorfall hätte tragisch ausgehen können. Die Polizei forderte den Konzern auf, die Promenade per Geoblocking zu sperren. Tesla-Vertreter seien kooperativ gewesen."
+   "text": "Ein fahrerloses Robotaxi von Tesla ist in Miami Beach auf eine Fussgängerpromenade gefahren. Laut einem Augenzeugen fuhr der Cybercab an Spaziergängern und Joggern vorbei, die ausweichen mussten. Ein Radfahrer stellte sich in den Weg, woraufhin der Wagen anhielt. Die Polizei forderte Tesla auf, die Promenade in den Navigationskarten zu sperren. Tesla äusserte sich zunächst nicht zu dem Zwischenfall."
   },
   {
    "titel": "Wie hygienisch sind Saug-Wischroboter wirklich? So viele Bakterien befinden in den Maschinen",
@@ -64,6 +79,13 @@
    "link": "https://www.zeit.de/news/2026-12/17/teslas-cybercab-robotaxi-verirrt-sich-in-fussgaenger-promenade",
    "datum": "2026-12-16T21:04:00+00:00",
    "thema": "Selbstfahrend"
+  },
+  {
+   "titel": "Neue Rechenzentren: Strom für ein zweites Österreich angefragt",
+   "quelle": "Kleine Zeitung",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPWVY5cm9Qa0wyeWlEZ3FNczJPOWEyWE9tRUhGZFByWFpZemp0ZG1wNGotTjg3aUJOSklGenlUdzcwWFdMQ0lsX001SmJTU2tpaUR6bWlXd3JabVN3OEpkcGNlNkRGWnBFd3VzLWpaaWZhanVOeUo1SkY4OS1ZVXY3ZXZiTzJIZEpJOVVxR0Nla251SEJOX08wUDQ2SllRLVJVZFlZMVIxLWRIaU42amc?oc=5",
+   "datum": "2026-12-16T18:00:00+00:00",
+   "thema": "Rechenzentren"
   },
   {
    "titel": "Künstliche Intelligenz: Trump zeigt sich nach Gespräch mit Xi offen für KI-Richtlinien",
@@ -110,12 +132,11 @@
    "text": "Ein fahrerloses Cybercab von Tesla ist in Miami Beach auf eine Fußgänger- und Radfahrerpromenade geraten. Laut einem Augenzeugen mussten Spaziergänger und Jogger ausweichen. Erst als ein Radfahrer sich in den Weg stellte, hielt der Wagen an. Ein Polizeisprecher sagte, der Vorfall hätte tragisch enden können. Tesla äußerte sich zunächst nicht. Ein Tesla-Mitarbeiter steuerte es danach manuell von der Promenade."
   },
   {
-   "titel": "Teslas Cybercab-Robotaxi verirrt sich in Fußgängerpromenade",
-   "quelle": "heise online",
-   "link": "https://www.heise.de/news/Teslas-Cybercab-Robotaxi-verirrt-sich-in-Fussgaengerpromenade-11563824.html",
+   "titel": "Humanoide Roboter in der Intralogistik: Eine Alternative zur klassischen Lagerautomation?",
+   "quelle": "PresseBox",
+   "link": "https://www.pressebox.de/pressemitteilung/cosys-ident-gmbh/humanoide-roboter-in-der-intralogistik-eine-alternative-zur-klassischen-lagerautomation/boxid/1324062",
    "datum": "2026-12-16T16:00:00+00:00",
-   "thema": "Selbstfahrend",
-   "text": "Ein fahrerloses Cybercab-Robotaxi von Tesla geriet in Miami Beach auf eine Strandpromenade für Fußgänger und Radfahrer. Ein Augenzeuge stellte sich mit seinem Fahrrad in den Weg, woraufhin der Wagen anhielt. Passanten mussten ausweichen. Ein Polizeisprecher warnte, jemand hätte erfasst werden können. Die Polizei forderte Tesla auf, die Promenade per Geofencing zu sperren. Tesla äußerte sich zunächst nicht."
+   "thema": "Roboter"
   },
   {
    "titel": "Die Kraftwerke könnten jährlich bis zu 784 Millionen Tonnen CO₂-Äquivalente ausstoßen",
@@ -132,32 +153,11 @@
    "thema": "Roboter"
   },
   {
-   "titel": "Meta droht, sein Ziel von 2,1 Gigawatt für Rechenzentren zu verfehlen, da der Cloud-Ausbau ins Stocken gerät",
-   "quelle": "news.lavx.hu",
-   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQQUhoWkktYW9JcEliZ0NRNl9HRGlxSlhQXzY4aFlKVy1EYk5TTHl0TkJwcFRzZlM3bGNLS09pWlVPQ3VrajlVRWZDektzLTVDd3VaZWdzV2VKclpvTFQ3OHlibDd1T1B5VXhQbGZyb0VZcElxYl8xWk1oQXZ5YnI5dVFQUV9oR0Y1QThWc1ZrWUxxWEJ4YkswWFdoSmc4M0xxMnVGOW9WOUkyVHI5eVRKclk5YktqcTlfRV9VaXowdWxBTHFXNG9LeDEtLTZUSkhpT2UxSw?oc=5",
-   "datum": "2026-12-16T13:31:47+00:00",
-   "thema": "Rechenzentren"
-  },
-  {
    "titel": "Die Automatica 2027 wird zur Plattform für Physical AI",
    "quelle": "Automationspraxis",
    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxONlBpb3c5aDlYUVpiWllvTEhXOWhlVUU1TnFZTUkwUUhSNlNJZWdCR29Ua096RFB4WFVicHdnYjRadWt2Ym0tS01yaE9oTktoZTF2ZVhROUNzRWQ2YWpkYWNOMHFTYWw0Y1ZPY2Q1MnYzUTVybTFmTW1laEdnanM5N2tLZ3BWbGUweS1SX21BX0lPZThaWFo0NXNta3ZVelRBSWl1ZUJ3?oc=5",
    "datum": "2026-12-16T13:17:27+00:00",
    "thema": "Roboter"
-  },
-  {
-   "titel": "Physical AI: 96 Prozent der befragten Unternehmen haben die Technologie strategisch verankert, doch nur 6 Prozent haben messbare Ziele definiert, KPMG AG Wirtschaftsprüfungsgesellschaft, Story",
-   "quelle": "lifePR",
-   "link": "https://news.google.com/rss/articles/CBMiywJBVV95cUxPeVNjWXYxa1lmZkJxU3JZZzVkaGJuZjNHNXkyZ044LU4yQmg0aF8wYmNINXZOc1Rka1ZuRDFRSktoVGFWQjFnWmkzdXNOVzcxQldjQk14R3V3OU4yMjB0dGlVbzNxdVA2OHFhT0RhMXVCQTlRN0xiclhjNDA4M3VFRXpxWTBLNVprVG81bm9USjZobEZkcUtJLWVVdlRwTk9YRnpMaHhUaV8zdHlPaUd3emNjQ2h3emZjUW5fdjVrLUJuZHoxV0tQYmhpZHY1bDMzWUdvX2NHRFBXaTVyUldzVGZ2V09WUHFvSnJzNkExRXdTQldQRGxhQjBoZGtNMEVwV1UxTkFHNzk3NDVRNWdQMTlFN3l0cWpzaUFDQjd4dG5jdTJmMjd0MDRmeGE4WEt6MHNaeG81R25jdmd6ZTI4dGxiU3Nub3NuNnNz?oc=5",
-   "datum": "2026-12-16T11:36:00+00:00",
-   "thema": "Roboter"
-  },
-  {
-   "titel": "Neue Rechenzentren: Strom für ein zweites Österreich angefragt",
-   "quelle": "Kleine Zeitung via MSN",
-   "link": "https://www.msn.com/de-at/technik/technologieunternehmen/neue-rechenzentren-strom-f%C3%BCr-ein-zweites-%C3%B6sterreich-angefragt/ar-AA2jI52N",
-   "datum": "2026-12-16T10:00:00+00:00",
-   "thema": "Rechenzentren"
   },
   {
    "titel": "Fahrerloses Tesla-Robotaxi verirrt sich in Miami auf Fußgängerweg",
@@ -191,12 +191,19 @@
    "text": "Auf der Mitgliederversammlung in Berlin ging es um Robotaxis. Ein Teilnehmer erwartete, dass kleine Taxiunternehmen in fünf bis sieben Jahren von größeren Flotten verdrängt werden. Verbandspräsident Gregor Beiner schließt eine Zukunft für selbstfahrende Einzelunternehmer nicht aus. Ein Vorschlag sieht ein Fahrzeug für beide Betriebsarten vor. Geschäftsführer Michael Oppermann beobachtet in Großstädten einen Trend zu Einzelunternehmern mit einem Fahrzeug."
   },
   {
+   "titel": "Elon Musks KI-Rechenzentrum ist so laut, dass jetzt eine fast 20 Meter hohe Mauer helfen soll",
+   "quelle": "GameStar",
+   "link": "https://www.gamestar.de/artikel/elon-musk-ki-rechenzentrum-laermschutzwand,3465246.html",
+   "datum": "2026-12-16T07:33:00+00:00",
+   "thema": "Rechenzentren"
+  },
+  {
    "titel": "Nvidia plant Rechenzentrum von „gigantischem Ausmaß“ in Europa",
    "quelle": "Merkur.de",
    "link": "https://www.merkur.de/wirtschaft/nvidia-plant-neues-ki-rechenzentrum-in-europa-zr-94642445.html",
    "datum": "2026-12-16T07:23:00+00:00",
    "thema": "Rechenzentren",
-   "text": "Der Chiphersteller Nvidia plant laut Ministerpräsident Edi Rama ein Rechenzentrum in Albanien. Das Vorhaben befindet sich in einer gemeinsamen Entwicklungsphase. Umgesetzt werden soll es mit dem US-Unternehmen Omnya AI. Den Standort nannte Rama nicht, Medien spekulieren über Elbasan und Durrës ohne Belege. Die Anlage würde bis zu ein Gigawatt Kapazität benötigen. Mehr als 90 Prozent des Stroms stammen aus Wasserkraft."
+   "text": "Der albanische Premierminister Edi Rama hat mitgeteilt, dass Nvidia in Albanien ein Rechenzentrum errichten möchte. Er sprach von einem sehr großen Vorhaben. Das Projekt befindet sich in einer Entwicklungsphase mit der US-Firma Omnya AI. Ein Standort wurde nicht genannt. Albanien bezieht über 90 Prozent seines Stroms aus Wasserkraft, Solaranlagen sollen ausgebaut werden. Bisher gibt es kein Nvidia-Rechenzentrum in Europa."
   },
   {
    "titel": "KI-Rechenzentren: So gravierend könnten die Folgen des Bau-Booms werden",
@@ -204,7 +211,7 @@
    "link": "https://netzpolitik.org/2026/ki-rechenzentren-so-gravierend-koennten-die-folgen-des-bau-booms-werden/",
    "datum": "2026-12-16T04:53:00+00:00",
    "thema": "Rechenzentren",
-   "text": "Neue Analysen warnen vor gravierenden Umweltfolgen, falls Rechenzentren wie geplant massiv ausgebaut werden. Die EU und die Bundesregierung wollen die Kapazitäten deutlich erhöhen. Journalisten von Investigate Europe, der NGO Data for Good und der Beratung Hubblo schätzen den europäischen Strombedarf derzeit auf rund 77 Terawattstunden pro Jahr. Bei Verwirklichung aller Projekte wären es 733 Terawattstunden."
+   "text": "Neue Analysen warnen vor gravierenden Umweltfolgen, falls Rechenzentren so stark ausgebaut werden wie geplant. Laut Investigate Europe, Data for Good und Hubblo verbrauchen Rechenzentren in Europa derzeit etwa 77 Terawattstunden jährlich. Mit allen geplanten Projekten könnte sich dieser Bedarf auf 733 Terawattstunden fast verzehnfachen. Die Recherche-Partner erfassten mehr als 2.900 aktive und geplante Rechenzentren in 32 Ländern."
   },
   {
    "titel": "Wie die Universitäten sich im KI-Zeitalter verändern müssen",
@@ -236,7 +243,7 @@
    "link": "https://www.heise.de/news/UBTech-will-humanoiden-Walker-S3-Roboter-in-der-Rettung-einsetzen-11562512.html",
    "datum": "2026-12-16T00:40:00+00:00",
    "thema": "Roboter",
-   "text": "Das chinesische Robotikunternehmen UBTech plant, seinen humanoiden Roboter Walker S3 auch bei Rettungsmissionen einzusetzen, an der Seite von Menschen. Ein Demo-Video zeigt eine mögliche Szene mit verschütteten Bergleuten. Die gezeigten Sequenzen stammen aus einer inszenierten Übung, die UBTech als Fähigkeitstest bezeichnet. Der Roboter ist 1,74 Meter groß und wiegt 59,3 Kilogramm. Im Vergleich zum Vorgänger ist er 14,3 Prozent leichter."
+   "text": "Das chinesische Robotikunternehmen UBTech plant, seinen humanoiden Roboter Walker S3 bei Rettungsmissionen an der Seite von Menschen einzusetzen. Ein Demo-Video zeigt einen Einsatz bei der Rettung verschütteter Bergleute, der laut UBTech eine inszenierte Übung und ein Fähigkeitstest ist. Der Roboter ist etwa 1,74 Meter groß, wiegt 59,3 Kilogramm und besitzt 51 Freiheitsgrade."
   },
   {
    "titel": "LG CLOiD: Der Roboter-Livestream zur CES beginnt um 17 Uhr",
@@ -376,6 +383,13 @@
    "text": "Die Affäre von Nvidia-CEO Jensen Huang mit einer Frau, die US-Behörden verdächtigen, für China zu spionieren, hat eine intensive Überprüfung der Lieferkette ausgelöst. US-Staatsanwälte werfen dem Unternehmen Megaspeed vor, geholfen zu haben, Nvidia-High-End-Chips nach China umzuleiten; Megaspeed weist dies zurück. Nvidia lagert die Fertigung überwiegend an Werke in Asien aus."
   },
   {
+   "titel": "Tesla baut an seiner nächsten",
+   "quelle": "NTG24",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNYW1NQU40Y0YyRHE5TjM0V2l5RWZ1eU5KanI2RmJpdkhEOWRpbTdwcUhrMlNiU0ZVWm80RDhHUm1HTU5na2JLb0R5bi1GQkRZa0dRN0lJeTQ1clo2cVY0VUJULTVtQ2ZLYl9YeGV4TDNveDVQVVY4OEVXMEhyTkNRTlhrUWhfVzlIOC1sVnFoTUNuZW52VUE?oc=5",
+   "datum": "2026-12-15T09:47:23+00:00",
+   "thema": "Selbstfahrend"
+  },
+  {
    "titel": "Vantage gibt Rechenzentrumspläne in Groß-Gerau auf",
    "quelle": "DataCenter-Insider",
    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPSUUxQjRvOVJnUGJSRTdDODVmV29jQ2Z3ZTZGczlKMnRWS0ZxMjhaQ0QtcE5SUDVldlJ1bkx1dUg5RFY0ZEtYWW5OcnJtRG04cFd5Z3l5bTM0cDNwbTdOZWswRS1ONkpFMW1FTjVfN0xYVktsdjBMWWdLamk5VndRQjJieTZFcW9XUjAwRnBQSGpMWEl0ZW5xNGx1bHJBZjVIdlhicUxZZkxkc3FRblYxb1pmTVpic2dzVkJMdlZWTQ?oc=5",
@@ -412,20 +426,6 @@
    "datum": "2026-12-15T06:34:00+00:00",
    "thema": "Handel",
    "text": "Nach Vorwürfen über die Umleitung von Nvidia-Chips nach China wird die Lieferkette des Konzerns überprüft. US-Staatsanwälte werfen dem in Singapur ansässigen Unternehmen Megaspeed vor, geholfen zu haben. Megaspeed weist dies zurück. Jensen Huang kehrte elf Tage nach seinem Rücktritt zurück. Nvidia lässt Chips überwiegend in asiatischen Werken fertigen, beim Partner TSMC. Nvidia erklärte, die Produktion in den USA auszuweiten."
-  },
-  {
-   "titel": "Tesla Assisted Driving: EU-Zulassung für Fahrassistenzsystem – bald auch in Deutschland",
-   "quelle": "Süddeutsche Zeitung",
-   "link": "https://www.sueddeutsche.de/wirtschaft/tesla-fahrassistenzsystem-eu-zulassung-autonomes-fahren-deutschland-li.3596667",
-   "datum": "2026-12-15T05:33:00+00:00",
-   "thema": "Selbstfahrend"
-  },
-  {
-   "titel": "Der Winbot W2S Omni braucht dank Akkustation keine Steckdose direkt am Fenster. Bei Amazon ist das Set für 278,55 Euro inklusive Versand gelistet",
-   "quelle": "COMPUTER BILD",
-   "link": "https://www.computerbild.de/artikel/deals-haus-garten-fensterputzroboter-ecovacs-winbot-w2s-omni-amazon.-42516257.html",
-   "datum": "2026-12-15T05:20:00+00:00",
-   "thema": "Pflege und Alltag"
   },
   {
    "titel": "Autonomes Fahren: EU gibt grünes Licht für Teslas neues Fahrassistenzsystem",
@@ -556,6 +556,13 @@
    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxONlU2U1ZzNGZpM3VXeFZ4SF9SMnJQOVZISjZBYW5iMmZJSHlvRnZJLUVTcFNYeHFvSnRRM042TncxU1JjeTlTMlE0WVBGdmxzRS1uOU9mQUdpelUzNldlc09qYWROZ0JzSVR0NkVxWFc2UG5wX1lsWEJDRk9QdkFLNXFiTUdRendOM1pFVkcta1hNME5XRkRTeHFn?oc=5",
    "datum": "2026-12-14T09:36:30+00:00",
    "thema": "Handel"
+  },
+  {
+   "titel": "Humanoide Roboter: So arbeitet der I-Bot 2.0 bei PIA Automation in Amberg",
+   "quelle": "Oberpfalz TV",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPbEhVQmdLbU5GTWFfQ0U2YWZ3RjM0VVFqQ3RwMlV4UDBHMXFkTUZjM2otU1NoYTZ5emZDbHhpU0NTU1pEbm9MZHJvRUtpaEUzMlpPekZLajNpZW9LeDQ4X2lMSkcyMDBzc0xWYkllWHJaSjNJZDJnRVJEWUJwOEo3Qk9WTFpLaXJELUhYTW9rakVfT25yTy1zM3VIZ2tSNUVX?oc=5",
+   "datum": "2026-12-14T09:28:00+00:00",
+   "thema": "Roboter"
   },
   {
    "titel": "Sauber ins neue Jahr: Amazon verkauft Roborock-Putzhelfer mit Rabatt",
@@ -743,13 +750,6 @@
    "text": "Die Tragikomödie von Doris Dörrie zeigt eine Zukunft im Jahr 2030, in der Roboter in der Altenpflege arbeiten. Die 80-jährige Hauptfigur, gespielt von Angela Winkler, lehnt die Maschinen zunächst ab. Später engagiert ihre Tochter einen humanoiden Pflegeroboter. Der Film zeigt Nutzen und Gefahr solcher Systeme. Im Alterszentrum Platten Meilen testete man 2025 einen ferngesteuerten Prototyp namens Robody."
   },
   {
-   "titel": "iRobot Roomba j9+ - 60 Tage weniger Staubbeutel wechseln",
-   "quelle": "ad-hoc-news.de",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxONlZ1NTBHUWxZQU1fdVBsY3FiMTlLS2JKb0hSRjdBUVJIVUlwclQwdlNDSXFmaXFKM1NCTUNBYmlTM1c3S2VrdUlPZ09GYkg3eVV0cUxmS0NYeWJxTFkxVVhMQ1pOeHI3X2k4ZzZpSWZzTmlfTHdQNndrVXoxZi0tR21JMFhodWMyekNXVHpNbXJlYjBMNzU4Ukxia0RCU29GalhyM2o1UVgyOGFtSnc?oc=5",
-   "datum": "2026-12-12T20:29:07+00:00",
-   "thema": "Pflege und Alltag"
-  },
-  {
    "titel": "Autonomes Fahren auf dem Land: Endlich nicht mehr auf den Bus warten",
    "quelle": "DIE ZEIT",
    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQN0JBM2FEUzBlRk5RY2ZMMk1xak9vNE1vMTZBc1BQUW5kdkNjUVNUTDhCMHRFbWs5ZFM4WDhUaWp1R2VWc3ZOZEtPejBFVnd3SEFodm5BelBZMm5BOWxPSHhZWHZ3N0RScklOOWtFSjdJSG5FMi1La0FCTHpucVdQQldhXzM0Wk1PeUdFa0FMaw?oc=5",
@@ -769,6 +769,13 @@
    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNVTY0MkNYV3ZfU1pDMS0xMzBQRWU3Y1dDMHJSbDh0LXM2UVBVVkNJRldQaktkdU9tWXN5WDEzbVJMcmxBVVZ2eDhXVHFLcEJseHZQOVgxdkszb3lNNmFOcHVzM2RDSjVpb0tiOHR1UUhJRGFsRUJreVhoU2w3MklGT1ZnWEE?oc=5",
    "datum": "2026-12-12T15:07:48+00:00",
    "thema": "Selbstfahrend"
+  },
+  {
+   "titel": "iRobot Roomba j9+ - 60 Tage weniger Staubbeutel wechseln",
+   "quelle": "AD HOC NEWS",
+   "link": "https://www.ad-hoc-news.de/wirtschaft/produkte/irobot-roomba-j9-60-tage-weniger-staubbeutel-wechseln/70668573",
+   "datum": "2026-12-12T13:29:00+00:00",
+   "thema": "Pflege und Alltag"
   },
   {
    "titel": "Autonomes Fahren auf dem Land: Bei Anruf: Bus!",
@@ -856,7 +863,7 @@
    "link": "https://www.wiwo.de/technologie/digitale-welt/anthropic-claude-in-microsoft-copilot-start-fuer-eu-firmen/100276366.html",
    "datum": "2026-12-12T03:58:00+00:00",
    "thema": "Roboter",
-   "text": "Microsoft schaltet die KI-Modelle von Anthropic in Copilot für Unternehmen in der EU und der EFTA frei. Seit dem 9. Dezember 2026 sind sie standardmäßig für alle Nutzer aktiv, sofern Administratoren nichts anderes festgelegt haben. Laut Microsoft sollen Anfragen an Claude Opus 5.5 und Claude Sonnet 5.5 innerhalb der EU-Datengrenze verarbeitet werden. Unternehmen können den Zugriff jederzeit wieder deaktivieren."
+   "text": "Microsoft hat die KI-Modelle von Anthropic in Copilot für Unternehmen in der EU und der EFTA freigeschaltet. Seit dem 9. Dezember 2026 sind sie standardmäßig verfügbar, sofern Administratoren keine andere Auswahl getroffen haben. Nach Angaben von Microsoft sollen Claude-Anfragen innerhalb der EU Data Boundary verarbeitet werden. Dies gilt zunächst für Claude Opus 5.5 und Claude Sonnet 5.5."
   },
   {
    "titel": "Viettel präsentiert seine KI-Infrastruktur auf der Internationalen Verteidigungsausstellung.",
@@ -929,17 +936,17 @@
    "thema": "Handel"
   },
   {
-   "titel": "Hyundai bringt fahrerlose Robotaxis auf die Uber-Plattform",
-   "quelle": "AutomotiveIT",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOVmhfZUlLWDFCcUJGVnNjcEJ4Rjl6V3lobEoxZkRlYVI1SU9sNlNyZTBCQjVwLW9tMnk0cDRmY2FaQTZrWHBhMlFvWUE5TmV0TTVVWXhuU082cmZKcGRCT2JERWhfeFhNSlpKTmxkUnVNYmk1NEF2djlvUlRMb0dCMVQ0Wjg2azZPS0VNUElHZXQ2SVNRNmtNcGkxd2R1TzhNWHdYamZfQk5mYVpocExoeQ?oc=5",
-   "datum": "2026-12-11T10:38:00+00:00",
-   "thema": "Selbstfahrend"
-  },
-  {
    "titel": "Fahrerlose Uber-Taxis: Wenn der Mensch am Steuer überflüssig werden soll",
    "quelle": "Taxi Heute",
    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOTUZBXzAxX1JLYThnYjdSdHQ2Vy1XREpLeldOSk00RER2bFJlNDZxYVRYUUNRSVgwQk5kdzl2OUhlRFplWHdxSFdvTXhhOGxISUwwbFVKcUt1aTFRb3BUTDc5cWFWTThCOVNYdXRJMlJVZ0RZSjZiREpKX3RtRW1oZG1KUVhxOWNBc2NnNDJwS0pnbUY5X0t3ZC1vYVVpWFp1a3RYTzFpcWdmRW1iVHhUTmFzWVpwRWEwLVE?oc=5",
    "datum": "2026-12-11T10:34:00+00:00",
+   "thema": "Selbstfahrend"
+  },
+  {
+   "titel": "Uber-Robotaxi in Las Vegas: Motional startet den Dienst",
+   "quelle": "NeoTeo",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQNHZyUE85QnJtdTBUend5M3lTanpSbUpOV3hsMnNZNnBVeDFGTDYtRmp0dFY5bzlRejhON0dPN2ZQQVFwbV90c3lSempFcUFwSVM5YnVjcU5nZUJsUDIyUWNEdjJuSXVYc1Bac0cxdGxVcU1WZGw4UHF3OHloQlVmMmNreWJ5NVMzSnc?oc=5",
+   "datum": "2026-12-11T10:16:35+00:00",
    "thema": "Selbstfahrend"
   },
   {
@@ -948,7 +955,7 @@
    "link": "https://www.n-tv.de/wirtschaft/Bericht-Nvidia-Chips-in-China-in-grossem-Stil-im-Einsatz-id31637185.html",
    "datum": "2026-12-11T09:15:00+00:00",
    "thema": "Handel",
-   "text": "Laut einem Bericht des Spiegel werden Hochleistungschips von Nvidia in China regelmäßig für künstliche Intelligenz eingesetzt, trotz US-Sanktionen und Ausfuhrkontrollen. Genannt werden das National Supercomputing Center in Tianjin mit mindestens acht H100-Prozessoren sowie ein Rechenzentrum in Golmud mit geplanten 1920 Servern. Nvidia und Huang erklären, davon nichts gewusst zu haben. Nvidia beantwortete eine Anfrage nicht."
+   "text": "Laut Recherchen des Spiegel setzt China trotz bestehender US-Sanktionen und Ausfuhrkontrollen regelmäßig KI-Prozessoren von Nvidia ein. Ausschreibungsdaten und interne Systemprotokolle zeigen dies unter anderem für Forschungseinrichtungen und die Überwachungssoftware einer Firma aus Hangzhou. Nvidia und Jensen Huang bestreiten, davon gewusst zu haben. Nvidia und die US-Regierung haben sich bisher nicht geäußert. Der Verdacht des systematischen Chipschmuggels steht im Raum."
   },
   {
    "titel": "Die versteckten Kosten von KI-Rechenzentren, über die niemand spricht",
@@ -1008,6 +1015,13 @@
    "datum": "2026-12-11T03:48:00+00:00",
    "thema": "Rechenzentren",
    "text": "Amazon Web Services (AWS) will Bedenken gegen ein geplantes Rechenzentrum in Baruth/Mark südlich von Berlin ausräumen. Nach Angaben des Unternehmens arbeitet der Betrieb wassersparend und nutzt nur aufbereitetes Abwasser. Eine Bürgerinitiative lehnt die Ansiedlung bislang ab. Die Umsetzung ist noch nicht gesichert, und für das Projekt muss Wald gerodet werden. Im Januar ist eine Bürgerversammlung geplant."
+  },
+  {
+   "titel": "Gläserne Manufaktur in Dresden wird zentraler Chip-Entwickler für VW-Konzern",
+   "quelle": "MDR",
+   "link": "https://www.mdr.de/nachrichten/sachsen/dresden/dresden-radebeul/chip-entwicklung-forschung-testen,audio-vw-glaeserne-manufaktur-100.html",
+   "datum": "2026-12-11T02:59:00+00:00",
+   "thema": "Pflege und Alltag"
   },
   {
    "titel": "KI-Chip-Schmuggel nach China: Nvidia ergreift Massnahmen",
@@ -1073,17 +1087,17 @@
    "thema": "Selbstfahrend"
   },
   {
-   "titel": "Verkehrsminister Bilger will Robotaxis - möglichst schnell und möglichst viele",
-   "quelle": "Auto Motor und Sport",
-   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNQjZ5WFZ5eEg1WVF6d1pXYXV0cGZoZHpuSExWaldoYVZTTVNjbjQ0Uzc4R3oxS3A1YS1TSnlDS3R3YzZBYWNVdzNTRHhfM2VkOHNuVzJTd1hWMDFaTkpadHFmTFJhaGZ3VXdXc0MxeDE1VmJkU0dCT3VmOWFva0ZCc3g5ZFZZTlpLMUpnQlpsZnp3RmRPb2ZTTVpUUDl6VjJhQnNBUHZGbmdGNmVmQnpCS0dWbmFFSDRCWTB1WEhFaW9heHhIcWNEOXhUem1CbWstMjZuOGxWZU9XWThoMTdxeVVR?oc=5",
-   "datum": "2026-12-10T10:18:33+00:00",
-   "thema": "Selbstfahrend"
-  },
-  {
    "titel": "Autonomes Fahren: Schon bei der Ankunft des Verkehrsministers offenbart sich das Problem, das er lösen muss",
    "quelle": "WELT",
    "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNZHJrVkRyakt0ai1aQVdMMXpEQm1KbUNQRU1HVGdSQ0Y0QXE0bmktZTBIZGFER09JZ3k4bk9ya3lGZzVva3hnVHNnNW5nODB6SFZPZFFSbVhWUGYwU0lJLXhNMjNkVHNKVmdMcnprZndWVTlNbGxYZEFhRWpHdnl5dEhrYnYzNWd5YXVuWlZLdzZRZGM3aFBESHZoMkFBcjlRQTlxQWRYMjJCSGNicFdwb2x1MHNianJmSU9mWjJtZGZ5OHdSc3NJSk5JQ0hJOVlCR1RGWTBhUG0teUxkUC05dFlhOE1rckNaYzVwOEF0S0Zma3dTcE91cjVmcjZDNzdrb01tUQ?oc=5",
    "datum": "2026-12-10T09:57:49+00:00",
+   "thema": "Selbstfahrend"
+  },
+  {
+   "titel": "Bund will autonomes Fahren im Regelbetrieb erleichtern",
+   "quelle": "electrive.net",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOWmhhQ3lPUU5NQjFNNnpXMXRZUGVUc2JNLWpfeHpzSnYtVTFpT0trVkMtdmVpZ1kzT2lyb1RCamNzWmdBYzlXMXBWU2liZUlJQk5vX1pHVWJ2Mlg1bjh0SVFpY0x6MUtfRU5DcnlUNTUzY2NfNFFDMk44RzlsaUV2cw?oc=5",
+   "datum": "2026-12-10T09:30:00+00:00",
    "thema": "Selbstfahrend"
   },
   {
