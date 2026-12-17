@@ -28,7 +28,7 @@ jobs:
           git add news*.json china.json china.en.json china nachrichten videos index.html feed.xml sitemap.xml
           git diff --cached --quiet && exit 0
           git commit -m "Nachrichten $(date +%F)"
-          git pull --rebase -q
+          git pull --rebase -X theirs -q
           git push
       - run: sleep 90 && python scripts/seiten_bauen.py melden
         if: github.ref == 'refs/heads/main'
