@@ -1,0 +1,39 @@
+<!DOCTYPE html><html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>Besucherzahlen der PAI-Seiten</title><link rel="stylesheet" href="fonts/fonts.css">
+<style>
+*{box-sizing:border-box}body{margin:0;font:17px/1.55 Inter,sans-serif;color:#0b1220;background:#fff}
+header{background:#1148d6;color:#fff;padding:22px max(16px,calc(50vw - 560px))}header a{color:#fff}h1{font:700 clamp(28px,6vw,40px)/1.15 "Playfair Display",serif;margin:0 0 6px}header p{margin:0}
+main{padding:26px max(16px,calc(50vw - 560px)) 60px}h2{font:700 25px/1.2 "Playfair Display",serif;margin:44px 0 12px}
+label{display:block;font-weight:600;margin-bottom:6px}select{font:600 17px Inter,sans-serif;min-height:48px;padding:8px 12px;border:1px solid #8794ab;border-radius:14px;background:#fff;width:100%;max-width:340px}
+.k{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:24px 0 0}.k div{background:#eaf1ff;border-radius:14px;padding:14px 16px}.k b{display:block;font:700 clamp(28px,8vw,42px)/1.1 "Playfair Display",serif}.k span{font-size:15px;color:#3d4a60}
+table{border-collapse:collapse;width:100%}th,td{text-align:right;padding:11px 6px;border-bottom:1px solid #d9e0ec;font-variant-numeric:tabular-nums}th:first-child,td:first-child{text-align:left;padding-left:0;overflow-wrap:anywhere}th{font-size:15px;color:#3d4a60}
+.v{display:flex;align-items:flex-end;gap:2px;height:170px;border-bottom:1px solid #8794ab;margin-top:8px}.v i{flex:1;background:#1148d6;border-radius:4px 4px 0 0;min-height:2px}.v i.n{background:#d9e0ec}.vx{display:flex;justify-content:space-between;font-size:15px;color:#3d4a60;margin-top:6px}
+.z{display:grid;gap:0 60px;grid-template-columns:1fr 1fr}.m{color:#3d4a60;font-size:16px}.b{display:flex;flex-wrap:wrap;gap:8px}.b a{display:inline-flex;align-items:center;min-height:44px;padding:6px 14px;border:1px solid #1148d6;border-radius:14px;color:#1148d6;text-decoration:none;font-weight:600}
+@media(max-width:760px){.z{grid-template-columns:1fr}}
+</style></head><body>
+<header><h1>Besucherzahlen</h1><p id="s">Wird geladen …</p></header>
+<main><label for="w">Welche Seite?</label><select id="w"><option value="">Alle zehn Seiten</option></select>
+<div class="k"><div><b id="k0">–</b><span>Besuche heute</span></div><div><b id="k1">–</b><span>letzte 7 Tage</span></div><div><b id="k2">–</b><span>letzte 30 Tage</span></div></div>
+<h2>Besuche pro Tag</h2><div class="v" id="v" role="img"></div><div class="vx"><span id="x0"></span><span>heute</span></div>
+<div id="sn"><h2>Alle Seiten im Vergleich</h2><table><thead><tr><th>Seite</th><th>Heute</th><th>7 Tage</th><th>30 Tage</th></tr></thead><tbody id="t"></tbody></table></div>
+<h2>Meistgelesen in 30 Tagen</h2><table><thead><tr><th>Seite</th><th>Aufrufe</th></tr></thead><tbody id="p"></tbody></table>
+<div class="z"><div><h2>Länder</h2><table><thead><tr><th>Land</th><th>Besuche</th></tr></thead><tbody id="l"></tbody></table></div><div><h2>Woher sie kommen</h2><table><thead><tr><th>Herkunft</th><th>Besuche</th></tr></thead><tbody id="q"></tbody></table></div></div>
+<h2>Was wird gezählt?</h2><p class="m">Ein Besuch beginnt, wenn jemand von außen auf eine Seite kommt, zum Beispiel über Google. Klickt er danach weiter, zählen nur die Aufrufe hoch. Wer morgens und abends kommt, zählt zweimal. Suchroboter werden möglichst aussortiert. Wer einen Werbeblocker benutzt, fehlt oft. Die Zahlen beginnen am 17. Dezember 2026.</p>
+<h2>Eigene Besuche nicht mitzählen</h2><p class="m">Tippen Sie auf jede Seite einmal. Das gilt für diesen Browser auf diesem Gerät.</p><div class="b" id="e"></div></main>
+<script>
+const S=["d-pai.de","at-pai.at","eu-pai.eu","usa-pai.com","uk-pai.com","dk-pai.dk","it-pai.com","no-pai.com","se-pai.com","us-pyai.com"],$=i=>document.getElementById(i),f=n=>n.toLocaleString("de"),e=s=>String(s).replace(/[&<>"]/g,c=>"&#"+c.charCodeAt(0)+";");
+const LN=new Intl.DisplayNames(["de"],{type:"region"}),land=c=>{try{return /^[A-Z]{2}$/.test(c)&&c!="XX"&&c!="T1"?LN.of(c):"unbekannt"}catch{return"unbekannt"}};
+const her=q=>q=="direkt"?"direkt oder unbekannt":/(^|\.)google\./.test(q)?"Google":/bing\.com$/.test(q)?"Bing":/duckduckgo/.test(q)?"DuckDuckGo":/youtube|youtu\.be/.test(q)?"YouTube":/chatgpt|openai/.test(q)?"ChatGPT":/perplexity/.test(q)?"Perplexity":/claude\.ai/.test(q)?"Claude":/(^|\.)(facebook|instagram|tiktok|linkedin|reddit)\./.test(q)?q.replace(/^(www|m|l|lm|out)\./,""):q.replace(/^www\./,"");
+for(const x of S){$("w").add(new Option(x,x));$("e").insertAdjacentHTML("beforeend",`<a href="https://${x}/?nichtzaehlen" target="_blank" rel="noopener">${x}</a>`)}
+let D;const plus=(T,n)=>{const d=new Date(T+"T12:00:00Z");d.setUTCDate(d.getUTCDate()-n);return d.toISOString().slice(0,10)};
+const zeilen=(L,k,n)=>{const m=new Map;for(const r of L)m.set(k(r),(m.get(k(r))||0)+n(r));return[...m].filter(x=>x[1]>0).sort((a,b)=>b[1]-a[1]).slice(0,15)};
+const tab=(i,L)=>$(i).innerHTML=L.length?L.map(([a,n])=>`<tr><td>${a}</td><td>${f(n)}</td></tr>`).join(""):'<tr><td colspan="2">Noch keine Daten</td></tr>';
+function zeig(){const w=$("w").value,n=r=>!w||r.seite==w,h=D.heute,sum=(s,t)=>D.tage.filter(r=>(!s||r.seite==s)&&r.tag>=plus(h,t)).reduce((a,r)=>a+r.b,0);
+[0,6,29].forEach((t,i)=>$("k"+i).textContent=f(sum(w,t)));
+const V=[...Array(30)].map((_,i)=>plus(h,29-i)).map(t=>[t,D.tage.filter(r=>n(r)&&r.tag==t).reduce((a,r)=>a+r.b,0)]),M=Math.max(1,...V.map(x=>x[1]));
+$("v").innerHTML=V.map(([t,x])=>`<i${x?"":' class="n"'} style="height:${x/M*100}%" title="${t.split("-").reverse().join(".")}: ${f(x)} Besuche"></i>`).join("");$("v").setAttribute("aria-label",`Besuche pro Tag, höchster Wert ${f(M)}`);$("x0").textContent=V[0][0].split("-").reverse().join(".");
+$("sn").hidden=!!w;$("t").innerHTML=S.map(s=>[s,sum(s,0),sum(s,6),sum(s,29)]).sort((a,b)=>b[3]-a[3]).map(r=>`<tr><td>${r[0]}</td><td>${f(r[1])}</td><td>${f(r[2])}</td><td>${f(r[3])}</td></tr>`).join("");
+tab("p",zeilen(D.pfade.filter(n),r=>`<a href="https://${e(r.seite+r.pfad)}">${e((w?"":r.seite)+(r.pfad=="/"?(w?"Startseite":""):r.pfad))}</a>`,r=>r.a));
+tab("l",zeilen(D.laender.filter(n),r=>e(land(r.land)),r=>r.b));tab("q",zeilen(D.quellen.filter(r=>n(r)&&r.quelle!="intern"),r=>e(her(r.quelle)),r=>r.b))}
+$("w").onchange=zeig;
+fetch("https://pai-zaehler.friesh.workers.dev/daten?tage=30").then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>{D=d;$("s").textContent="Stand "+new Date().toLocaleString("de",{dateStyle:"long",timeStyle:"short"})+" Uhr. Nicht verlinkt und nicht in Google.";zeig()}).catch(()=>$("s").textContent="Die Zahlen lassen sich gerade nicht laden. Bitte später noch einmal versuchen.");
+</script></body></html>

@@ -138,4 +138,9 @@ def melden():
 
 
 if __name__ == "__main__":
-    melden() if "melden" in sys.argv else main()
+    if "melden" in sys.argv:
+        melden()
+    else:
+        main()
+        import nachbau
+        nachbau.main()
