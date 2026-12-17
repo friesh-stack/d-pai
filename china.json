@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-17T06:57:01.188896+00:00",
+ "aktualisiert": "2026-12-17T07:01:08.525678+00:00",
  "meldungen": [
   {
    "titel": "XRZero-G1 lernt Aufgaben aus Menschenbewegungen: 740 Versuche, 18 Aufgaben",
@@ -72,6 +72,26 @@
    "datum": "2026-12-16T09:54:00+00:00"
   },
   {
+   "titel": "Galaxy General stellt eigenen Roboter vor, 1 Milliarde Yuan für Entwickler",
+   "text": "Am 9. Dezember stellte die Firma Galaxy General auf einer Konferenz ihren eigenen zweibeinigen Roboter in voller Größe vor. Bisher kam die Technik teils von Zulieferern und wurde mit Unitree entwickelt. Nun baut Galaxy General das Gerät selbst. Laut Bericht hängt die Firma beim Körper nun nicht mehr von anderen ab. Gleichzeitig wurden Software-Bausteine der Sparte AstraBrain verbessert: das Modell WAM 0.5, das Lernen mit echten Robotern (URA) und RoboPSer für geschickte Handgriffe. Die Anpassung am echten Roboter soll laut Bericht nun unter zehn Minuten statt mehrere Wochen dauern. Außerdem fließen 1 Milliarde Yuan in den Aufbau eines Entwicklernetzes. Geplant ist, 10.000 Entwickler auszubilden.",
+   "art": "Humanoide",
+   "bild": "p_h2",
+   "original": "具身/ AIR周报 | 银河通用补齐自研本体，DeepSeek 加码具身智能",
+   "quelle": "Leiphone",
+   "link": "https://www.leiphone.com/category/ai/8mvwMwimIPfsadho.html",
+   "datum": "2026-12-16T09:52:00+00:00"
+  },
+  {
+   "titel": "Anyverse Dynamics und iBen Robotics arbeiten an KI-Robotern für Fabriken zusammen",
+   "text": "Anyverse Dynamics und iBen Robotics haben eine langfristige Partnerschaft angekündigt. Anyverse entwickelt KI für echte Roboter. Die Partnerschaft umfasst neue Produkte, Einsätze in Betrieben und Verkauf im Ausland. Zunächst sollen die Roboter Material bewegen, Arbeitsplätze versorgen, Waren transportieren und Qualität prüfen. Anyverse liefert die Robotertechnik, iBen die Verknüpfung der Systeme und den Betrieb vor Ort. Laut den Firmen hat iBen fast 10.000 Roboter in Fabriken, Lagern und Dienstleistungen ausgeliefert. Kundenabläufe sollen ins Design einfließen, Einsatzdaten die Roboter verbessern. Ein gemeinsamer Ausschuss soll die Produktplanung abstimmen. Geplant sind Einsätze in Südostasien, Australien, Japan, Südkorea und Europa, etwa in Halbleiter-, Fertigungs-, Lager- und Handelsbranche. Offen bleibt, ob Lösungen aus einem Kundenbetrieb auch anderswo zuverlässig laufen.",
+   "art": "Industrie",
+   "bild": "autowerk",
+   "original": "Anyverse Dynamics partners with iBen Robotics to deploy embodied AI in factories and warehouses",
+   "quelle": "TechNode",
+   "link": "https://technode.com/2026/12/16/anyverse-dynamics-partners-with-iben-robotics-to-deploy-embodied-ai-in-factories-and-warehouses/",
+   "datum": "2026-12-16T08:44:55+00:00"
+  },
+  {
    "titel": "Duet: Action Intelligence lässt Mensch und Roboter im Hotel gemeinsam steuern",
    "text": "Action Intelligence hat am 15. Dezember das System Duet vorgestellt. Es soll Roboter in Hotels und Restaurants einsetzbar machen. Laut Firma erledigt das Programm die Aufgabe selbst, während Menschen aus der Ferne zusehen und bei Bedarf eingreifen. Ein Bediener kann nach Angaben der Firma sechs Roboter gleichzeitig beaufsichtigen. Im Hotel der Universität Nanjing in Suzhou füllten Roboter Zimmer auf, wischten Teller ab und deckten Tische. Beim Abwischen schaffte ein Roboter 532 Teller, bei 37 Eingriffen von Menschen, die je rund 7,6 Sekunden dauerten. Bei einem Dauerlauf von 5 Stunden und 20 Minuten machten die Eingriffe 1,46 Prozent der Zeit aus. Ab dem ersten Quartal 2027 will die Firma Produkte rund um Duet verkaufen.",
    "art": "KI und Chips",
@@ -80,6 +100,16 @@
    "quelle": "Pandaily",
    "link": "https://pandaily.com/action-intelligence-duet-human-robot-shared-deployment-system",
    "datum": "2026-12-16T02:02:15+00:00"
+  },
+  {
+   "titel": "Seres stellt Marke AIROB vor, Roboterhund für Verbraucher ab 17. Dezember geplant",
+   "text": "Der chinesische Autohersteller Seres hat die Marke AIROB vorgestellt. Sie soll Roboter für Industrie, Dienstleistungen und Verbraucher anbieten. Das erste Produkt für Verbraucher ist ein Roboter mit vier Beinen. Der Verkauf soll laut Unternehmen am 17. Dezember beginnen. Außerdem ist eine Industrieplattform geplant, mit einheitlicher Hardware, Software und einem Entwicklungspaket für Programmierer. In der eigenen Autofabrik arbeiten schon menschenähnliche Roboter, etwa bei Sichtprüfungen, Unterbodenkontrollen, Materialprüfung und beim Umgang mit Behältern. Nach Firmenangaben kann ein Roboter bei bestimmten Prüfaufgaben acht Stunden am Stück arbeiten. Die Neuausrichtung bringt Fahrzeugtechnik, Wahrnehmung und Bewegungssteuerung in die Robotik. Außerdem gibt es Roboter mit Rädern für Werksrundgänge und Serviceroboter in Showrooms.",
+   "art": "Industrie",
+   "bild": "apollo",
+   "original": "Seres launches AIROB robotics brand, with consumer robot dog due December 17",
+   "quelle": "TechNode",
+   "link": "https://technode.com/2026/12/15/seres-launches-airob-robotics-brand-with-consumer-robot-dog-due-december-17/",
+   "datum": "2026-12-15T09:09:28+00:00"
   },
   {
    "titel": "Noetix Robotics stellt Ganzkörperversion des menschenähnlichen Roboters X-Head 1 vor",
