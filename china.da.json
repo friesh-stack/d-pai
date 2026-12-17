@@ -1,0 +1,148 @@
+{
+ "aktualisiert": "2026-12-17T10:16:33.533422+00:00",
+ "meldungen": [
+  {
+   "titel": "Seres viser Brio, en firbenet robot med rullefødder til hverdagen",
+   "text": "Producenten Seres har på en begivenhed vist sin første firbenede robot til slutkunder, robotten Brio. Ifølge virksomheden skal den fungere som en personlig assistent i hverdagen, på rejser, under sport og i familien. Kroppen minder om en hund, og under fødderne sidder hjul. Forståelse og slutninger ud fra billede og sprog står modellen Doubao for. Ifølge firmaet registrerer enheden omgivelserne og styrer bevægelser direkte i selve enheden, mens komplekse opgaver overtages af skyen, altså fjerne computere. Over tid kan otte personligheder udvikles. Fem databeskyttelsesregler skal blandt andet udelukke skjult aflytning. Udgivelsesdato og tekniske data oplyser firmaet endnu ikke.",
+   "art": "Roboterhunde",
+   "bild": "hund",
+   "original": "赛力斯 AIROB 首款消费级四足机器人 Brio 首秀：搭载豆包模型，定位“全能物理 AI 助手”",
+   "quelle": "IT之家",
+   "link": "https://www.ithome.com/1/043/534.htm",
+   "datum": "2026-12-17T08:27:02+00:00",
+   "de": "Der Hersteller Seres hat auf einer Veranstaltung seinen ersten Vierbeiner für Endkunden gezeigt, den Roboter Brio. Laut Firmenangaben soll er als persönlicher Assistent Alltag, Reisen, Sport und Familie begleiten. Das Gehäuse ähnelt einem Hund, am Boden sind die Füße mit Rädern versehen. Das Verstehen und Schlussfolgern von Bild und Sprache übernimmt das Modell Doubao. Nach Angaben der Firma erfasst das Gerät die Umgebung und steuert Bewegungen direkt im Gerät, komplexe Aufgaben übernimmt die Cloud, also entfernte Rechner. Acht Persönlichkeiten lassen sich mit der Zeit entwickeln. Fünf Datenschutzregeln sollen unter anderem heimliches Mithören ausschließen. Erscheinungstermin und technische Daten nennt die Firma noch nicht."
+  },
+  {
+   "titel": "XRZero-G1 lærer opgaver af menneskers bevægelser: 740 forsøg, 18 opgaver",
+   "text": "Den kinesiske startup X Square Robot har præsenteret systemet XRZero-G1. Robotten lærer nye opgaver ved at se mennesker udføre dem, uden at der skal bruges rigtige robotter til det. En hovedenhed og to håndenheder registrerer bevægelser, billeder og fornemmelsen ved berøring. Dataene kan overføres til robotter med anderledes kropsbygning. I 740 forsøg med 18 opgaver opnåede systemet ifølge virksomheden i gennemsnit 80 procent succes ved fire opgaver med præcis kropskontakt. Ved seks bordopgaver, for eksempel at folde håndklæder og skrue flaskelåg af, var det 93,3 procent. Desuden udgav firmaet en samling med 100 timers læringsdata på Hugging Face, en platform for AI-modeller og data.",
+   "art": "KI und Chips",
+   "bild": "greifer",
+   "original": "X Square unveils XRZero-G1 to train robots directly from human movements",
+   "quelle": "TechNode",
+   "link": "https://technode.com/2026/12/17/x-square-unveils-xrzero-g1-to-train-robots-directly-from-human-movements/",
+   "datum": "2026-12-17T06:24:40+00:00",
+   "de": "Das chinesische Startup X Square Robot hat das System XRZero-G1 vorgestellt. Neue Aufgaben lernt der Roboter aus Vorführungen durch Menschen, ohne dass dafür echte Roboter vorgeführt werden müssen. Ein Kopfgerät und zwei Handgeräte erfassen Bewegungen, Bilder und das Tastgefühl bei Berührung. Die Daten lassen sich auf Roboter mit anderem Körperbau übertragen. In 740 Versuchen mit 18 Aufgaben erzielte das System laut Unternehmen bei vier Aufgaben mit präzisem Körperkontakt im Schnitt 80 Prozent Erfolg. Bei sechs Tischaufgaben, etwa Handtücher falten und Flaschendeckel abschrauben, waren es 93,3 Prozent. Außerdem veröffentlichte die Firma eine Sammlung mit 100 Stunden Lerndaten auf Hugging Face, einer Plattform für KI-Modelle und Daten."
+  },
+  {
+   "titel": "Shanghai fremmer køb af robotter og tager exoskeletter med i udskiftningsordningen",
+   "text": "Flere myndigheder i Shanghai har offentliggjort en plan for 2026 til 2028. Den skal bringe kunstig intelligens tættere på hverdagen. Ifølge en meddelelse fra 17. december skal salget af robotter, der opfatter deres omgivelser via sensorer, fremmes. Planlagt er udstillings-, uddannelses- og salgscentre samt testområder under reelle forhold. Til ældre og børn er der planlagt plejerobotter og AI-assistenter. Nyt er, at exoskeletter, altså bærbare støtteapparater, bliver en del af støtten til udskiftning af gammelt udstyr. Desuden skal biler med stort set automatisk kørsel hurtigere ud i serieproduktion. Intelligente lastbiler og busser skal også støttes som anvendelser.",
+   "art": "Regeln",
+   "bild": "vorstadt",
+   "original": "上海：将外骨骼机器人等智能康复辅具产品纳入以旧换新补贴范围",
+   "quelle": "IT之家",
+   "link": "https://www.ithome.com/1/043/366.htm",
+   "datum": "2026-12-17T06:07:09+00:00",
+   "de": "Mehrere Behörden in Shanghai haben einen Plan für 2026 bis 2028 veröffentlicht. Er soll Künstliche Intelligenz stärker in den Alltag bringen. Laut Meldung vom 17. Dezember soll der Verkauf von Robotern gefördert werden, die ihre Umgebung über Sensoren wahrnehmen. Geplant sind Ausstellungs-, Schulungs- und Verkaufszentren sowie Testfelder unter echten Bedingungen. Für ältere Menschen und Kinder sind Pflegeroboter und KI-Assistenten vorgesehen. Neu ist, dass Exoskelette, also tragbare Stützgeräte, in die Förderung für den Austausch alter Geräte aufgenommen werden. Außerdem sollen Autos mit weitgehend automatischem Fahren schneller in Serie gehen. Intelligente Lkw und Busse sollen als Anwendungen unterstützt werden."
+  },
+  {
+   "titel": "Ny national standard giver robotter en 20-cifret kode i Kina fra 2027",
+   "text": "Kinas markedstilsyn har godkendt en national standard for mærkning af robotter. Den træder i kraft 1. februar 2027. Ifølge den statslige tv-station CCTV skal hver enhed have sin egen kode. Koden består af 20 cifre: 5 til producenten, 7 til produktbeskrivelsen, 6 til det løbende serienummer og 2 til udvidelser og et kontrolciffer. Koden skal foreligge i tre former: digitalt lagret, læsbar for mennesker og læsbar for maskiner. Producenterne skal anbringe den på selve robotten samt på emballagen og følgedokumenterne. En platform for menneskelignende robotter havde i maj registreret over 100 virksomheder og mere end 28.000 enheder.",
+   "art": "Regeln",
+   "bild": "halle",
+   "original": "机器人将有数字身份，《机器人产品标识码》国标正式发布",
+   "quelle": "IT之家",
+   "link": "https://www.ithome.com/1/043/322.htm",
+   "datum": "2026-12-17T03:26:49+00:00",
+   "de": "Die chinesische Marktaufsicht hat eine nationale Norm für die Kennzeichnung von Robotern freigegeben. Sie gilt ab dem 1. Februar 2027. Laut dem Staatssender CCTV soll jedes Gerät einen eigenen Code bekommen. Dieser besteht aus 20 Stellen: 5 für den Hersteller, 7 für die Produktbeschreibung, 6 für die fortlaufende Seriennummer und 2 für Erweiterungen und eine Prüfziffer. Die Kennung muss in drei Formen vorliegen: digital gespeichert, für Menschen lesbar und für Maschinen lesbar. Hersteller bringen sie am Roboter selbst sowie auf Verpackung und Begleitunterlagen an. Eine Plattform für menschenähnliche Roboter hatte im Mai über 100 Unternehmen und mehr als 28.000 Geräte erfasst."
+  },
+  {
+   "titel": "Skydive fra OpenAI styrer robotter: 174 projekter og simuleret G1 på 37 sekunder",
+   "text": "Ifølge den kinesiske teknologiside IT Home er der siden OpenAI præsenterede Skydive den 14. december allerede samlet 174 projekter til robotter. Det første kommer fra et forskningslaboratorium ved Peking-universitetet og hedder PyRUA-Skydive. Det sender billeder fra flere kameraer 15 gange i sekundet til Skydive. Afstandsdata hjælper med at omregne klik på skærmen til positioner i rummet. Også tekstkommandoer og tastaturgenveje omsættes til bevægelser. Et hold fra Tutor Intelligence fik en robot med to arme til at rydde klodser ned i en kasse på cirka 66 sekunder. Desuden fik et hold en simuleret robot G1 fra virksomheden Unitree til at lægge en drikkedåse i en skuffe på 37 sekunder. Det er kun en simulation, altså en computermodel.",
+   "art": "KI und Chips",
+   "bild": "netz",
+   "original": "OpenAI 电脑操作 AI 工具 Skydive 破圈控制宇树机器人，37 秒把可乐放进抽屉",
+   "quelle": "IT之家",
+   "link": "https://www.ithome.com/1/043/240.htm",
+   "datum": "2026-12-17T02:22:57+00:00",
+   "de": "Laut der chinesischen Technikseite IT Home sind seit der Vorstellung von Skydive durch OpenAI am 14. Dezember bereits 174 Projekte für Roboter gesammelt. Das erste stammt von einem Forschungslabor der Universität Peking und heißt PyRUA-Skydive. Es schickt Bilder mehrerer Kameras 15-mal pro Sekunde an Skydive. Abstandsdaten helfen, Klicks auf dem Bildschirm in Positionen im Raum umzurechnen. Auch Textbefehle und Tastenkürzel werden in Bewegungen umgesetzt. Ein Team von Tutor Intelligence ließ einen Roboter mit zwei Armen Bausteine in rund 66 Sekunden in eine Schachtel räumen. Außerdem ließ ein Team einen simulierten Roboter G1 der Firma Unitree in 37 Sekunden eine Getränkedose in eine Schublade legen. Das ist nur eine Simulation, also ein Computermodell."
+  },
+  {
+   "titel": "Horizon Robotics præsenterer HoloAgent-1, software til robotnavigation og gribning",
+   "text": "Horizon Robotics præsenterede den 16. december HoloAgent-1, et softwaresystem til selvplanlægende robotter. Det kombinerer bevægelse, gribning og styring af én eller flere robotter. En stor sprogmodel planlægger trinene, vælger værktøjer og kontrollerer resultatet. Systemet gennemgår logfiler, finder årsagerne til fejl og justerer styringen. Målet er, at andelen af vellykkede opgaver stiger, oftest uden ny træning af basismodellen. Ifølge Horizon steg andelen af vellykkede opgaver i testen R2R-CE Rand100 fra 80 til 86 procent. Med yderligere ændringer i planlægningsmodellen blev det 93 procent. I testen RoboDojo steg andelen af vellykkede grebsopgaver uden ekstra træning fra 25,5 til 39,5 procent. Programkoden er endnu ikke offentliggjort, men projektsiden på GitHub er det.",
+   "art": "KI und Chips",
+   "bild": "netz",
+   "original": "Horizon Robotics Lab Releases HoloAgent-1 Embodied Agent Framework for Navigation and Manipulation",
+   "quelle": "Pandaily",
+   "link": "https://pandaily.com/horizon-robotics-lab-holoagent-1-embodied-agent-framework",
+   "datum": "2026-12-17T02:03:30+00:00",
+   "de": "Horizon Robotics stellte am 16. Dezember HoloAgent-1 vor, eine Software für selbst planende Roboter. Sie verbindet Fortbewegung, Greifen und die Steuerung eines oder mehrerer Roboter. Ein großes Sprachmodell plant die Schritte, wählt Werkzeuge und prüft das Ergebnis. Das System wertet Protokolle aus, findet Fehlerursachen und passt die Steuerung an. So soll der Anteil gelungener Aufgaben steigen, meist ohne neues Training des Basismodells. Nach Angaben von Horizon stieg der Anteil gelungener Aufgaben beim Test R2R-CE Rand100 von 80 auf 86 Prozent. Mit weiteren Änderungen am Planungsmodell waren es 93 Prozent. Im Test RoboDojo stieg der Anteil gelungener Greifaufgaben ohne Zusatztraining von 25,5 auf 39,5 Prozent. Der Programmcode ist noch nicht veröffentlicht, die Projektseite auf GitHub schon."
+  },
+  {
+   "titel": "KI og robotter fremskynder plantevalg i Kina",
+   "text": "I et drivhus i Beijing overfører en robot med en fin pensel pollen mellem planter på cirka ti sekunder. GEAIR registrerer vækst og bladfarve og noterer resultaterne. Ifølge Instituttet for Genetik og Udviklingsbiologi ligger succesraten over 70 procent pr. forsøg. Ved sojabønner, som er ændret ved genredigering, så de ikke selv kan bestøve sig, blev tiden for overførsel af pollen mellem planter i forsøgene forkortet med cirka 70 procent. Robotten udvides i øjeblikket, så den også kan håndtere høsten. En virksomhed i Shanghai bruger AI til at teste millioner af genetiske kombinationer på computer, før der sås. Ifølge virksomheden kan risavl dermed forkortes med tre til fem år.",
+   "art": "KI und Chips",
+   "bild": "labor",
+   "original": "How AI and robotics are speeding up crop breeding in China",
+   "quelle": "CGTN",
+   "link": "https://news.cgtn.com/news/2026-12-16/How-AI-and-robotics-are-speeding-up-crop-breeding-in-China-1SVrPzsFXsQ/p.html",
+   "datum": "2026-12-16T12:49:26+00:00",
+   "de": "In einem Gewächshaus in Peking überträgt ein Roboter mit einem feinen Pinsel Pollen zwischen Pflanzen, in etwa zehn Sekunden. GEAIR erkennt Wuchs und Blattfarbe und protokolliert die Ergebnisse. Laut dem Institut für Genetik und Entwicklungsbiologie liegt die Erfolgsquote bei über 70 Prozent pro Durchgang. Bei Sojabohnen, die per Genbearbeitung so verändert wurden, dass sie sich nicht selbst bestäuben, verkürzte sich in Versuchen die Zeit für die Übertragung von Pollen zwischen Pflanzen um rund 70 Prozent. Der Roboter wird derzeit um die Ernte erweitert. Ein Unternehmen aus Schanghai nutzt KI, um Millionen genetischer Kombinationen am Computer zu prüfen, bevor gesät wird. Laut der Firma lässt sich die Reiszüchtung dadurch um drei bis fünf Jahre verkürzen."
+  },
+  {
+   "titel": "Galbot præsenterer egen robot og investerer 1 milliard yuan i udviklere",
+   "text": "Den 9. december præsenterede virksomheden Galbot sin egen tobenede robot i fuld størrelse på en konference. Hidtil kom teknologien delvist fra leverandører og var udviklet sammen med Unitree. Nu bygger Galbot selv enheden. Ifølge rapporten er virksomheden nu ikke længere afhængig af andre, når det gælder kroppen. Samtidig er softwarekomponenter i afdelingen AstraBrain blevet forbedret: modellen WAM 0.5, læring med rigtige robotter (URA) og RoboPSer til smidige greb. Tilpasningen af den rigtige robot skal ifølge rapporten nu tage under ti minutter i stedet for flere uger. Desuden investeres 1 milliard yuan i opbygningen af et udviklernetværk. Planen er at uddanne 10.000 udviklere.",
+   "art": "Humanoide",
+   "bild": "p_h2",
+   "original": "具身/ AIR周报 | 银河通用补齐自研本体，DeepSeek 加码具身智能",
+   "quelle": "Leiphone",
+   "link": "https://www.leiphone.com/category/ai/8mvwMwimIPfsadho.html",
+   "datum": "2026-12-16T09:52:00+00:00",
+   "de": "Am 9. Dezember stellte die Firma Galbot auf einer Konferenz ihren eigenen zweibeinigen Roboter in voller Größe vor. Bisher kam die Technik teils von Zulieferern und wurde mit Unitree entwickelt. Nun baut Galbot das Gerät selbst. Laut Bericht hängt die Firma beim Körper nun nicht mehr von anderen ab. Gleichzeitig wurden Software-Bausteine der Sparte AstraBrain verbessert: das Modell WAM 0.5, das Lernen mit echten Robotern (URA) und RoboPSer für geschickte Handgriffe. Die Anpassung am echten Roboter soll laut Bericht nun unter zehn Minuten statt mehrere Wochen dauern. Außerdem fließen 1 Milliarde Yuan in den Aufbau eines Entwicklernetzes. Geplant ist, 10.000 Entwickler auszubilden."
+  },
+  {
+   "titel": "Anyverse Dynamics og iBen Robotics samarbejder om AI-robotter til fabrikker",
+   "text": "Anyverse Dynamics og iBen Robotics har annonceret et langsigtet partnerskab. Anyverse udvikler kunstig intelligens til fysiske robotter. Partnerskabet omfatter nye produkter, udrulning hos virksomheder og salg i udlandet. Til at begynde med skal robotterne flytte materiale, forsyne arbejdsstationer, transportere varer og kontrollere kvaliteten. Anyverse leverer robotteknologien, mens iBen står for at koble systemerne sammen og for driften på stedet. Ifølge virksomhederne har iBen leveret næsten 10.000 robotter til fabrikker, lagre og serviceydelser. Kundernes arbejdsgange skal indgå i designet, og data fra driften skal forbedre robotterne. Et fælles udvalg skal koordinere produktplanlægningen. Der er planlagt udrulninger i Sydøstasien, Australien, Japan, Sydkorea og Europa, blandt andet inden for halvledere, produktion, lagerdrift og detailhandel. Det er fortsat uklart, om løsninger fra én kundevirksomhed også fungerer pålideligt andre steder.",
+   "art": "Industrie",
+   "bild": "autowerk",
+   "original": "Anyverse Dynamics partners with iBen Robotics to deploy embodied AI in factories and warehouses",
+   "quelle": "TechNode",
+   "link": "https://technode.com/2026/12/16/anyverse-dynamics-partners-with-iben-robotics-to-deploy-embodied-ai-in-factories-and-warehouses/",
+   "datum": "2026-12-16T08:44:55+00:00",
+   "de": "Anyverse Dynamics und iBen Robotics haben eine langfristige Partnerschaft angekündigt. Anyverse entwickelt KI für echte Roboter. Die Partnerschaft umfasst neue Produkte, Einsätze in Betrieben und Verkauf im Ausland. Zunächst sollen die Roboter Material bewegen, Arbeitsplätze versorgen, Waren transportieren und Qualität prüfen. Anyverse liefert die Robotertechnik, iBen die Verknüpfung der Systeme und den Betrieb vor Ort. Laut den Firmen hat iBen fast 10.000 Roboter in Fabriken, Lagern und Dienstleistungen ausgeliefert. Kundenabläufe sollen ins Design einfließen, Einsatzdaten die Roboter verbessern. Ein gemeinsamer Ausschuss soll die Produktplanung abstimmen. Geplant sind Einsätze in Südostasien, Australien, Japan, Südkorea und Europa, etwa in Halbleiter-, Fertigungs-, Lager- und Handelsbranche. Offen bleibt, ob Lösungen aus einem Kundenbetrieb auch anderswo zuverlässig laufen."
+  },
+  {
+   "titel": "Duet fra Action Intelligence lader mennesker og robotter dele hotelarbejdet",
+   "text": "Action Intelligence har den 15. december præsenteret systemet Duet. Det skal gøre det muligt at bruge robotter på hoteller og restauranter. Ifølge firmaet klarer programmet opgaverne selv, mens mennesker følger med på afstand og griber ind ved behov. En operatør kan ifølge firmaet overvåge seks robotter samtidig. På hotellet ved Nanjing Universitet i Suzhou fyldte robotter værelser op, aftørrede tallerkener og dækkede borde. Ved afTørringen klarede en robot 532 tallerkener, med 37 indgreb fra mennesker, som hver varede cirka 7,6 sekunder. Ved en kørsel på 5 timer og 20 minutter udgjorde indgrebene 1,46 procent af tiden. Fra første kvartal 2027 ønsker virksomheden at sælge produkter omkring Duet.",
+   "art": "KI und Chips",
+   "bild": "laden",
+   "original": "Action Intelligence Launches Duet, a Human-Robot Shared Deployment System Tested in a Hotel",
+   "quelle": "Pandaily",
+   "link": "https://pandaily.com/action-intelligence-duet-human-robot-shared-deployment-system",
+   "datum": "2026-12-16T02:02:15+00:00",
+   "de": "Action Intelligence hat am 15. Dezember das System Duet vorgestellt. Es soll Roboter in Hotels und Restaurants einsetzbar machen. Laut Firma erledigt das Programm die Aufgabe selbst, während Menschen aus der Ferne zusehen und bei Bedarf eingreifen. Ein Bediener kann nach Angaben der Firma sechs Roboter gleichzeitig beaufsichtigen. Im Hotel der Universität Nanjing in Suzhou füllten Roboter Zimmer auf, wischten Teller ab und deckten Tische. Beim Abwischen schaffte ein Roboter 532 Teller, bei 37 Eingriffen von Menschen, die je rund 7,6 Sekunden dauerten. Bei einem Dauerlauf von 5 Stunden und 20 Minuten machten die Eingriffe 1,46 Prozent der Zeit aus. Ab dem ersten Quartal 2027 will die Firma Produkte rund um Duet verkaufen."
+  },
+  {
+   "titel": "Seres lancerer mærket AIROB, robothund til forbrugere vises frem 17. december",
+   "text": "Den kinesiske bilproducent Seres har præsenteret mærket AIROB. Det skal tilbyde robotter til industrien, serviceydelser og forbrugere. Det første produkt til forbrugere er en robot med fire ben. Den skal vises frem 17. december, mens pris og leveringstidspunkt stadig er uklare. Desuden er der planlagt en industriplatform med ensartet hardware, software og en udviklerpakke til programmører. På selskabets egen bilfabrik arbejder der allerede menneskelignende robotter, blandt andet til visuelle kontroller, undervognskontrol, materialekontrol og håndtering af beholdere. Ifølge virksomheden kan en robot arbejde otte timer i træk ved visse kontrolopgaver. Omlægningen bringer køretøjsteknik, sansning og bevægelsesstyring ind i robotteknologien. Der findes også hjulkørende robotter til rundvisninger i fabrikken og serviceroboter i showrooms.",
+   "art": "Industrie",
+   "bild": "apollo",
+   "original": "Seres launches AIROB robotics brand, with consumer robot dog due December 17",
+   "quelle": "TechNode",
+   "link": "https://technode.com/2026/12/15/seres-launches-airob-robotics-brand-with-consumer-robot-dog-due-december-17/",
+   "datum": "2026-12-15T09:09:28+00:00",
+   "de": "Der chinesische Autohersteller Seres hat die Marke AIROB vorgestellt. Sie soll Roboter für Industrie, Dienstleistungen und Verbraucher anbieten. Das erste Produkt für Verbraucher ist ein Roboter mit vier Beinen. Er soll am 17. Dezember vorgestellt werden, Preis und Liefertermin sind noch offen. Außerdem ist eine Industrieplattform geplant, mit einheitlicher Hardware, Software und einem Entwicklungspaket für Programmierer. In der eigenen Autofabrik arbeiten schon menschenähnliche Roboter, etwa bei Sichtprüfungen, Unterbodenkontrollen, Materialprüfung und beim Umgang mit Behältern. Nach Firmenangaben kann ein Roboter bei bestimmten Prüfaufgaben acht Stunden am Stück arbeiten. Die Neuausrichtung bringt Fahrzeugtechnik, Wahrnehmung und Bewegungssteuerung in die Robotik. Außerdem gibt es Roboter mit Rädern für Werksrundgänge und Serviceroboter in Showrooms."
+  },
+  {
+   "titel": "Nio får testtilladelse til kørsel på trin 3 med ES9 op til 120 km/t",
+   "text": "Bilproducenten Nio har ifølge egne oplysninger fået godkendelser til vejtest af betinget autonom kørsel (trin 3) for sin flagskibs-SUV ES9 i Shanghai og Hefei. Der må testes med op til 120 km/t, det højeste tilladte tempo på kinesiske motorveje. Tilladt er test på motorveje og hurtigveje ved ikke-ekstremt vejr, herunder skift af vognbane samt indkørsel og udkørsel. Nio vil dermed undersøge, hvor godt systemet opfatter omgivelserne og træffer beslutninger ved højere hastighed. Til seriebiler kræves først gældende regler og en produktgodkendelse, testtilladelser er ikke nok. Seks-sædet SUV over ES8 kom på markedet i Kina 27. maj, og 11. november var i alt 40.000 stykker leveret.",
+   "art": "Selbstfahrend",
+   "bild": "lkw",
+   "original": "Nio ES9 cleared for L3 autonomous driving tests at China's maximum highway speed limit",
+   "quelle": "CnEVPost",
+   "link": "https://cnevpost.com/2026/12/15/nio-es9-cleared-l3-tests-maximum-highway-speed-limit/",
+   "datum": "2026-12-15T07:58:01+00:00",
+   "de": "Der Autohersteller Nio hat nach eigenen Angaben für sein Flaggschiff-SUV ES9 Genehmigungen für Straßentests des bedingten autonomen Fahrens (Stufe 3) in Shanghai und Hefei erhalten. Getestet werden darf mit bis zu 120 km/h, dem höchsten erlaubten Tempo auf chinesischen Autobahnen. Erlaubt sind Tests auf Autobahnen und Schnellstraßen bei nicht extremem Wetter, auch Spurwechsel und Auf- und Abfahrten. Nio will so bei höherem Tempo prüfen, wie gut das System die Umgebung erkennt und Entscheidungen trifft. Für Serienautos braucht es erst erlaubte Vorschriften und eine Produktzulassung, Testgenehmigungen reichen nicht. Das Sechssitzer-SUV über dem ES8 kam am 27. Mai in China auf den Markt; am 11. November waren insgesamt 40.000 Stück ausgeliefert."
+  },
+  {
+   "titel": "Noetix Robotics viser fuld kropsversion af den menneskelignende robot X-Head 1",
+   "text": "Noetix Robotics præsenterede den 14. december en fuld kropsversion af sin menneskelignende robot X-Head 1. Serien får for første gang en komplet krop. Ifølge IT Home skal robotten kunne forstå brugernes ønsker og få tale, læbebevægelser, mimik, blik og hovedstilling til at passe sammen. Hovedet måler ifølge IT Home højst 56 centimeter i omkreds og kan styres via 30 bevægelsesakser i hoved og hals. Et styrekort kan styre op til 36 små motorer. Bevægelsesdata opdateres op til 100 gange i sekundet. Ifølge Gasgoo er kroppen let og kan stå uden ekstern støtte. Ifølge producenten er der desuden skabt en figur med en egen personlighed. Ifølge Gasgoo genbruger den over 90 procent af X-Head 1-delene. Pris og leveringstidspunkt er ifølge Gasgoo endnu ikke fastlagt. Et udviklerværktøj, SDK, understøtter Android, Ubuntu, Python og C++.",
+   "art": "Humanoide",
+   "bild": "p_h2",
+   "original": "Noetix Robotics Launches Full-Body Version of X-Head 1 Bionic Robot",
+   "quelle": "Pandaily",
+   "link": "https://pandaily.com/noetix-robotics-x-head-1-full-body-bionic-robot",
+   "datum": "2026-12-15T07:18:10+00:00",
+   "de": "Noetix Robotics hat am 14. Dezember eine Ganzkörperversion seines menschenähnlichen Roboters X-Head 1 vorgestellt. Die Serie bekommt erstmals einen vollständigen Körper. Laut IT Home soll der Roboter Nutzerwünsche verstehen und Sprache, Lippenbewegungen, Mimik, Blick und Kopfhaltung aufeinander abstimmen. Der Kopf hat laut IT Home höchstens 56 Zentimeter Umfang und lässt sich über 30 Bewegungsachsen in Kopf und Hals steuern. Eine Steuerplatine kann bis zu 36 kleine Motoren ansteuern. Bewegungsdaten werden bis zu 100-mal pro Sekunde aktualisiert. Laut Gasgoo ist der Körper leicht gebaut und kann ohne äußere Stütze stehen. Nach Herstellerangaben entstand außerdem eine Figur mit eigener Persönlichkeit. Laut Gasgoo nutzt sie über 90 Prozent der X-Head-1-Bauteile wieder. Preis und Liefertermin sind laut Gasgoo noch offen. Ein Werkzeugpaket für Entwickler, kurz SDK, unterstützt Android, Ubuntu, Python und C++."
+  }
+ ]
+}

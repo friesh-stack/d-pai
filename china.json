@@ -1,6 +1,16 @@
 {
- "aktualisiert": "2026-12-17T07:30:51.709947+00:00",
+ "aktualisiert": "2026-12-17T10:16:33.533422+00:00",
  "meldungen": [
+  {
+   "titel": "Seres zeigt Brio, einen Vierbeiner mit Rollfüßen für den Alltag",
+   "text": "Der Hersteller Seres hat auf einer Veranstaltung seinen ersten Vierbeiner für Endkunden gezeigt, den Roboter Brio. Laut Firmenangaben soll er als persönlicher Assistent Alltag, Reisen, Sport und Familie begleiten. Das Gehäuse ähnelt einem Hund, am Boden sind die Füße mit Rädern versehen. Das Verstehen und Schlussfolgern von Bild und Sprache übernimmt das Modell Doubao. Nach Angaben der Firma erfasst das Gerät die Umgebung und steuert Bewegungen direkt im Gerät, komplexe Aufgaben übernimmt die Cloud, also entfernte Rechner. Acht Persönlichkeiten lassen sich mit der Zeit entwickeln. Fünf Datenschutzregeln sollen unter anderem heimliches Mithören ausschließen. Erscheinungstermin und technische Daten nennt die Firma noch nicht.",
+   "art": "Roboterhunde",
+   "bild": "hund",
+   "original": "赛力斯 AIROB 首款消费级四足机器人 Brio 首秀：搭载豆包模型，定位“全能物理 AI 助手”",
+   "quelle": "IT之家",
+   "link": "https://www.ithome.com/1/043/534.htm",
+   "datum": "2026-12-17T08:27:02+00:00"
+  },
   {
    "titel": "XRZero-G1 lernt Aufgaben aus Menschenbewegungen: 740 Versuche, 18 Aufgaben",
    "text": "Das chinesische Startup X Square Robot hat das System XRZero-G1 vorgestellt. Neue Aufgaben lernt der Roboter aus Vorführungen durch Menschen, ohne dass dafür echte Roboter vorgeführt werden müssen. Ein Kopfgerät und zwei Handgeräte erfassen Bewegungen, Bilder und das Tastgefühl bei Berührung. Die Daten lassen sich auf Roboter mit anderem Körperbau übertragen. In 740 Versuchen mit 18 Aufgaben erzielte das System laut Unternehmen bei vier Aufgaben mit präzisem Körperkontakt im Schnitt 80 Prozent Erfolg. Bei sechs Tischaufgaben, etwa Handtücher falten und Flaschendeckel abschrauben, waren es 93,3 Prozent. Außerdem veröffentlichte die Firma eine Sammlung mit 100 Stunden Lerndaten auf Hugging Face, einer Plattform für KI-Modelle und Daten.",
@@ -50,6 +60,16 @@
    "quelle": "Pandaily",
    "link": "https://pandaily.com/horizon-robotics-lab-holoagent-1-embodied-agent-framework",
    "datum": "2026-12-17T02:03:30+00:00"
+  },
+  {
+   "titel": "KI und Roboter beschleunigen in China die Pflanzenzüchtung",
+   "text": "In einem Gewächshaus in Peking überträgt ein Roboter mit einem feinen Pinsel Pollen zwischen Pflanzen, in etwa zehn Sekunden. GEAIR erkennt Wuchs und Blattfarbe und protokolliert die Ergebnisse. Laut dem Institut für Genetik und Entwicklungsbiologie liegt die Erfolgsquote bei über 70 Prozent pro Durchgang. Bei Sojabohnen, die per Genbearbeitung so verändert wurden, dass sie sich nicht selbst bestäuben, verkürzte sich in Versuchen die Zeit für die Übertragung von Pollen zwischen Pflanzen um rund 70 Prozent. Der Roboter wird derzeit um die Ernte erweitert. Ein Unternehmen aus Schanghai nutzt KI, um Millionen genetischer Kombinationen am Computer zu prüfen, bevor gesät wird. Laut der Firma lässt sich die Reiszüchtung dadurch um drei bis fünf Jahre verkürzen.",
+   "art": "KI und Chips",
+   "bild": "labor",
+   "original": "How AI and robotics are speeding up crop breeding in China",
+   "quelle": "CGTN",
+   "link": "https://news.cgtn.com/news/2026-12-16/How-AI-and-robotics-are-speeding-up-crop-breeding-in-China-1SVrPzsFXsQ/p.html",
+   "datum": "2026-12-16T12:49:26+00:00"
   },
   {
    "titel": "Galbot stellt eigenen Roboter vor, 1 Milliarde Yuan für Entwickler",

@@ -1,0 +1,148 @@
+{
+ "aktualisiert": "2026-12-17T10:16:33.533422+00:00",
+ "meldungen": [
+  {
+   "titel": "Seres mostra Brio, un quadrupede con piedi a rotelle per la vita quotidiana",
+   "text": "Il produttore Seres ha presentato durante un evento il suo primo quadrupede per i consumatori finali, il robot Brio. Secondo l'azienda dovrebbe accompagnare come assistente personale la vita quotidiana, i viaggi, lo sport e la famiglia. La carrozzeria ricorda quella di un cane e sul fondo i piedi sono dotati di ruote. La comprensione e il ragionamento su immagini e linguaggio sono affidati al modello Doubao. Secondo l'azienda il dispositivo rileva l'ambiente e controlla i movimenti direttamente a bordo, mentre i compiti complessi vengono svolti nel cloud, cioè da computer remoti. Con il tempo si possono sviluppare otto personalità. Cinque regole sulla privacy dovrebbero tra l'altro escludere l'ascolto di nascosto. L'azienda non ha ancora indicato la data di lancio né i dati tecnici.",
+   "art": "Roboterhunde",
+   "bild": "hund",
+   "original": "赛力斯 AIROB 首款消费级四足机器人 Brio 首秀：搭载豆包模型，定位“全能物理 AI 助手”",
+   "quelle": "IT之家",
+   "link": "https://www.ithome.com/1/043/534.htm",
+   "datum": "2026-12-17T08:27:02+00:00",
+   "de": "Der Hersteller Seres hat auf einer Veranstaltung seinen ersten Vierbeiner für Endkunden gezeigt, den Roboter Brio. Laut Firmenangaben soll er als persönlicher Assistent Alltag, Reisen, Sport und Familie begleiten. Das Gehäuse ähnelt einem Hund, am Boden sind die Füße mit Rädern versehen. Das Verstehen und Schlussfolgern von Bild und Sprache übernimmt das Modell Doubao. Nach Angaben der Firma erfasst das Gerät die Umgebung und steuert Bewegungen direkt im Gerät, komplexe Aufgaben übernimmt die Cloud, also entfernte Rechner. Acht Persönlichkeiten lassen sich mit der Zeit entwickeln. Fünf Datenschutzregeln sollen unter anderem heimliches Mithören ausschließen. Erscheinungstermin und technische Daten nennt die Firma noch nicht."
+  },
+  {
+   "titel": "XRZero-G1 impara i compiti dai movimenti umani: 740 prove su 18 compiti",
+   "text": "La startup cinese X Square Robot ha presentato il sistema XRZero-G1. Il robot impara nuovi compiti dalle dimostrazioni eseguite dalle persone, senza che sia necessario far eseguire le operazioni a robot reali. Un dispositivo per la testa e due per le mani rilevano i movimenti, le immagini e la sensibilità del tatto al contatto. I dati possono essere trasferiti a robot con una struttura del corpo diversa. In 740 prove su 18 compiti, secondo l'azienda, il sistema ha ottenuto in media un successo dell'80 per cento in quattro compiti con contatto fisico preciso. Nei sei compiti da tavolo, come piegare asciugamani e svitare tappi di bottiglia, la percentuale è stata del 93,3 per cento. Inoltre l'azienda ha pubblicato una raccolta di 100 ore di dati di apprendimento su Hugging Face, una piattaforma per modelli e dati di intelligenza artificiale.",
+   "art": "KI und Chips",
+   "bild": "greifer",
+   "original": "X Square unveils XRZero-G1 to train robots directly from human movements",
+   "quelle": "TechNode",
+   "link": "https://technode.com/2026/12/17/x-square-unveils-xrzero-g1-to-train-robots-directly-from-human-movements/",
+   "datum": "2026-12-17T06:24:40+00:00",
+   "de": "Das chinesische Startup X Square Robot hat das System XRZero-G1 vorgestellt. Neue Aufgaben lernt der Roboter aus Vorführungen durch Menschen, ohne dass dafür echte Roboter vorgeführt werden müssen. Ein Kopfgerät und zwei Handgeräte erfassen Bewegungen, Bilder und das Tastgefühl bei Berührung. Die Daten lassen sich auf Roboter mit anderem Körperbau übertragen. In 740 Versuchen mit 18 Aufgaben erzielte das System laut Unternehmen bei vier Aufgaben mit präzisem Körperkontakt im Schnitt 80 Prozent Erfolg. Bei sechs Tischaufgaben, etwa Handtücher falten und Flaschendeckel abschrauben, waren es 93,3 Prozent. Außerdem veröffentlichte die Firma eine Sammlung mit 100 Stunden Lerndaten auf Hugging Face, einer Plattform für KI-Modelle und Daten."
+  },
+  {
+   "titel": "Shanghai sostiene i robot e include gli esoscheletri nel bonus di sostituzione",
+   "text": "Diverse autorità di Shanghai hanno pubblicato un piano per il periodo dal 2026 al 2028. Il piano punta a portare l'intelligenza artificiale più stabilmente nella vita quotidiana. Secondo quanto riportato il 17 dicembre, si intende promuovere la vendita di robot che percepiscono l'ambiente circostante attraverso sensori. Sono previsti centri espositivi, di formazione e di vendita, oltre ad aree di prova in condizioni reali. Per anziani e bambini sono previsti robot per l'assistenza e assistenti basati sull'IA. Novità: gli esoscheletri, cioè dispositivi di sostegno indossabili, rientreranno negli incentivi per la sostituzione dei vecchi apparecchi. Inoltre, le auto a guida prevalentemente automatica dovrebbero entrare in produzione in serie più rapidamente. Camion e autobus intelligenti dovrebbero essere sostenuti come applicazioni.",
+   "art": "Regeln",
+   "bild": "vorstadt",
+   "original": "上海：将外骨骼机器人等智能康复辅具产品纳入以旧换新补贴范围",
+   "quelle": "IT之家",
+   "link": "https://www.ithome.com/1/043/366.htm",
+   "datum": "2026-12-17T06:07:09+00:00",
+   "de": "Mehrere Behörden in Shanghai haben einen Plan für 2026 bis 2028 veröffentlicht. Er soll Künstliche Intelligenz stärker in den Alltag bringen. Laut Meldung vom 17. Dezember soll der Verkauf von Robotern gefördert werden, die ihre Umgebung über Sensoren wahrnehmen. Geplant sind Ausstellungs-, Schulungs- und Verkaufszentren sowie Testfelder unter echten Bedingungen. Für ältere Menschen und Kinder sind Pflegeroboter und KI-Assistenten vorgesehen. Neu ist, dass Exoskelette, also tragbare Stützgeräte, in die Förderung für den Austausch alter Geräte aufgenommen werden. Außerdem sollen Autos mit weitgehend automatischem Fahren schneller in Serie gehen. Intelligente Lkw und Busse sollen als Anwendungen unterstützt werden."
+  },
+  {
+   "titel": "Norma nazionale: dal 2027 i robot avranno un identificativo a 20 cifre in Cina",
+   "text": "L'autorità cinese di vigilanza sul mercato ha approvato una norma nazionale per l'etichettatura dei robot. È in vigore dal 1° febbraio 2027. Secondo l'emittente statale CCTV, ogni dispositivo riceverà un codice proprio. Il codice è composto da 20 cifre: 5 per il produttore, 7 per la descrizione del prodotto, 6 per il numero di serie progressivo e 2 per le estensioni e una cifra di controllo. L'identificativo dovrà esistere in tre forme: memorizzato in digitale, leggibile dalle persone e leggibile dalle macchine. I produttori lo applicheranno sul robot stesso, sulla confezione e sui documenti di accompagnamento. Una piattaforma dedicata ai robot dalle sembianze umane aveva registrato a maggio oltre 100 aziende e più di 28.000 dispositivi.",
+   "art": "Regeln",
+   "bild": "halle",
+   "original": "机器人将有数字身份，《机器人产品标识码》国标正式发布",
+   "quelle": "IT之家",
+   "link": "https://www.ithome.com/1/043/322.htm",
+   "datum": "2026-12-17T03:26:49+00:00",
+   "de": "Die chinesische Marktaufsicht hat eine nationale Norm für die Kennzeichnung von Robotern freigegeben. Sie gilt ab dem 1. Februar 2027. Laut dem Staatssender CCTV soll jedes Gerät einen eigenen Code bekommen. Dieser besteht aus 20 Stellen: 5 für den Hersteller, 7 für die Produktbeschreibung, 6 für die fortlaufende Seriennummer und 2 für Erweiterungen und eine Prüfziffer. Die Kennung muss in drei Formen vorliegen: digital gespeichert, für Menschen lesbar und für Maschinen lesbar. Hersteller bringen sie am Roboter selbst sowie auf Verpackung und Begleitunterlagen an. Eine Plattform für menschenähnliche Roboter hatte im Mai über 100 Unternehmen und mehr als 28.000 Geräte erfasst."
+  },
+  {
+   "titel": "Skydive di OpenAI controlla robot: 174 progetti e un G1 simulato in 37 secondi",
+   "text": "Secondo il sito tecnico cinese IT Home, dal lancio di Skydive da parte di OpenAI il 14 dicembre sono già stati raccolti 174 progetti per robot. Il primo arriva da un laboratorio di ricerca dell'Università di Pechino e si chiama PyRUA-Skydive. Invia immagini di più telecamere 15 volte al secondo a Skydive. I dati sulla distanza aiutano a convertire i clic sullo schermo in posizioni nello spazio. Anche i comandi di testo e le scorciatoie da tastiera vengono trasformati in movimenti. Un team di Tutor Intelligence ha fatto sistemare da un robot con due braccia alcuni mattoncini in una scatola in circa 66 secondi. Inoltre un team ha fatto posare in un cassetto una lattina di bibita in 37 secondi con un robot simulato G1 dell'azienda Unitree. Si tratta solo di una simulazione, quindi di un modello al computer.",
+   "art": "KI und Chips",
+   "bild": "netz",
+   "original": "OpenAI 电脑操作 AI 工具 Skydive 破圈控制宇树机器人，37 秒把可乐放进抽屉",
+   "quelle": "IT之家",
+   "link": "https://www.ithome.com/1/043/240.htm",
+   "datum": "2026-12-17T02:22:57+00:00",
+   "de": "Laut der chinesischen Technikseite IT Home sind seit der Vorstellung von Skydive durch OpenAI am 14. Dezember bereits 174 Projekte für Roboter gesammelt. Das erste stammt von einem Forschungslabor der Universität Peking und heißt PyRUA-Skydive. Es schickt Bilder mehrerer Kameras 15-mal pro Sekunde an Skydive. Abstandsdaten helfen, Klicks auf dem Bildschirm in Positionen im Raum umzurechnen. Auch Textbefehle und Tastenkürzel werden in Bewegungen umgesetzt. Ein Team von Tutor Intelligence ließ einen Roboter mit zwei Armen Bausteine in rund 66 Sekunden in eine Schachtel räumen. Außerdem ließ ein Team einen simulierten Roboter G1 der Firma Unitree in 37 Sekunden eine Getränkedose in eine Schublade legen. Das ist nur eine Simulation, also ein Computermodell."
+  },
+  {
+   "titel": "Horizon Robotics presenta HoloAgent-1, software per navigazione e presa dei robot",
+   "text": "Horizon Robotics ha presentato il 16 dicembre HoloAgent-1, un software per robot in grado di pianificare autonomamente. Unisce spostamento, presa e controllo di uno o più robot. Un grande modello linguistico pianifica i passaggi, sceglie gli strumenti e verifica il risultato. Il sistema analizza i log, individua le cause degli errori e adatta il controllo. L'obiettivo è aumentare la quota di compiti riusciti, di solito senza un nuovo addestramento del modello di base. Secondo Horizon, nel test R2R-CE Rand100 la quota di compiti riusciti è salita dall'80% all'86%. Con ulteriori modifiche al modello di pianificazione si è arrivati al 93%. Nel test RoboDojo la quota di prese riuscite senza addestramento aggiuntivo è passata dal 25,5% al 39,5%. Il codice sorgente non è ancora pubblicato, ma lo è già la pagina del progetto su GitHub.",
+   "art": "KI und Chips",
+   "bild": "netz",
+   "original": "Horizon Robotics Lab Releases HoloAgent-1 Embodied Agent Framework for Navigation and Manipulation",
+   "quelle": "Pandaily",
+   "link": "https://pandaily.com/horizon-robotics-lab-holoagent-1-embodied-agent-framework",
+   "datum": "2026-12-17T02:03:30+00:00",
+   "de": "Horizon Robotics stellte am 16. Dezember HoloAgent-1 vor, eine Software für selbst planende Roboter. Sie verbindet Fortbewegung, Greifen und die Steuerung eines oder mehrerer Roboter. Ein großes Sprachmodell plant die Schritte, wählt Werkzeuge und prüft das Ergebnis. Das System wertet Protokolle aus, findet Fehlerursachen und passt die Steuerung an. So soll der Anteil gelungener Aufgaben steigen, meist ohne neues Training des Basismodells. Nach Angaben von Horizon stieg der Anteil gelungener Aufgaben beim Test R2R-CE Rand100 von 80 auf 86 Prozent. Mit weiteren Änderungen am Planungsmodell waren es 93 Prozent. Im Test RoboDojo stieg der Anteil gelungener Greifaufgaben ohne Zusatztraining von 25,5 auf 39,5 Prozent. Der Programmcode ist noch nicht veröffentlicht, die Projektseite auf GitHub schon."
+  },
+  {
+   "titel": "Intelligenza artificiale e robot accelerano la selezione delle piante in Cina",
+   "text": "In una serra a Pechino un robot con un pennello sottile trasferisce il polline tra una pianta e l'altra, in circa dieci secondi. GEAIR riconosce la crescita e il colore delle foglie e registra i risultati. Secondo l'Istituto di genetica e biologia dello sviluppo, il tasso di successo supera il 70 per cento a ogni ciclo. Con la soia modificata geneticamente in modo da non autoimpollinarsi, negli esperimenti il tempo necessario per trasferire il polline tra le piante si è ridotto di circa il 70 per cento. Il robot è attualmente in fase di ampliamento per occuparsi anche del raccolto. Un'azienda di Shanghai usa l'intelligenza artificiale per verificare al computer milioni di combinazioni genetiche prima della semina. Secondo l'azienda, grazie a questo metodo la selezione del riso può essere accorciata di tre-cinque anni.",
+   "art": "KI und Chips",
+   "bild": "labor",
+   "original": "How AI and robotics are speeding up crop breeding in China",
+   "quelle": "CGTN",
+   "link": "https://news.cgtn.com/news/2026-12-16/How-AI-and-robotics-are-speeding-up-crop-breeding-in-China-1SVrPzsFXsQ/p.html",
+   "datum": "2026-12-16T12:49:26+00:00",
+   "de": "In einem Gewächshaus in Peking überträgt ein Roboter mit einem feinen Pinsel Pollen zwischen Pflanzen, in etwa zehn Sekunden. GEAIR erkennt Wuchs und Blattfarbe und protokolliert die Ergebnisse. Laut dem Institut für Genetik und Entwicklungsbiologie liegt die Erfolgsquote bei über 70 Prozent pro Durchgang. Bei Sojabohnen, die per Genbearbeitung so verändert wurden, dass sie sich nicht selbst bestäuben, verkürzte sich in Versuchen die Zeit für die Übertragung von Pollen zwischen Pflanzen um rund 70 Prozent. Der Roboter wird derzeit um die Ernte erweitert. Ein Unternehmen aus Schanghai nutzt KI, um Millionen genetischer Kombinationen am Computer zu prüfen, bevor gesät wird. Laut der Firma lässt sich die Reiszüchtung dadurch um drei bis fünf Jahre verkürzen."
+  },
+  {
+   "titel": "Galbot presenta un robot tutto suo, 1 miliardo di yuan per gli sviluppatori",
+   "text": "Il 9 dicembre l'azienda Galbot ha presentato durante una conferenza il proprio robot bipede a grandezza naturale. Finora la tecnologia proveniva in parte da fornitori esterni ed era stata sviluppata con Unitree. Ora Galbot costruisce il dispositivo da sola. Secondo quanto riferito, per la struttura del corpo l'azienda non dipende più da altri. Allo stesso tempo sono stati migliorati i componenti software della divisione AstraBrain: il modello WAM 0.5, l'apprendimento con robot reali (URA) e RoboPSer per le manipolazioni precise. Secondo il rapporto, l'adattamento sul robot reale dovrebbe ora richiedere meno di dieci minuti invece di diverse settimane. Inoltre, 1 miliardo di yuan sarà investito nella creazione di una rete di sviluppatori. Il piano prevede la formazione di 10.000 sviluppatori.",
+   "art": "Humanoide",
+   "bild": "p_h2",
+   "original": "具身/ AIR周报 | 银河通用补齐自研本体，DeepSeek 加码具身智能",
+   "quelle": "Leiphone",
+   "link": "https://www.leiphone.com/category/ai/8mvwMwimIPfsadho.html",
+   "datum": "2026-12-16T09:52:00+00:00",
+   "de": "Am 9. Dezember stellte die Firma Galbot auf einer Konferenz ihren eigenen zweibeinigen Roboter in voller Größe vor. Bisher kam die Technik teils von Zulieferern und wurde mit Unitree entwickelt. Nun baut Galbot das Gerät selbst. Laut Bericht hängt die Firma beim Körper nun nicht mehr von anderen ab. Gleichzeitig wurden Software-Bausteine der Sparte AstraBrain verbessert: das Modell WAM 0.5, das Lernen mit echten Robotern (URA) und RoboPSer für geschickte Handgriffe. Die Anpassung am echten Roboter soll laut Bericht nun unter zehn Minuten statt mehrere Wochen dauern. Außerdem fließen 1 Milliarde Yuan in den Aufbau eines Entwicklernetzes. Geplant ist, 10.000 Entwickler auszubilden."
+  },
+  {
+   "titel": "Anyverse Dynamics e iBen Robotics lavorano insieme a robot IA per le fabbriche",
+   "text": "Anyverse Dynamics e iBen Robotics hanno annunciato una partnership a lungo termine. Anyverse sviluppa intelligenza artificiale per robot reali. La collaborazione comprende nuovi prodotti, impieghi negli stabilimenti e vendite all'estero. Inizialmente i robot dovranno spostare materiali, rifornire le postazioni di lavoro, trasportare merci e controllare la qualità. Anyverse fornisce la tecnologia robotica, mentre iBen si occupa del collegamento tra i sistemi e del funzionamento sul posto. Secondo le aziende, iBen ha consegnato quasi 10.000 robot in fabbriche, magazzini e servizi. I processi dei clienti dovrebbero confluire nella progettazione, mentre i dati sull'uso serviranno a migliorare i robot. Un comitato congiunto dovrà coordinare la pianificazione dei prodotti. Sono previsti impieghi nel Sud-est asiatico, in Australia, Giappone, Corea del Sud ed Europa, in particolare nei settori dei semiconduttori, della manifattura, della logistica e del commercio. Resta da capire se le soluzioni già funzionanti in un'azienda cliente possano funzionare in modo affidabile anche altrove.",
+   "art": "Industrie",
+   "bild": "autowerk",
+   "original": "Anyverse Dynamics partners with iBen Robotics to deploy embodied AI in factories and warehouses",
+   "quelle": "TechNode",
+   "link": "https://technode.com/2026/12/16/anyverse-dynamics-partners-with-iben-robotics-to-deploy-embodied-ai-in-factories-and-warehouses/",
+   "datum": "2026-12-16T08:44:55+00:00",
+   "de": "Anyverse Dynamics und iBen Robotics haben eine langfristige Partnerschaft angekündigt. Anyverse entwickelt KI für echte Roboter. Die Partnerschaft umfasst neue Produkte, Einsätze in Betrieben und Verkauf im Ausland. Zunächst sollen die Roboter Material bewegen, Arbeitsplätze versorgen, Waren transportieren und Qualität prüfen. Anyverse liefert die Robotertechnik, iBen die Verknüpfung der Systeme und den Betrieb vor Ort. Laut den Firmen hat iBen fast 10.000 Roboter in Fabriken, Lagern und Dienstleistungen ausgeliefert. Kundenabläufe sollen ins Design einfließen, Einsatzdaten die Roboter verbessern. Ein gemeinsamer Ausschuss soll die Produktplanung abstimmen. Geplant sind Einsätze in Südostasien, Australien, Japan, Südkorea und Europa, etwa in Halbleiter-, Fertigungs-, Lager- und Handelsbranche. Offen bleibt, ob Lösungen aus einem Kundenbetrieb auch anderswo zuverlässig laufen."
+  },
+  {
+   "titel": "Duet di Action Intelligence: persone e robot lavorano insieme negli hotel",
+   "text": "Action Intelligence ha presentato il 15 dicembre il sistema Duet. Dovrebbe rendere i robot utilizzabili in hotel e ristoranti. Secondo l'azienda, il programma svolge il compito da solo, mentre le persone osservano da remoto e intervengono quando serve. Un operatore può supervisionare, sempre secondo l'azienda, sei robot contemporaneamente. Nell'hotel dell'Università di Nanchino a Suzhou, i robot rifornivano le camere, pulivano i piatti e apparecchiavano i tavoli. Nella pulizia dei piatti un robot ha gestito 532 piatti, con 37 interventi umani, ciascuno durato circa 7,6 secondi. In un funzionamento continuo di 5 ore e 20 minuti, gli interventi hanno rappresentato l'1,46 per cento del tempo. A partire dal primo trimestre 2027 l'azienda intende vendere prodotti legati a Duet.",
+   "art": "KI und Chips",
+   "bild": "laden",
+   "original": "Action Intelligence Launches Duet, a Human-Robot Shared Deployment System Tested in a Hotel",
+   "quelle": "Pandaily",
+   "link": "https://pandaily.com/action-intelligence-duet-human-robot-shared-deployment-system",
+   "datum": "2026-12-16T02:02:15+00:00",
+   "de": "Action Intelligence hat am 15. Dezember das System Duet vorgestellt. Es soll Roboter in Hotels und Restaurants einsetzbar machen. Laut Firma erledigt das Programm die Aufgabe selbst, während Menschen aus der Ferne zusehen und bei Bedarf eingreifen. Ein Bediener kann nach Angaben der Firma sechs Roboter gleichzeitig beaufsichtigen. Im Hotel der Universität Nanjing in Suzhou füllten Roboter Zimmer auf, wischten Teller ab und deckten Tische. Beim Abwischen schaffte ein Roboter 532 Teller, bei 37 Eingriffen von Menschen, die je rund 7,6 Sekunden dauerten. Bei einem Dauerlauf von 5 Stunden und 20 Minuten machten die Eingriffe 1,46 Prozent der Zeit aus. Ab dem ersten Quartal 2027 will die Firma Produkte rund um Duet verkaufen."
+  },
+  {
+   "titel": "Seres presenta il marchio AIROB, il robot cane sarà svelato il 17 dicembre",
+   "text": "Il produttore cinese di auto Seres ha presentato il marchio AIROB. Dovrebbe offrire robot per l'industria, i servizi e i consumatori. Il primo prodotto per i consumatori è un robot a quattro zampe. Sarà presentato il 17 dicembre, mentre prezzo e data di consegna non sono ancora noti. È inoltre prevista una piattaforma industriale, con hardware e software unificati e un kit di sviluppo per i programmatori. Nella fabbrica di auto dell'azienda lavorano già robot di aspetto umanoide, ad esempio per i controlli visivi, i controlli del sottoscocca, la verifica dei materiali e la movimentazione dei contenitori. Secondo l'azienda, per alcuni compiti di controllo un robot può lavorare otto ore di seguito. La nuova direzione porta tecnologia automobilistica, percezione e controllo del movimento nella robotica. Ci sono anche robot con ruote per i giri della fabbrica e robot di servizio negli showroom.",
+   "art": "Industrie",
+   "bild": "apollo",
+   "original": "Seres launches AIROB robotics brand, with consumer robot dog due December 17",
+   "quelle": "TechNode",
+   "link": "https://technode.com/2026/12/15/seres-launches-airob-robotics-brand-with-consumer-robot-dog-due-december-17/",
+   "datum": "2026-12-15T09:09:28+00:00",
+   "de": "Der chinesische Autohersteller Seres hat die Marke AIROB vorgestellt. Sie soll Roboter für Industrie, Dienstleistungen und Verbraucher anbieten. Das erste Produkt für Verbraucher ist ein Roboter mit vier Beinen. Er soll am 17. Dezember vorgestellt werden, Preis und Liefertermin sind noch offen. Außerdem ist eine Industrieplattform geplant, mit einheitlicher Hardware, Software und einem Entwicklungspaket für Programmierer. In der eigenen Autofabrik arbeiten schon menschenähnliche Roboter, etwa bei Sichtprüfungen, Unterbodenkontrollen, Materialprüfung und beim Umgang mit Behältern. Nach Firmenangaben kann ein Roboter bei bestimmten Prüfaufgaben acht Stunden am Stück arbeiten. Die Neuausrichtung bringt Fahrzeugtechnik, Wahrnehmung und Bewegungssteuerung in die Robotik. Außerdem gibt es Roboter mit Rädern für Werksrundgänge und Serviceroboter in Showrooms."
+  },
+  {
+   "titel": "Nio ottiene l'autorizzazione per test di guida di livello 3 dell'ES9 fino a 120 km/h",
+   "text": "Il produttore di auto Nio ha ottenuto, secondo quanto dichiara, le autorizzazioni per test su strada della guida autonoma condizionata (livello 3) per il suo SUV ammiraglia ES9 a Shanghai e Hefei. I test possono essere effettuati fino a 120 km/h, la velocità massima consentita sulle autostrade cinesi. Sono consentiti test su autostrade e superstrade con condizioni meteo non estreme, compresi i cambi di corsia e le immissioni e le uscite dalle strade. Nio intende così verificare a velocità più elevate quanto bene il sistema riconosce l'ambiente e prende decisioni. Per le auto di serie servono prima norme consentite e un'omologazione del prodotto, perché le autorizzazioni per i test non bastano. Il SUV a sei posti, posizionato sopra l'ES8, è arrivato sul mercato cinese il 27 maggio; l'11 novembre ne erano stati consegnati complessivamente 40.000 esemplari.",
+   "art": "Selbstfahrend",
+   "bild": "lkw",
+   "original": "Nio ES9 cleared for L3 autonomous driving tests at China's maximum highway speed limit",
+   "quelle": "CnEVPost",
+   "link": "https://cnevpost.com/2026/12/15/nio-es9-cleared-l3-tests-maximum-highway-speed-limit/",
+   "datum": "2026-12-15T07:58:01+00:00",
+   "de": "Der Autohersteller Nio hat nach eigenen Angaben für sein Flaggschiff-SUV ES9 Genehmigungen für Straßentests des bedingten autonomen Fahrens (Stufe 3) in Shanghai und Hefei erhalten. Getestet werden darf mit bis zu 120 km/h, dem höchsten erlaubten Tempo auf chinesischen Autobahnen. Erlaubt sind Tests auf Autobahnen und Schnellstraßen bei nicht extremem Wetter, auch Spurwechsel und Auf- und Abfahrten. Nio will so bei höherem Tempo prüfen, wie gut das System die Umgebung erkennt und Entscheidungen trifft. Für Serienautos braucht es erst erlaubte Vorschriften und eine Produktzulassung, Testgenehmigungen reichen nicht. Das Sechssitzer-SUV über dem ES8 kam am 27. Mai in China auf den Markt; am 11. November waren insgesamt 40.000 Stück ausgeliefert."
+  },
+  {
+   "titel": "Noetix Robotics presenta la versione a corpo intero del robot umanoide X-Head 1",
+   "text": "Noetix Robotics ha presentato il 14 dicembre una versione a corpo intero del suo robot umanoide X-Head 1. È la prima volta che la serie ottiene un corpo completo. Secondo IT Home, il robot dovrebbe comprendere le richieste degli utenti e coordinare voce, movimento delle labbra, espressioni del viso, sguardo e postura della testa. Secondo IT Home la testa misura al massimo 56 centimetri di circonferenza e può essere controllata tramite 30 assi di movimento tra testa e collo. Una scheda di controllo può gestire fino a 36 piccoli motori. I dati di movimento vengono aggiornati fino a 100 volte al secondo. Secondo Gasgoo il corpo è leggero e può stare in piedi senza supporti esterni. Secondo il produttore è stato inoltre creato un personaggio con una personalità propria. Sempre secondo Gasgoo, riutilizza oltre il 90 per cento dei componenti dell'X-Head 1. Secondo Gasgoo, prezzo e data di consegna non sono ancora stati comunicati. Un kit di sviluppo per programmatori, abbreviato SDK, supporta Android, Ubuntu, Python e C++.",
+   "art": "Humanoide",
+   "bild": "p_h2",
+   "original": "Noetix Robotics Launches Full-Body Version of X-Head 1 Bionic Robot",
+   "quelle": "Pandaily",
+   "link": "https://pandaily.com/noetix-robotics-x-head-1-full-body-bionic-robot",
+   "datum": "2026-12-15T07:18:10+00:00",
+   "de": "Noetix Robotics hat am 14. Dezember eine Ganzkörperversion seines menschenähnlichen Roboters X-Head 1 vorgestellt. Die Serie bekommt erstmals einen vollständigen Körper. Laut IT Home soll der Roboter Nutzerwünsche verstehen und Sprache, Lippenbewegungen, Mimik, Blick und Kopfhaltung aufeinander abstimmen. Der Kopf hat laut IT Home höchstens 56 Zentimeter Umfang und lässt sich über 30 Bewegungsachsen in Kopf und Hals steuern. Eine Steuerplatine kann bis zu 36 kleine Motoren ansteuern. Bewegungsdaten werden bis zu 100-mal pro Sekunde aktualisiert. Laut Gasgoo ist der Körper leicht gebaut und kann ohne äußere Stütze stehen. Nach Herstellerangaben entstand außerdem eine Figur mit eigener Persönlichkeit. Laut Gasgoo nutzt sie über 90 Prozent der X-Head-1-Bauteile wieder. Preis und Liefertermin sind laut Gasgoo noch offen. Ein Werkzeugpaket für Entwickler, kurz SDK, unterstützt Android, Ubuntu, Python und C++."
+  }
+ ]
+}
