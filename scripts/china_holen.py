@@ -61,7 +61,7 @@ FIRMEN = "Feste Firmennamen: 银河通用 = Galbot, 自变量 = X Square Robot, 
 def waehle(K, alt):
     """Schritt 1: nur Nummern. Unlesbare Antwort: die neuesten nehmen."""
     a = N.ki(REGEL + f"Wähle höchstens {NEU} Meldungen aus, die Leser in Deutschland überraschen oder ihnen nützen: neue Roboter, echte Einsätze, Preise, Technik, Regeln. Weglassen: Börse, Finanzierungsrunden ohne Neuigkeit zur Technik, Personalien, reine Firmenwerbung, Militär, Gewalt, Klatsch. "
-             "Berichten mehrere über dasselbe Ereignis, nimm nur die ausführlichste. Nichts, was inhaltlich in 'schon_gebracht' steht. Antworte NUR mit einer JSON-Liste der Nummern, z. B. [3,0,7].\n\n"
+             "Die Seite heißt Roboter aus China: Nimm nur Meldungen über chinesische Firmen, Forscher, Behörden oder Ereignisse in China. Berichte chinesischer Medien über ausländische Firmen wie Tesla, Waymo, Figure, 1X, OpenAI oder Anthropic weglassen. Berichten mehrere über dasselbe Ereignis, nimm nur die ausführlichste. Nichts, was inhaltlich in 'schon_gebracht' steht. Antworte NUR mit einer JSON-Liste der Nummern, z. B. [3,0,7].\n\n"
              + json.dumps({"schon_gebracht": alt, "meldungen": [{"i": i, "titel": m["original"], "anfang": m["_t"][:260]} for i, m in enumerate(K)]}, ensure_ascii=False))
     z = re.findall(r"\[[\d,\s]*\]", a)
     if not z:
