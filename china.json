@@ -1,6 +1,16 @@
 {
- "aktualisiert": "2026-12-17T10:16:33.533422+00:00",
+ "aktualisiert": "2026-12-17T10:30:26.745754+00:00",
  "meldungen": [
+  {
+   "titel": "SF Express testet laut Quelle Roboter von Moqi Zhineng und investiert in RobotEra",
+   "text": "Der Logistikkonzern SF Express hat laut einer Quelle Roboter des Startups Moqi Zhineng in einem Sortierlager in Südchina getestet. Beide Seiten haben dazu nichts gesagt. Eine Investition wird noch geprüft, eine größere Bestellung gibt es bisher nicht. Anders ist es bei RobotEra: Das Unternehmen erklärt, SF Express habe im April 2026 eine Finanzierungsrunde mit über 200 Millionen US-Dollar angeführt. Laut RobotEra arbeiten seine Roboter in mehr als zehn Logistikzentren, darunter bei China Post und SF Express. SF Express meldete für das erste Halbjahr 2026 rund 2400 fahrerlose Transportfahrzeuge (AGV, automatische Wagen im Lager) und 7,4 Prozent mehr Effizienz beim Umschlag der Waren. Dieser Fortschritt kommt nicht allein von menschenähnlichen Robotern.",
+   "art": "Industrie",
+   "bild": "apollo",
+   "original": "独家｜顺丰在具身智能圈当“捕手”  正让墨奇的机器人在华南仓测试",
+   "quelle": "TMTPost",
+   "link": "https://www.tmtpost.com/8244707.html",
+   "datum": "2026-12-17T09:42:35+00:00"
+  },
   {
    "titel": "Seres zeigt Brio, einen Vierbeiner mit Rollfüßen für den Alltag",
    "text": "Der Hersteller Seres hat auf einer Veranstaltung seinen ersten Vierbeiner für Endkunden gezeigt, den Roboter Brio. Laut Firmenangaben soll er als persönlicher Assistent Alltag, Reisen, Sport und Familie begleiten. Das Gehäuse ähnelt einem Hund, am Boden sind die Füße mit Rädern versehen. Das Verstehen und Schlussfolgern von Bild und Sprache übernimmt das Modell Doubao. Nach Angaben der Firma erfasst das Gerät die Umgebung und steuert Bewegungen direkt im Gerät, komplexe Aufgaben übernimmt die Cloud, also entfernte Rechner. Acht Persönlichkeiten lassen sich mit der Zeit entwickeln. Fünf Datenschutzregeln sollen unter anderem heimliches Mithören ausschließen. Erscheinungstermin und technische Daten nennt die Firma noch nicht.",
@@ -130,6 +140,16 @@
    "quelle": "Pandaily",
    "link": "https://pandaily.com/noetix-robotics-x-head-1-full-body-bionic-robot",
    "datum": "2026-12-15T07:18:10+00:00"
+  },
+  {
+   "titel": "Chinas Produktion von Industrierobotern steigt im November um 17,2 Prozent",
+   "text": "Das Nationale Statistikamt Chinas (National Bureau of Statistics) hat auf einer Pressekonferenz am Dienstag mitgeteilt: Im November stieg die Produktion von Industrierobotern gegenüber dem Vorjahresmonat um 17,2 Prozent. Die Angaben stammen von der Behörde selbst. Industrieroboter sind programmierbare Maschinen, die in Fabriken automatisch arbeiten. Auch die Produktion von 3D-Druck-Geräten stieg laut Behörde um 75,3 Prozent, die von Lithium-Ionen-Batterien um 27,7 Prozent. Lithium-Ionen-Batterien sind wiederaufladbare Akkus, die unter anderem in Elektroautos eingesetzt werden. Laut Behörde half vor allem die Herstellung von Maschinen und Anlagen sowie die Hochtechnologie der Industrie im November stark. Das Bild zeigt Industrieroboter in einer intelligenten Fabrik in Nanjing.",
+   "art": "Industrie",
+   "bild": "autowerk",
+   "original": "China's industrial robot output rises 17.2% YoY in November",
+   "quelle": "CGTN",
+   "link": "https://news.cgtn.com/news/2026-12-15/China-s-industrial-robot-output-rises-17-2-YoY-in-November-1STbFW0c6Z2/p.html",
+   "datum": "2026-12-15T03:28:35+00:00"
   }
  ]
 }

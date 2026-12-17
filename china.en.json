@@ -1,6 +1,17 @@
 {
- "aktualisiert": "2026-12-17T10:16:33.533422+00:00",
+ "aktualisiert": "2026-12-17T10:30:26.745754+00:00",
  "meldungen": [
+  {
+   "titel": "SF Express reportedly tests Moqi Zhineng robots and invests in RobotEra",
+   "text": "Logistics company SF Express has reportedly tested robots from the startup Moqi Zhineng at a sorting center in southern China, according to a source. Neither side has commented. An investment is still under review, and no major order has been placed so far. RobotEra is a different story. The company says SF Express led a funding round in April 2026 worth more than 200 million U.S. dollars. According to RobotEra, its robots are working in more than ten logistics centers, including China Post and SF Express. SF Express reported roughly 2,400 automated guided vehicles (AGVs, automatic carts used in warehouses) for the first half of 2026, along with a 7.4 percent gain in efficiency in handling goods. That progress does not come from humanoid robots alone.",
+   "art": "Industrie",
+   "bild": "apollo",
+   "original": "独家｜顺丰在具身智能圈当“捕手”  正让墨奇的机器人在华南仓测试",
+   "quelle": "TMTPost",
+   "link": "https://www.tmtpost.com/8244707.html",
+   "datum": "2026-12-17T09:42:35+00:00",
+   "de": "Der Logistikkonzern SF Express hat laut einer Quelle Roboter des Startups Moqi Zhineng in einem Sortierlager in Südchina getestet. Beide Seiten haben dazu nichts gesagt. Eine Investition wird noch geprüft, eine größere Bestellung gibt es bisher nicht. Anders ist es bei RobotEra: Das Unternehmen erklärt, SF Express habe im April 2026 eine Finanzierungsrunde mit über 200 Millionen US-Dollar angeführt. Laut RobotEra arbeiten seine Roboter in mehr als zehn Logistikzentren, darunter bei China Post und SF Express. SF Express meldete für das erste Halbjahr 2026 rund 2400 fahrerlose Transportfahrzeuge (AGV, automatische Wagen im Lager) und 7,4 Prozent mehr Effizienz beim Umschlag der Waren. Dieser Fortschritt kommt nicht allein von menschenähnlichen Robotern."
+  },
   {
    "titel": "Seres unveils Brio, a four-legged robot with wheeled feet for daily life",
    "text": "The manufacturer Seres has shown its first four-legged robot for consumers at an event. The robot, called Brio, is meant to act as a personal assistant, the company says, joining users for everyday tasks, travel, sports and family life. Its body resembles a dog, and its feet have wheels on the bottom. The Doubao model handles the understanding and reasoning of images and language. According to the company, the device senses its surroundings and controls its movements on the device itself, while complex tasks are handled by the cloud, meaning remote computers. Users can develop eight personalities over time. Five privacy rules are meant to rule out, among other things, secret listening. The company has not yet announced a release date or technical specifications.",
@@ -143,6 +154,17 @@
    "link": "https://pandaily.com/noetix-robotics-x-head-1-full-body-bionic-robot",
    "datum": "2026-12-15T07:18:10+00:00",
    "de": "Noetix Robotics hat am 14. Dezember eine Ganzkörperversion seines menschenähnlichen Roboters X-Head 1 vorgestellt. Die Serie bekommt erstmals einen vollständigen Körper. Laut IT Home soll der Roboter Nutzerwünsche verstehen und Sprache, Lippenbewegungen, Mimik, Blick und Kopfhaltung aufeinander abstimmen. Der Kopf hat laut IT Home höchstens 56 Zentimeter Umfang und lässt sich über 30 Bewegungsachsen in Kopf und Hals steuern. Eine Steuerplatine kann bis zu 36 kleine Motoren ansteuern. Bewegungsdaten werden bis zu 100-mal pro Sekunde aktualisiert. Laut Gasgoo ist der Körper leicht gebaut und kann ohne äußere Stütze stehen. Nach Herstellerangaben entstand außerdem eine Figur mit eigener Persönlichkeit. Laut Gasgoo nutzt sie über 90 Prozent der X-Head-1-Bauteile wieder. Preis und Liefertermin sind laut Gasgoo noch offen. Ein Werkzeugpaket für Entwickler, kurz SDK, unterstützt Android, Ubuntu, Python und C++."
+  },
+  {
+   "titel": "China's industrial robot output rises 17.2 percent in November",
+   "text": "China's National Bureau of Statistics said at a press conference on Tuesday that industrial robot output rose 17.2 percent in November from a year earlier. The figures come from the agency itself. Industrial robots are programmable machines that work automatically in factories. According to the agency, output of 3D printers also rose 75.3 percent, and output of lithium-ion batteries rose 27.7 percent. Lithium-ion batteries are rechargeable batteries used in electric cars, among other things. The agency said that machinery and equipment manufacturing and high-tech industry were key contributors in November. The image shows industrial robots in a smart factory in Nanjing.",
+   "art": "Industrie",
+   "bild": "autowerk",
+   "original": "China's industrial robot output rises 17.2% YoY in November",
+   "quelle": "CGTN",
+   "link": "https://news.cgtn.com/news/2026-12-15/China-s-industrial-robot-output-rises-17-2-YoY-in-November-1STbFW0c6Z2/p.html",
+   "datum": "2026-12-15T03:28:35+00:00",
+   "de": "Das Nationale Statistikamt Chinas (National Bureau of Statistics) hat auf einer Pressekonferenz am Dienstag mitgeteilt: Im November stieg die Produktion von Industrierobotern gegenüber dem Vorjahresmonat um 17,2 Prozent. Die Angaben stammen von der Behörde selbst. Industrieroboter sind programmierbare Maschinen, die in Fabriken automatisch arbeiten. Auch die Produktion von 3D-Druck-Geräten stieg laut Behörde um 75,3 Prozent, die von Lithium-Ionen-Batterien um 27,7 Prozent. Lithium-Ionen-Batterien sind wiederaufladbare Akkus, die unter anderem in Elektroautos eingesetzt werden. Laut Behörde half vor allem die Herstellung von Maschinen und Anlagen sowie die Hochtechnologie der Industrie im November stark. Das Bild zeigt Industrieroboter in einer intelligenten Fabrik in Nanjing."
   }
  ]
 }

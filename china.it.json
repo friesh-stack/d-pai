@@ -1,6 +1,17 @@
 {
- "aktualisiert": "2026-12-17T10:16:33.533422+00:00",
+ "aktualisiert": "2026-12-17T10:30:26.745754+00:00",
  "meldungen": [
+  {
+   "titel": "Secondo una fonte SF Express testa robot di Moqi Zhineng e investe in RobotEra",
+   "text": "Il gruppo logistico SF Express avrebbe testato robot della startup Moqi Zhineng in un magazzino di smistamento nel sud della Cina, secondo una fonte. Entrambe le parti non hanno rilasciato commenti. Un investimento è ancora in fase di valutazione, mentre per ora non esiste un ordine più consistente. Diversa è la situazione con RobotEra: l'azienda afferma che SF Express ha guidato un round di finanziamento superiore a 200 milioni di dollari USA nell'aprile 2026. Secondo RobotEra i suoi robot operano in più di dieci centri logistici, tra cui quelli di China Post e SF Express. SF Express ha comunicato per il primo semestre 2026 circa 2.400 veicoli di trasporto senza conducente (AGV, carrelli automatici di magazzino) e un aumento del 7,4% nell'efficienza della movimentazione delle merci. Questo progresso non dipende solo da robot dalle sembianze umane.",
+   "art": "Industrie",
+   "bild": "apollo",
+   "original": "独家｜顺丰在具身智能圈当“捕手”  正让墨奇的机器人在华南仓测试",
+   "quelle": "TMTPost",
+   "link": "https://www.tmtpost.com/8244707.html",
+   "datum": "2026-12-17T09:42:35+00:00",
+   "de": "Der Logistikkonzern SF Express hat laut einer Quelle Roboter des Startups Moqi Zhineng in einem Sortierlager in Südchina getestet. Beide Seiten haben dazu nichts gesagt. Eine Investition wird noch geprüft, eine größere Bestellung gibt es bisher nicht. Anders ist es bei RobotEra: Das Unternehmen erklärt, SF Express habe im April 2026 eine Finanzierungsrunde mit über 200 Millionen US-Dollar angeführt. Laut RobotEra arbeiten seine Roboter in mehr als zehn Logistikzentren, darunter bei China Post und SF Express. SF Express meldete für das erste Halbjahr 2026 rund 2400 fahrerlose Transportfahrzeuge (AGV, automatische Wagen im Lager) und 7,4 Prozent mehr Effizienz beim Umschlag der Waren. Dieser Fortschritt kommt nicht allein von menschenähnlichen Robotern."
+  },
   {
    "titel": "Seres mostra Brio, un quadrupede con piedi a rotelle per la vita quotidiana",
    "text": "Il produttore Seres ha presentato durante un evento il suo primo quadrupede per i consumatori finali, il robot Brio. Secondo l'azienda dovrebbe accompagnare come assistente personale la vita quotidiana, i viaggi, lo sport e la famiglia. La carrozzeria ricorda quella di un cane e sul fondo i piedi sono dotati di ruote. La comprensione e il ragionamento su immagini e linguaggio sono affidati al modello Doubao. Secondo l'azienda il dispositivo rileva l'ambiente e controlla i movimenti direttamente a bordo, mentre i compiti complessi vengono svolti nel cloud, cioè da computer remoti. Con il tempo si possono sviluppare otto personalità. Cinque regole sulla privacy dovrebbero tra l'altro escludere l'ascolto di nascosto. L'azienda non ha ancora indicato la data di lancio né i dati tecnici.",
@@ -143,6 +154,17 @@
    "link": "https://pandaily.com/noetix-robotics-x-head-1-full-body-bionic-robot",
    "datum": "2026-12-15T07:18:10+00:00",
    "de": "Noetix Robotics hat am 14. Dezember eine Ganzkörperversion seines menschenähnlichen Roboters X-Head 1 vorgestellt. Die Serie bekommt erstmals einen vollständigen Körper. Laut IT Home soll der Roboter Nutzerwünsche verstehen und Sprache, Lippenbewegungen, Mimik, Blick und Kopfhaltung aufeinander abstimmen. Der Kopf hat laut IT Home höchstens 56 Zentimeter Umfang und lässt sich über 30 Bewegungsachsen in Kopf und Hals steuern. Eine Steuerplatine kann bis zu 36 kleine Motoren ansteuern. Bewegungsdaten werden bis zu 100-mal pro Sekunde aktualisiert. Laut Gasgoo ist der Körper leicht gebaut und kann ohne äußere Stütze stehen. Nach Herstellerangaben entstand außerdem eine Figur mit eigener Persönlichkeit. Laut Gasgoo nutzt sie über 90 Prozent der X-Head-1-Bauteile wieder. Preis und Liefertermin sind laut Gasgoo noch offen. Ein Werkzeugpaket für Entwickler, kurz SDK, unterstützt Android, Ubuntu, Python und C++."
+  },
+  {
+   "titel": "La produzione cinese di robot industriali sale del 17,2% a novembre",
+   "text": "L'Ufficio nazionale di statistica cinese ha comunicato martedì, durante una conferenza stampa, che a novembre la produzione di robot industriali è aumentata del 17,2% rispetto allo stesso mese dell'anno precedente. I dati provengono dall'ufficio stesso. I robot industriali sono macchine programmabili che lavorano in modo automatico nelle fabbriche. Secondo l'ufficio è aumentata anche la produzione di apparecchi per la stampa 3D, del 75,3%, e quella di batterie agli ioni di litio, del 27,7%. Le batterie agli ioni di litio sono accumulatori ricaricabili impiegati tra l'altro nelle auto elettriche. Secondo l'ufficio a novembre hanno contribuito in modo rilevante soprattutto la fabbricazione di macchinari e impianti e l'alta tecnologia industriale. L'immagine mostra robot industriali in una fabbrica intelligente a Nanchino.",
+   "art": "Industrie",
+   "bild": "autowerk",
+   "original": "China's industrial robot output rises 17.2% YoY in November",
+   "quelle": "CGTN",
+   "link": "https://news.cgtn.com/news/2026-12-15/China-s-industrial-robot-output-rises-17-2-YoY-in-November-1STbFW0c6Z2/p.html",
+   "datum": "2026-12-15T03:28:35+00:00",
+   "de": "Das Nationale Statistikamt Chinas (National Bureau of Statistics) hat auf einer Pressekonferenz am Dienstag mitgeteilt: Im November stieg die Produktion von Industrierobotern gegenüber dem Vorjahresmonat um 17,2 Prozent. Die Angaben stammen von der Behörde selbst. Industrieroboter sind programmierbare Maschinen, die in Fabriken automatisch arbeiten. Auch die Produktion von 3D-Druck-Geräten stieg laut Behörde um 75,3 Prozent, die von Lithium-Ionen-Batterien um 27,7 Prozent. Lithium-Ionen-Batterien sind wiederaufladbare Akkus, die unter anderem in Elektroautos eingesetzt werden. Laut Behörde half vor allem die Herstellung von Maschinen und Anlagen sowie die Hochtechnologie der Industrie im November stark. Das Bild zeigt Industrieroboter in einer intelligenten Fabrik in Nanjing."
   }
  ]
 }

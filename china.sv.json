@@ -1,6 +1,17 @@
 {
- "aktualisiert": "2026-12-17T10:16:33.533422+00:00",
+ "aktualisiert": "2026-12-17T10:30:26.745754+00:00",
  "meldungen": [
+  {
+   "titel": "Enligt källa testar SF Express robotar från Moqi Zhineng",
+   "text": "Logistikkoncernen SF Express har enligt en källa testat robotar från startupföretaget Moqi Zhineng i ett sorteringslager i södra Kina. Båda parterna har inte sagt något om detta. En investering granskas fortfarande, men någon större beställning finns hittills inte. Annorlunda är det med RobotEra. Företaget uppger att SF Express i april 2026 ledde en finansieringsrunda på över 200 miljoner US-dollar. Enligt RobotEra används företagets robotar i mer än tio logistikcentrum, bland annat hos China Post och SF Express. SF Express rapporterade för första halvåret 2026 cirka 2 400 automatiska transportfordon (AGV, automatiska vagnar i lagret) och 7,4 procent högre effektivitet vid omlastningen av varor. Framstegen kommer inte enbart från människoliknande robotar.",
+   "art": "Industrie",
+   "bild": "apollo",
+   "original": "独家｜顺丰在具身智能圈当“捕手”  正让墨奇的机器人在华南仓测试",
+   "quelle": "TMTPost",
+   "link": "https://www.tmtpost.com/8244707.html",
+   "datum": "2026-12-17T09:42:35+00:00",
+   "de": "Der Logistikkonzern SF Express hat laut einer Quelle Roboter des Startups Moqi Zhineng in einem Sortierlager in Südchina getestet. Beide Seiten haben dazu nichts gesagt. Eine Investition wird noch geprüft, eine größere Bestellung gibt es bisher nicht. Anders ist es bei RobotEra: Das Unternehmen erklärt, SF Express habe im April 2026 eine Finanzierungsrunde mit über 200 Millionen US-Dollar angeführt. Laut RobotEra arbeiten seine Roboter in mehr als zehn Logistikzentren, darunter bei China Post und SF Express. SF Express meldete für das erste Halbjahr 2026 rund 2400 fahrerlose Transportfahrzeuge (AGV, automatische Wagen im Lager) und 7,4 Prozent mehr Effizienz beim Umschlag der Waren. Dieser Fortschritt kommt nicht allein von menschenähnlichen Robotern."
+  },
   {
    "titel": "Seres visar Brio, en fyrbent robot med rullfötter för vardagsbruk",
    "text": "Tillverkaren Seres har på ett evenemang visat sin första fyrbenta robot för slutkunder, Brio. Enligt företaget ska den som personlig assistent följa med i vardagen, på resor, vid idrott och i familjelivet. Kroppen liknar en hund, och på undersidan har fötterna hjul. Förmågan att förstå och dra slutsatser av bild och språk står modellen Doubao för. Enligt företaget registrerar enheten omgivningen och styr rörelserna direkt i enheten, medan svårare uppgifter sköts i molnet, alltså på fjärrstyrda datorer. Åtta personligheter kan utvecklas över tid. Fem integritetsregler ska bland annat göra det omöjligt att lyssna i smyg. Företaget har ännu inte angett lanseringsdatum eller tekniska specifikationer.",
@@ -143,6 +154,17 @@
    "link": "https://pandaily.com/noetix-robotics-x-head-1-full-body-bionic-robot",
    "datum": "2026-12-15T07:18:10+00:00",
    "de": "Noetix Robotics hat am 14. Dezember eine Ganzkörperversion seines menschenähnlichen Roboters X-Head 1 vorgestellt. Die Serie bekommt erstmals einen vollständigen Körper. Laut IT Home soll der Roboter Nutzerwünsche verstehen und Sprache, Lippenbewegungen, Mimik, Blick und Kopfhaltung aufeinander abstimmen. Der Kopf hat laut IT Home höchstens 56 Zentimeter Umfang und lässt sich über 30 Bewegungsachsen in Kopf und Hals steuern. Eine Steuerplatine kann bis zu 36 kleine Motoren ansteuern. Bewegungsdaten werden bis zu 100-mal pro Sekunde aktualisiert. Laut Gasgoo ist der Körper leicht gebaut und kann ohne äußere Stütze stehen. Nach Herstellerangaben entstand außerdem eine Figur mit eigener Persönlichkeit. Laut Gasgoo nutzt sie über 90 Prozent der X-Head-1-Bauteile wieder. Preis und Liefertermin sind laut Gasgoo noch offen. Ein Werkzeugpaket für Entwickler, kurz SDK, unterstützt Android, Ubuntu, Python und C++."
+  },
+  {
+   "titel": "Kinas produktion av industrirobotar ökar med 17,2 procent i november",
+   "text": "Kinas nationella statistikmyndighet (National Bureau of Statistics) meddelade vid en presskonferens på tisdagen att produktionen av industrirobotar i november ökade med 17,2 procent jämfört med samma månad föregående år. Uppgifterna kommer från myndigheten själv. Industrirobotar är programmerbara maskiner som arbetar automatiskt i fabriker. Enligt myndigheten ökade även produktionen av 3D-skrivare med 75,3 procent och av litiumjonbatterier med 27,7 procent. Litiumjonbatterier är laddningsbara batterier som bland annat används i elbilar. Enligt myndigheten bidrog framför allt tillverkningen av maskiner och anläggningar samt industrins högteknologi starkt i november. Bilden visar industrirobotar i en smart fabrik i Nanjing.",
+   "art": "Industrie",
+   "bild": "autowerk",
+   "original": "China's industrial robot output rises 17.2% YoY in November",
+   "quelle": "CGTN",
+   "link": "https://news.cgtn.com/news/2026-12-15/China-s-industrial-robot-output-rises-17-2-YoY-in-November-1STbFW0c6Z2/p.html",
+   "datum": "2026-12-15T03:28:35+00:00",
+   "de": "Das Nationale Statistikamt Chinas (National Bureau of Statistics) hat auf einer Pressekonferenz am Dienstag mitgeteilt: Im November stieg die Produktion von Industrierobotern gegenüber dem Vorjahresmonat um 17,2 Prozent. Die Angaben stammen von der Behörde selbst. Industrieroboter sind programmierbare Maschinen, die in Fabriken automatisch arbeiten. Auch die Produktion von 3D-Druck-Geräten stieg laut Behörde um 75,3 Prozent, die von Lithium-Ionen-Batterien um 27,7 Prozent. Lithium-Ionen-Batterien sind wiederaufladbare Akkus, die unter anderem in Elektroautos eingesetzt werden. Laut Behörde half vor allem die Herstellung von Maschinen und Anlagen sowie die Hochtechnologie der Industrie im November stark. Das Bild zeigt Industrieroboter in einer intelligenten Fabrik in Nanjing."
   }
  ]
 }
