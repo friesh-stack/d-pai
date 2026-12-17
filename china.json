@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-17T07:01:08.525678+00:00",
+ "aktualisiert": "2026-12-17T07:09:14.618968+00:00",
  "meldungen": [
   {
    "titel": "XRZero-G1 lernt Aufgaben aus Menschenbewegungen: 740 Versuche, 18 Aufgaben",
@@ -30,6 +30,16 @@
    "quelle": "IT之家",
    "link": "https://www.ithome.com/1/043/322.htm",
    "datum": "2026-12-17T03:26:49+00:00"
+  },
+  {
+   "titel": "Roboter lernen Alltagsaufgaben aus menschlichen Bewegungsdaten",
+   "text": "Der chinesische Hersteller Zìbiàn stellt laut eigenen Angaben das System XRZero-G1 vor. Es soll Roboter für Bewegungen mit Armen und Rädern trainieren. In der letzten Trainingsphase braucht es keine echten Roboterdaten, nur Aufnahmen von Menschen. Menschen tragen dafür ein drahtloses Gerät mit Kopfband und Handgriffen mit Sensoren. Der Hersteller nennt 18 reale Aufgaben und 740 Tests am Roboter. Bei Aufgaben wie dem Einstecken eines Stromsteckers lag die durchschnittliche Erfolgsquote bei 80,0 Prozent, bei Hausarbeiten wie dem Handtuchfalten bei 93,3 Prozent. Eine automatische Kontrolle namens Data Agent sortiert fehlerhafte Aufnahmen aus. Am schädlichsten war laut Text, wenn Bild und Bewegung zeitlich nicht zusammenpassen.",
+   "art": "KI und Chips",
+   "bild": "netz",
+   "original": "机器人学会干活，竟用了0条真机示范数据！自变量的秘密武器是「赛博蟹钳」",
+   "quelle": "ifanr",
+   "link": "https://www.ifanr.com/1702040",
+   "datum": "2026-12-17T03:00:46+00:00"
   },
   {
    "titel": "Skydive von OpenAI steuert Roboter: 174 Projekte, simulierter G1 in 37 Sekunden",
