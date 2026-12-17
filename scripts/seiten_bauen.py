@@ -7,22 +7,32 @@ from email.utils import format_datetime
 B = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DOM = open(os.path.join(B, "CNAME")).read().strip()
 S = f"https://{DOM}/"
-EN = DOM in ("usa-pai.com", "uk-pai.com")
+LANG = {"d-pai.de": "de", "at-pai.at": "de-AT", "usa-pai.com": "en-US", "uk-pai.com": "en-GB", "dk-pai.dk": "da", "it-pai.com": "it", "no-pai.com": "nb", "se-pai.com": "sv"}[DOM]
+DE = LANG[:2] == "de"
+EN = not DE      # alle nicht deutschen Seiten: Pfade und Vorlagen wie auf Englisch
 UK = DOM == "uk-pai.com"
 ROB, NEWS = ("robots", "news") if EN else ("roboter", "nachrichten")
-LOGO = {"d-pai.de": "<span>d-</span>pai<span>.de</span>", "usa-pai.com": "<span>usa-</span>pai<span>.com</span>", "uk-pai.com": "<span>uk-</span>pai<span>.com</span>"}[DOM]
-w = lambda de, en: en if EN else de
+LOGO = f"<span>{DOM.split('-')[0]}-</span>pai<span>.{DOM.split('.')[1]}</span>"
+_t = os.path.join(B, "scripts/texte.json")      # Uebersetzungen der Oberflaeche
+TX = json.load(open(_t, encoding="utf-8")) if os.path.exists(_t) else {}
+w = lambda de, en: TX.get(en, en) if EN else de
 E = lambda x: html.escape(str(x), quote=True)
 MON = w("Januar Februar März April Mai Juni Juli August September Oktober November Dezember", "January February March April May June July August September October November December").split()
 TAG = w("Montag Dienstag Mittwoch Donnerstag Freitag Samstag Sonntag", "Monday Tuesday Wednesday Thursday Friday Saturday Sunday").split()
+KAL = {"da": ("januar februar marts april maj juni juli august september oktober november december", "Mandag Tirsdag Onsdag Torsdag Fredag Lørdag Søndag", "."), "it": ("gennaio febbraio marzo aprile maggio giugno luglio agosto settembre ottobre novembre dicembre", "Lunedì Martedì Mercoledì Giovedì Venerdì Sabato Domenica", ""),
+       "nb": ("januar februar mars april mai juni juli august september oktober november desember", "Mandag Tirsdag Onsdag Torsdag Fredag Lørdag Søndag", "."), "sv": ("januari februari mars april maj juni juli augusti september oktober november december", "Måndag Tisdag Onsdag Torsdag Fredag Lördag Söndag", "")}
+if LANG in KAL:
+    MON, TAG = KAL[LANG][0].split(), KAL[LANG][1].split()
+if LANG == "de-AT":
+    MON[0] = "Jänner"
 from zoneinfo import ZoneInfo
-CET = ZoneInfo("Europe/London" if UK else "America/New_York" if EN else "Europe/Berlin")
+CET = ZoneInfo({"en-GB": "Europe/London", "en-US": "America/New_York"}.get(LANG, "Europe/Berlin"))
 KANAELE = [("Unitree", "UUsMbp4V8oxzHCMdOUP-3oWw", w("Humanoide und Roboterhunde aus Hangzhou", "Humanoids and robot dogs from Hangzhou"), "p_g1"), ("AGIBOT", "UUuKcqTxz_fe1PbrsIAQXr5A", w("Humanoide aus Shanghai", "Humanoids from Shanghai"), "halle"), ("UBTECH", "UUdYzpvcdKkvlfTc-Abe6cJQ", w("Fabrik- und Begleitroboter aus Shenzhen", "Factory and companion robots from Shenzhen"), "apollo"),
-           ("Boston Dynamics", "UU7vVhkEfw4nOGp8TyDk7RcQ", w("Atlas und Spot aus den USA", "Atlas and Spot from the US"), "spot"), ("Figure", "UUYlq-KmwPjc1DtsGmthFqSQ", w("Humanoide aus Kalifornien", "Humanoids from California"), w("start", "bahnhof")), ("1X", "UUoHslVexR2q57wUoCRfdUsg", w("NEO, der Roboter für zu Hause", "NEO, the robot for the home"), "kueche"), ("NEURA Robotics", "UUouT2GDMApsGo-NdKtlW9yQ", w("Roboter aus Metzingen", "Robots from Germany"), "autowerk")]
+           ("Boston Dynamics", "UU7vVhkEfw4nOGp8TyDk7RcQ", w("Atlas und Spot aus den USA", "Atlas and Spot from the US"), "spot"), ("Figure", "UUYlq-KmwPjc1DtsGmthFqSQ", w("Humanoide aus Kalifornien", "Humanoids from California"), ("start" if DOM == "d-pai.de" else "bahnhof")), ("1X", "UUoHslVexR2q57wUoCRfdUsg", w("NEO, der Roboter für zu Hause", "NEO, the robot for the home"), "kueche"), ("NEURA Robotics", "UUouT2GDMApsGo-NdKtlW9yQ", w("Roboter aus Metzingen", "Robots from Germany"), "autowerk")]
 lade = lambda f: (json.load(open(os.path.join(B, f), encoding="utf-8")) if os.path.exists(os.path.join(B, f)) else {"aktualisiert": datetime.now(timezone.utc).isoformat(), "meldungen": []})
 zeit = lambda s: datetime.fromisoformat(s).astimezone(CET)
-datum = lambda d: f"{d.day} {MON[d.month - 1]} {d.year}" if UK else f"{MON[d.month - 1]} {d.day}, {d.year}" if EN else f"{d.day}. {MON[d.month - 1]} {d.year}"
-tag = lambda d: f"{TAG[d.weekday()]} {d.day} {MON[d.month - 1]}" if UK else f"{TAG[d.weekday()]}, {MON[d.month - 1]} {d.day}" if EN else f"{TAG[d.weekday()]}, {d.day}. {MON[d.month - 1]}"
+datum = lambda d: f"{d.day}{KAL[LANG][2]} {MON[d.month - 1]} {d.year}" if LANG in KAL else f"{d.day} {MON[d.month - 1]} {d.year}" if UK else f"{MON[d.month - 1]} {d.day}, {d.year}" if EN else f"{d.day}. {MON[d.month - 1]} {d.year}"
+tag = lambda d: f"{TAG[d.weekday()]} {d.day}{KAL[LANG][2]} {MON[d.month - 1]}" if LANG in KAL else f"{TAG[d.weekday()]} {d.day} {MON[d.month - 1]}" if UK else f"{TAG[d.weekday()]}, {MON[d.month - 1]} {d.day}" if EN else f"{TAG[d.weekday()]}, {d.day}. {MON[d.month - 1]}"
 vorlage = open(os.path.join(B, f"{ROB}/index.html"), encoding="utf-8").read()
 GRUND = re.search(r"<style>.*?</style>", vorlage, re.S)[0]
 FUSS = re.search(r"<footer.*?</footer>", vorlage, re.S)[0]
@@ -37,12 +47,12 @@ def videos(K):
 
 def seite(pfad, titel, desc, h1, lead, body, stand, bild, liste=()):
     u = S + pfad
-    ld = {"@context": "https://schema.org", "@type": "CollectionPage", "name": titel, "description": desc, "url": u, "inLanguage": w("de", "en-GB" if UK else "en-US"), "dateModified": stand.isoformat(), "publisher": {"@type": "Organization", "name": DOM, "url": S},
+    ld = {"@context": "https://schema.org", "@type": "CollectionPage", "name": titel, "description": desc, "url": u, "inLanguage": LANG, "dateModified": stand.isoformat(), "publisher": {"@type": "Organization", "name": DOM, "url": S},
           "mainEntity": {"@type": "ItemList", "itemListElement": [{"@type": "ListItem", "position": i + 1, "name": t, "url": l} for i, (t, l) in enumerate(liste)]}}
     os.makedirs(os.path.join(B, pfad), exist_ok=True)
     nav = f'<a href="../china/">China</a><a href="../{NEWS}/">News</a><a href="../videos/">Videos</a><a href="../{ROB}/">{w("Porträts", "Robots")}</a>'
-    al = "".join(f'<link rel="alternate" hreflang="{h}" href="{u0}">' for h, u0 in (("de", "https://d-pai.de/" + pfad), ("en-US", "https://usa-pai.com/" + pfad), ("en-GB", "https://uk-pai.com/" + pfad))) if pfad in ("china/", "videos/") else ""
-    open(os.path.join(B, pfad, "index.html"), "w", encoding="utf-8").write(f'<!DOCTYPE html><html lang="{w("de", "en-GB" if UK else "en-US")}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{E(titel)}</title><meta name="description" content="{E(desc)}"><meta name="robots" content="max-image-preview:large"><link rel="canonical" href="{u}">{al}<link rel="alternate" type="application/rss+xml" title="{DOM}" href="{S}feed.xml"><meta property="og:title" content="{E(titel)}"><meta property="og:description" content="{E(desc)}"><meta property="og:image" content="{S}bilder/{bild}.jpg"><meta property="og:url" content="{u}"><link rel="stylesheet" href="../fonts/fonts.css">{GRUND}{CSS}<script type="application/ld+json">{json.dumps(ld, ensure_ascii=False).replace("</", "<\\/")}</script></head><body><header class="top"><nav><a class="logo" href="../">{LOGO}</a>{nav}</nav></header><main><div class="kopf"><div><div><p class="pf mut">{w("Zuletzt geprüft am", "Last updated")} {datum(stand)}{w(f", {stand:%H:%M} Uhr", "")}</p><h1>{h1}</h1><p class="l">{lead}</p></div></div></div><div class="breit">{body}</div></main>{FUSS}{VJS if "data-l=" in body else ""}</body></html>')
+    al = "".join(f'<link rel="alternate" hreflang="{h}" href="{u0}">' for h, u0 in [(l, f"https://{d}/{pfad}") for l, d in (("de", "d-pai.de"), ("de-AT", "at-pai.at"), ("en-US", "usa-pai.com"), ("en-GB", "uk-pai.com"), ("da", "dk-pai.dk"), ("it", "it-pai.com"), ("nb", "no-pai.com"), ("sv", "se-pai.com"), ("x-default", "usa-pai.com"))]) if pfad in ("china/", "videos/") else ""
+    open(os.path.join(B, pfad, "index.html"), "w", encoding="utf-8").write(f'<!DOCTYPE html><html lang="{LANG}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{E(titel)}</title><meta name="description" content="{E(desc)}"><meta name="robots" content="max-image-preview:large"><link rel="canonical" href="{u}">{al}<link rel="alternate" type="application/rss+xml" title="{DOM}" href="{S}feed.xml"><meta property="og:title" content="{E(titel)}"><meta property="og:description" content="{E(desc)}"><meta property="og:image" content="{S}bilder/{bild}.jpg"><meta property="og:url" content="{u}"><link rel="stylesheet" href="../fonts/fonts.css">{GRUND}{CSS}<script type="application/ld+json">{json.dumps(ld, ensure_ascii=False).replace("</", "<\\/")}</script></head><body><header class="top"><nav><a class="logo" href="../">{LOGO}</a>{nav}</nav></header><main><div class="kopf"><div><div><p class="pf mut">{w("Zuletzt geprüft am", "Last updated")} {datum(stand)}{w(f", {stand:%H:%M} Uhr", "")}</p><h1>{h1}</h1><p class="l">{lead}</p></div></div></div><div class="breit">{body}</div></main>{FUSS}{VJS if "data-l=" in body else ""}</body></html>')
 
 
 def anker(m):
@@ -63,13 +73,13 @@ def gruppen(M, f):
 def main():
     C, W = lade("china.json"), lade("news.json")
     cm = C["meldungen"]
-    if EN:
+    if DOM != "d-pai.de":
         for m in cm:
             m["bild"] = {"start": "bahnhof"}.get(m["bild"], m["bild"])
     # Nie dasselbe Bild in vier Meldungen hintereinander
     POOL = {"Humanoide": ["p_h2", "start", "p_t1", "halle", "vorstadt", "p_g1"], "Roboterhunde": ["hund", "spot", "p_go2"], "Industrie": ["autowerk", "apollo", "labor", "halle"], "KI und Chips": ["netz", "rechenzentrum", "labor", "werkbank", "flur", "greifer"], "Regeln": ["halle", "schule", "start", "p_t1", "regal"], "Selbstfahrend": ["robotaxi", "lkw"]}
     ART = {"Humanoide": "Humanoids", "Roboterhunde": "Robot dogs", "Industrie": "Industry", "KI und Chips": "AI and chips", "Regeln": "Rules", "Selbstfahrend": "Self-driving"}
-    if EN:
+    if DOM != "d-pai.de":
         POOL = {k: ["bahnhof" if b == "start" else b for b in v] for k, v in POOL.items()}
     z = []
     for m in cm:
@@ -102,7 +112,7 @@ def main():
         open(p, "w", encoding="utf-8").write(x)
     # Feed
     alle = sorted([(m, "china/") for m in cm[:30]] + [(m, NEWS + "/") for m in nm[:30]], key=lambda z: z[0]["datum"], reverse=True)[:40]
-    open(os.path.join(B, "feed.xml"), "w", encoding="utf-8").write(f'<?xml version="1.0" encoding="UTF-8"?>\n<rss version="2.0"><channel><title>{DOM}: {w("Roboter und Physical AI", "Robots and physical AI")}</title><link>{S}</link><description>{w("Täglich neue Meldungen aus China, den USA und Europa", "Daily stories from China, the US and Europe")}</description><language>{w("de", "en")}</language>' + "".join(f'<item><title>{E(m["titel"])}</title><link>{S}{q}#{anker(m)}</link><guid>{S}{q}#{anker(m)}</guid><pubDate>{format_datetime(datetime.fromisoformat(m["datum"]))}</pubDate><description>{E(m["text"])}</description></item>' for m, q in alle) + "</channel></rss>\n")
+    open(os.path.join(B, "feed.xml"), "w", encoding="utf-8").write(f'<?xml version="1.0" encoding="UTF-8"?>\n<rss version="2.0"><channel><title>{DOM}: {w("Roboter und Physical AI", "Robots and physical AI")}</title><link>{S}</link><description>{w("Täglich neue Meldungen aus China, den USA und Europa", "Daily stories from China, the US and Europe")}</description><language>{LANG}</language>' + "".join(f'<item><title>{E(m["titel"])}</title><link>{S}{q}#{anker(m)}</link><guid>{S}{q}#{anker(m)}</guid><pubDate>{format_datetime(datetime.fromisoformat(m["datum"]))}</pubDate><description>{E(m["text"])}</description></item>' for m, q in alle) + "</channel></rss>\n")
     # Sitemap
     heute = f"{datetime.now(CET):%Y-%m-%d}"
     U = [("", heute), ("china/", heute), (NEWS + "/", heute), ("videos/", None), (w("zukunft.html", "future.html"), None), (ROB + "/", None)]
