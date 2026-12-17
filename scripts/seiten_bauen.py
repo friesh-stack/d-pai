@@ -116,7 +116,7 @@ def main():
     # Sitemap
     heute = f"{datetime.now(CET):%Y-%m-%d}"
     U = [("", heute), ("china/", heute), (NEWS + "/", heute), ("videos/", None), (w("zukunft.html", "future.html"), None), (ROB + "/", None)]
-    for ordner in (ROB, "industrie"):
+    for ordner in (ROB, "industrie", "industry"):
         for f in sorted(glob.glob(os.path.join(B, ordner, "*.html"))):
             d = re.search(r'"dateModified": "([\d-]+)"', open(f, encoding="utf-8").read())
             n = "" if f.endswith("index.html") else os.path.basename(f)
