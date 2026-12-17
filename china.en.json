@@ -22,8 +22,8 @@
    "datum": "2026-12-17T06:07:09+00:00"
   },
   {
-   "titel": "Robots in China to get 20 digit IDs starting in 2027",
-   "text": "China's market regulator has approved a national standard for labeling robots. It takes effect on February 1, 2027. According to state broadcaster CCTV, every device is supposed to get its own code. The code has 20 digits: 5 for the manufacturer, 7 for the product description, 6 for the sequential serial number, and 2 for extensions and a check digit. The identifier must come in three forms: stored digitally, readable by humans, and readable by machines. Manufacturers must attach it to the robot itself as well as to the packaging and accompanying documents. A platform for humanoid robots had registered more than 100 companies and over 28,000 devices as of May.",
+   "titel": "Robots in China to get 20-character IDs starting in 2027",
+   "text": "China's market regulator has approved a national standard for labeling robots. It takes effect on February 1, 2027. According to state broadcaster CCTV, every device is supposed to get its own code. The code has 20 characters: 5 for the manufacturer, 7 for the product description, 6 for the sequential serial number, and 2 for extensions and a check digit. The identifier must come in three forms: stored digitally, readable by humans, and readable by machines. Manufacturers must attach it to the robot itself as well as to the packaging and accompanying documents. A platform for humanoid robots had registered more than 100 companies and over 28,000 devices as of May.",
    "art": "Regeln",
    "bild": "halle",
    "original": "机器人将有数字身份，《机器人产品标识码》国标正式发布",
@@ -32,18 +32,8 @@
    "datum": "2026-12-17T03:26:49+00:00"
   },
   {
-   "titel": "Robots learn everyday tasks from human movement data",
-   "text": "Chinese manufacturer Zìbiàn says its XRZero-G1 system can train robots for movements involving arms and wheels. In the final training stage, no real robot data is needed, only recordings of humans. People wear a wireless device with a headband and handles fitted with sensors. The manufacturer cites 18 real-world tasks and 740 tests on the robot. For tasks such as plugging in a power plug, the average success rate was 80.0 percent. For household chores such as folding towels, it was 93.3 percent. An automatic check called Data Agent filters out faulty recordings. According to the text, the worst problem occurred when image and movement did not line up in time.",
-   "art": "KI und Chips",
-   "bild": "netz",
-   "original": "机器人学会干活，竟用了0条真机示范数据！自变量的秘密武器是「赛博蟹钳」",
-   "quelle": "ifanr",
-   "link": "https://www.ifanr.com/1702040",
-   "datum": "2026-12-17T03:00:46+00:00"
-  },
-  {
    "titel": "OpenAI's Skydive controls robots: 174 projects, simulated G1 in 37 seconds",
-   "text": "According to the Chinese tech site IT之家, 174 projects for robots have been collected since OpenAI unveiled Skydive on December 14. The first one comes from a research lab at Peking University and is called PyRUA-Skydive. It sends images from several cameras 15 times per second to Skydive. Distance data helps convert clicks on the screen into positions in space. Text commands and keyboard shortcuts are also turned into movements. A team from Tutor Intelligence had a two-armed robot put building blocks into a box in about 66 seconds. Another team had a simulated Unitree G1 robot put a drink can into a drawer in 37 seconds. This is only a simulation, meaning a computer model.",
+   "text": "According to the Chinese tech site IT Home, 174 projects for robots have been collected since OpenAI unveiled Skydive on December 14. The first one comes from a research lab at Peking University and is called PyRUA-Skydive. It sends images from several cameras 15 times per second to Skydive. Distance data helps convert clicks on the screen into positions in space. Text commands and keyboard shortcuts are also turned into movements. A team from Tutor Intelligence had a two-armed robot put building blocks into a box in about 66 seconds. Another team had a simulated Unitree G1 robot put a drink can into a drawer in 37 seconds. This is only a simulation, meaning a computer model.",
    "art": "KI und Chips",
    "bild": "netz",
    "original": "OpenAI 电脑操作 AI 工具 Skydive 破圈控制宇树机器人，37 秒把可乐放进抽屉",
@@ -82,8 +72,8 @@
    "datum": "2026-12-16T09:54:00+00:00"
   },
   {
-   "titel": "Galaxy General unveils its own robot, 1 billion yuan for developers",
-   "text": "On December 9, Galaxy General unveiled its own full-size bipedal robot at a conference. Until now, the technology partly came from suppliers and was developed with Unitree. Now Galaxy General is building the device itself. According to the report, the company no longer depends on others for the body. At the same time, software components from the AstraBrain division were improved: the WAM 0.5 model, learning with real robots (URA), and RoboPSer for skillful handling. Adapting the real robot now reportedly takes under ten minutes instead of several weeks. In addition, 1 billion yuan will go into building a developer network. The plan is to train 10,000 developers.",
+   "titel": "Galbot unveils its own robot, 1 billion yuan for developers",
+   "text": "On December 9, Galbot unveiled its own full-size bipedal robot at a conference. Until now, the technology partly came from suppliers and was developed with Unitree. Now Galbot is building the device itself. According to the report, the company no longer depends on others for the body. At the same time, software components from the AstraBrain division were improved: the WAM 0.5 model, learning with real robots (URA), and RoboPSer for skillful handling. Adapting the real robot now reportedly takes under ten minutes instead of several weeks. In addition, 1 billion yuan will go into building a developer network. The plan is to train 10,000 developers.",
    "art": "Humanoide",
    "bild": "p_h2",
    "original": "具身/ AIR周报 | 银河通用补齐自研本体，DeepSeek 加码具身智能",
@@ -112,8 +102,8 @@
    "datum": "2026-12-16T02:02:15+00:00"
   },
   {
-   "titel": "Seres unveils AIROB robotics brand, with a robot dog for consumers on December 17",
-   "text": "Chinese carmaker Seres has unveiled the AIROB brand. It is meant to offer robots for industry, services and consumers. The first consumer product is a robot with four legs. According to the company, sales are set to begin on December 17. An industrial platform is also planned, with unified hardware, software and a development kit for programmers. Humanlike robots already work at the company's own car factory, for example on visual inspections, underbody checks, material testing and handling containers. The company says one robot can work for eight hours straight on certain inspection tasks. The new direction brings vehicle technology, perception and motion control into robotics. There are also wheeled robots for factory tours and service robots in showrooms.",
+   "titel": "Seres unveils AIROB robotics brand, with a consumer robot dog due to debut on December 17",
+   "text": "Chinese carmaker Seres has unveiled the AIROB brand. It is meant to offer robots for industry, services and consumers. The first consumer product is a robot with four legs. It is due to be unveiled on December 17, with price and delivery date still open. An industrial platform is also planned, with unified hardware, software and a development kit for programmers. Humanlike robots already work at the company's own car factory, for example on visual inspections, underbody checks, material testing and handling containers. The company says one robot can work for eight hours straight on certain inspection tasks. The new direction brings vehicle technology, perception and motion control into robotics. There are also wheeled robots for factory tours and service robots in showrooms.",
    "art": "Industrie",
    "bild": "apollo",
    "original": "Seres launches AIROB robotics brand, with consumer robot dog due December 17",

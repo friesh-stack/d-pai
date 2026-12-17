@@ -32,18 +32,8 @@
    "datum": "2026-12-17T03:26:49+00:00"
   },
   {
-   "titel": "Roboter lernen Alltagsaufgaben aus menschlichen Bewegungsdaten",
-   "text": "Der chinesische Hersteller Zìbiàn stellt laut eigenen Angaben das System XRZero-G1 vor. Es soll Roboter für Bewegungen mit Armen und Rädern trainieren. In der letzten Trainingsphase braucht es keine echten Roboterdaten, nur Aufnahmen von Menschen. Menschen tragen dafür ein drahtloses Gerät mit Kopfband und Handgriffen mit Sensoren. Der Hersteller nennt 18 reale Aufgaben und 740 Tests am Roboter. Bei Aufgaben wie dem Einstecken eines Stromsteckers lag die durchschnittliche Erfolgsquote bei 80,0 Prozent, bei Hausarbeiten wie dem Handtuchfalten bei 93,3 Prozent. Eine automatische Kontrolle namens Data Agent sortiert fehlerhafte Aufnahmen aus. Am schädlichsten war laut Text, wenn Bild und Bewegung zeitlich nicht zusammenpassen.",
-   "art": "KI und Chips",
-   "bild": "netz",
-   "original": "机器人学会干活，竟用了0条真机示范数据！自变量的秘密武器是「赛博蟹钳」",
-   "quelle": "ifanr",
-   "link": "https://www.ifanr.com/1702040",
-   "datum": "2026-12-17T03:00:46+00:00"
-  },
-  {
    "titel": "Skydive von OpenAI steuert Roboter: 174 Projekte, simulierter G1 in 37 Sekunden",
-   "text": "Laut der chinesischen Technikseite IT之家 sind seit der Vorstellung von Skydive durch OpenAI am 14. Dezember bereits 174 Projekte für Roboter gesammelt. Das erste stammt von einem Forschungslabor der Universität Peking und heißt PyRUA-Skydive. Es schickt Bilder mehrerer Kameras 15-mal pro Sekunde an Skydive. Abstandsdaten helfen, Klicks auf dem Bildschirm in Positionen im Raum umzurechnen. Auch Textbefehle und Tastenkürzel werden in Bewegungen umgesetzt. Ein Team von Tutor Intelligence ließ einen Roboter mit zwei Armen Bausteine in rund 66 Sekunden in eine Schachtel räumen. Außerdem ließ ein Team einen simulierten Roboter G1 der Firma Unitree in 37 Sekunden eine Getränkedose in eine Schublade legen. Das ist nur eine Simulation, also ein Computermodell.",
+   "text": "Laut der chinesischen Technikseite IT Home sind seit der Vorstellung von Skydive durch OpenAI am 14. Dezember bereits 174 Projekte für Roboter gesammelt. Das erste stammt von einem Forschungslabor der Universität Peking und heißt PyRUA-Skydive. Es schickt Bilder mehrerer Kameras 15-mal pro Sekunde an Skydive. Abstandsdaten helfen, Klicks auf dem Bildschirm in Positionen im Raum umzurechnen. Auch Textbefehle und Tastenkürzel werden in Bewegungen umgesetzt. Ein Team von Tutor Intelligence ließ einen Roboter mit zwei Armen Bausteine in rund 66 Sekunden in eine Schachtel räumen. Außerdem ließ ein Team einen simulierten Roboter G1 der Firma Unitree in 37 Sekunden eine Getränkedose in eine Schublade legen. Das ist nur eine Simulation, also ein Computermodell.",
    "art": "KI und Chips",
    "bild": "netz",
    "original": "OpenAI 电脑操作 AI 工具 Skydive 破圈控制宇树机器人，37 秒把可乐放进抽屉",
@@ -82,8 +72,8 @@
    "datum": "2026-12-16T09:54:00+00:00"
   },
   {
-   "titel": "Galaxy General stellt eigenen Roboter vor, 1 Milliarde Yuan für Entwickler",
-   "text": "Am 9. Dezember stellte die Firma Galaxy General auf einer Konferenz ihren eigenen zweibeinigen Roboter in voller Größe vor. Bisher kam die Technik teils von Zulieferern und wurde mit Unitree entwickelt. Nun baut Galaxy General das Gerät selbst. Laut Bericht hängt die Firma beim Körper nun nicht mehr von anderen ab. Gleichzeitig wurden Software-Bausteine der Sparte AstraBrain verbessert: das Modell WAM 0.5, das Lernen mit echten Robotern (URA) und RoboPSer für geschickte Handgriffe. Die Anpassung am echten Roboter soll laut Bericht nun unter zehn Minuten statt mehrere Wochen dauern. Außerdem fließen 1 Milliarde Yuan in den Aufbau eines Entwicklernetzes. Geplant ist, 10.000 Entwickler auszubilden.",
+   "titel": "Galbot stellt eigenen Roboter vor, 1 Milliarde Yuan für Entwickler",
+   "text": "Am 9. Dezember stellte die Firma Galbot auf einer Konferenz ihren eigenen zweibeinigen Roboter in voller Größe vor. Bisher kam die Technik teils von Zulieferern und wurde mit Unitree entwickelt. Nun baut Galbot das Gerät selbst. Laut Bericht hängt die Firma beim Körper nun nicht mehr von anderen ab. Gleichzeitig wurden Software-Bausteine der Sparte AstraBrain verbessert: das Modell WAM 0.5, das Lernen mit echten Robotern (URA) und RoboPSer für geschickte Handgriffe. Die Anpassung am echten Roboter soll laut Bericht nun unter zehn Minuten statt mehrere Wochen dauern. Außerdem fließen 1 Milliarde Yuan in den Aufbau eines Entwicklernetzes. Geplant ist, 10.000 Entwickler auszubilden.",
    "art": "Humanoide",
    "bild": "p_h2",
    "original": "具身/ AIR周报 | 银河通用补齐自研本体，DeepSeek 加码具身智能",
@@ -112,8 +102,8 @@
    "datum": "2026-12-16T02:02:15+00:00"
   },
   {
-   "titel": "Seres stellt Marke AIROB vor, Roboterhund für Verbraucher ab 17. Dezember geplant",
-   "text": "Der chinesische Autohersteller Seres hat die Marke AIROB vorgestellt. Sie soll Roboter für Industrie, Dienstleistungen und Verbraucher anbieten. Das erste Produkt für Verbraucher ist ein Roboter mit vier Beinen. Der Verkauf soll laut Unternehmen am 17. Dezember beginnen. Außerdem ist eine Industrieplattform geplant, mit einheitlicher Hardware, Software und einem Entwicklungspaket für Programmierer. In der eigenen Autofabrik arbeiten schon menschenähnliche Roboter, etwa bei Sichtprüfungen, Unterbodenkontrollen, Materialprüfung und beim Umgang mit Behältern. Nach Firmenangaben kann ein Roboter bei bestimmten Prüfaufgaben acht Stunden am Stück arbeiten. Die Neuausrichtung bringt Fahrzeugtechnik, Wahrnehmung und Bewegungssteuerung in die Robotik. Außerdem gibt es Roboter mit Rädern für Werksrundgänge und Serviceroboter in Showrooms.",
+   "titel": "Seres stellt Marke AIROB vor, Roboterhund für Verbraucher wird am 17. Dezember gezeigt",
+   "text": "Der chinesische Autohersteller Seres hat die Marke AIROB vorgestellt. Sie soll Roboter für Industrie, Dienstleistungen und Verbraucher anbieten. Das erste Produkt für Verbraucher ist ein Roboter mit vier Beinen. Er soll am 17. Dezember vorgestellt werden, Preis und Liefertermin sind noch offen. Außerdem ist eine Industrieplattform geplant, mit einheitlicher Hardware, Software und einem Entwicklungspaket für Programmierer. In der eigenen Autofabrik arbeiten schon menschenähnliche Roboter, etwa bei Sichtprüfungen, Unterbodenkontrollen, Materialprüfung und beim Umgang mit Behältern. Nach Firmenangaben kann ein Roboter bei bestimmten Prüfaufgaben acht Stunden am Stück arbeiten. Die Neuausrichtung bringt Fahrzeugtechnik, Wahrnehmung und Bewegungssteuerung in die Robotik. Außerdem gibt es Roboter mit Rädern für Werksrundgänge und Serviceroboter in Showrooms.",
    "art": "Industrie",
    "bild": "apollo",
    "original": "Seres launches AIROB robotics brand, with consumer robot dog due December 17",
