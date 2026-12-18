@@ -1,6 +1,39 @@
 {
- "aktualisiert": "2026-12-17T19:25:43.888494+00:00",
+ "aktualisiert": "2026-12-18T10:48:31.268601+00:00",
  "meldungen": [
+  {
+   "titel": "Horizon Robotics presenta il chip Journey 7P per la guida autonoma",
+   "text": "Horizon Robotics ha presentato il processore Journey 7P per la guida autonoma durante la sua conferenza tecnologica del 18 dicembre 2026. Insieme arrivano una nuova architettura di calcolo chiamata BPU Riemann e un processore di immagini che prepara i dati delle telecamere per le macchine. Secondo l'azienda, il lancio sul mercato è previsto per il 2027. Il chip, quindi, non è ancora in vendita. Rispetto al predecessore, secondo i dati forniti dalla società, offre a parità di superficie del chip un'efficienza tripla, una quantità di dati per il riconoscimento dell'ambiente 16 volte maggiore e prestazioni cinque volte superiori nei modelli di intelligenza artificiale. Il ritardo nell'elaborazione delle immagini scende, sempre secondo l'azienda, a un cinquantesimo. BPU Riemann può eseguire calcoli con numeri da 2 a 32 bit. Dodici telecamere funzionano contemporaneamente. Horizon Robotics dichiara inoltre di aver consegnato oltre 17 milioni di chip per auto.",
+   "art": "KI und Chips",
+   "bild": "rechenzentrum",
+   "original": "Horizon Robotics Unveils Journey 7P Autonomous Driving Chip and BPU Riemann Architecture",
+   "quelle": "Pandaily",
+   "link": "https://pandaily.com/horizon-robotics-journey-7p-autonomous-driving-chip-bpu-riemann",
+   "datum": "2026-12-18T06:49:24+00:00",
+   "de": "Horizon Robotics hat auf seiner Technik-Konferenz am 18. Dezember 2026 den Prozessor Journey 7P für autonomes Fahren vorgestellt. Dazu kommen eine neue Rechenstruktur namens BPU Riemann und ein Bildprozessor, der Kamerabilder für Maschinen aufbereitet. Der Marktstart ist laut Firma für 2027 geplant. Verkauft wird der Chip also noch nicht. Nach Firmenangaben bietet er im Vergleich zum Vorgänger die dreifache Effizienz auf gleicher Chipfläche, die 16-fache Datenmenge zur Umgebungserkennung und die fünffache Leistung bei KI-Modellen. Die Verzögerung bei der Bildverarbeitung sinkt laut Firma auf ein Fünfzigstel. BPU Riemann kann mit Zahlen von 2 bis 32 Bit rechnen. Zwölf Kameras laufen gleichzeitig. Horizon Robotics nennt außerdem mehr als 17 Millionen ausgelieferte Auto-Chips."
+  },
+  {
+   "titel": "Yarbo Y40: lo spazzaneve robot costa 5.199 dollari negli USA in offerta natalizia",
+   "text": "Yarbo, azienda di Shenzhen, afferma di aver venduto più di 50.000 unità in tutto il mondo. Il robot si muove su cingoli e cambia accessori per spalare la neve, tagliare l'erba, soffiare via le foglie e rifinire i bordi. Lo spazzaneve Y40 costa normalmente 6.199 dollari negli USA, mentre durante il periodo natalizio il prezzo scende a 5.199 dollari. Secondo l'azienda, lancia la neve fino a 40 piedi (circa 12 metri) di distanza e lavora con temperature fino a meno 25 gradi Celsius. Segue percorsi fissi e si ricarica da solo. Una piattaforma aperta potrebbe permettere in futuro a terzi di sviluppare altri accessori. Dopo un'indagine della rivista The Verge a maggio 2026 sono emerse falle di sicurezza. Secondo Yarbo, sono state corrette entro giugno 2026 con credenziali di accesso proprie di ciascun dispositivo e controlli di accesso più rigorosi.",
+   "art": "Selbstfahrend",
+   "bild": "hund",
+   "original": "Is it worth buying a $5,000 snow removal robot to replace traditional tools and tend your yard year-round?",
+   "quelle": "TechNode",
+   "link": "https://technode.com/2026/12/18/is-it-worth-buying-a-5000-snow-removal-robot-to-replace-traditional-tools-and-tend-your-yard-year-round/",
+   "datum": "2026-12-18T03:10:55+00:00",
+   "de": "Yarbo aus Shenzhen gibt an, weltweit über 50.000 Geräte verkauft zu haben. Der Roboter fährt auf Ketten und wechselt zwischen Aufsätzen für Schneeräumen, Rasenmähen, Laubblasen und Kantenschneiden. Der Schneeräumer Y40 kostet in den USA regulär 6.199 Dollar, zur Weihnachtszeit 5.199 Dollar. Laut Firma wirft er Schnee bis zu 40 Fuß (etwa 12 Meter) weit und arbeitet bis minus 25 Grad Celsius. Er folgt festen Routen und lädt sich selbst auf. Eine offene Plattform könnte Dritten langfristig erlauben, weitere Aufsätze zu entwickeln. Nach einer Untersuchung des Magazins The Verge im Mai 2026 gab es Sicherheitslücken. Laut Yarbo wurden sie bis Juni 2026 mit geräteeigenen Zugangsdaten und strengeren Zugriffskontrollen behoben."
+  },
+  {
+   "titel": "FEAGINE apre l'interfaccia per Fi-1-Preview con 36 miliardi di parametri",
+   "text": "La cinese FEAGINE ha aperto il 17 dicembre un'interfaccia di programmazione (API) per il suo modello Fi-1-Preview. Il modello conta 36 miliardi di parametri, cioè i valori di calcolo di una rete neurale, e guida i robot nella presa degli oggetti. I partner industriali e gli sviluppatori ottengono accesso gratuito dopo la verifica della richiesta, e c'è anche un'area di simulazione online. Secondo QbitAI, nei test con robot reali un unico set di pesi, cioè i valori appresi dal modello, ha gestito il funzionamento con un braccio e con due bracci, senza addestramento aggiuntivo. Nel test di verifica LIBERO-Pro 2.0, FEAGINE indica un punteggio complessivo dell'86,5 per cento. Il controllo si divide in un livello più lento dedicato ai compiti e in un livello più rapido dedicato ai movimenti. Per un'attività di presa su una scheda grafica NVIDIA-H20, l'azienda indica in media 52 secondi e un costo inferiore a 0,20 yuan.",
+   "art": "KI und Chips",
+   "bild": "netz",
+   "original": "FEAGINE Opens Free API and Simulation Playground for 36B Embodied Model Fi-1-Preview",
+   "quelle": "Pandaily",
+   "link": "https://pandaily.com/feagine-fi-1-preview-36b-embodied-manipulation-model-free-api-playground",
+   "datum": "2026-12-18T01:48:05+00:00",
+   "de": "Das chinesische Unternehmen FEAGINE hat am 17. Dezember eine Schnittstelle (API) für sein Modell Fi-1-Preview geöffnet. Das Modell umfasst 36 Milliarden Parameter, also Rechengrößen eines neuronalen Netzes, und steuert Roboter beim Greifen. Industriepartner und Entwickler erhalten nach Prüfung ihres Antrags kostenlosen Zugang, dazu gibt es einen Online-Simulationsbereich. Laut QbitAI nutzte ein einziger Gewichtssatz, also die gelernten Modellwerte, im Test mit echten Robotern Einarm- und Zweiarmbetrieb, ohne Nachtraining. Im Prüftest LIBERO-Pro 2.0 nennt FEAGINE einen Gesamtwert von 86,5 Prozent. Die Steuerung teilt sich in eine langsamere Aufgabenebene und eine schnellere Bewegungsebene. Für eine Greifaufgabe auf einer NVIDIA-H20-Grafikkarte nennt das Unternehmen im Schnitt 52 Sekunden und Kosten unter 0,20 Yuan."
+  },
   {
    "titel": "Secondo una fonte SF Express testa robot di Moqi Zhineng e investe in RobotEra",
    "text": "Il gruppo logistico SF Express avrebbe testato robot della startup Moqi Zhineng in un magazzino di smistamento nel sud della Cina, secondo una fonte. Entrambe le parti non hanno rilasciato commenti. Un investimento è ancora in fase di valutazione, mentre per ora non esiste un ordine più consistente. Diversa è la situazione con RobotEra: l'azienda afferma che SF Express ha guidato un round di finanziamento superiore a 200 milioni di dollari USA nell'aprile 2026. Secondo RobotEra i suoi robot operano in più di dieci centri logistici, tra cui quelli di China Post e SF Express. SF Express ha comunicato per il primo semestre 2026 circa 2.400 veicoli di trasporto senza conducente (AGV, carrelli automatici di magazzino) e un aumento del 7,4% nell'efficienza della movimentazione delle merci. Questo progresso non dipende solo da robot dalle sembianze umane.",

@@ -1,6 +1,36 @@
 {
- "aktualisiert": "2026-12-17T19:25:43.888494+00:00",
+ "aktualisiert": "2026-12-18T10:48:31.268601+00:00",
  "meldungen": [
+  {
+   "titel": "Horizon Robotics stellt Chip Journey 7P für autonomes Fahren vor",
+   "text": "Horizon Robotics hat auf seiner Technik-Konferenz am 18. Dezember 2026 den Prozessor Journey 7P für autonomes Fahren vorgestellt. Dazu kommen eine neue Rechenstruktur namens BPU Riemann und ein Bildprozessor, der Kamerabilder für Maschinen aufbereitet. Der Marktstart ist laut Firma für 2027 geplant. Verkauft wird der Chip also noch nicht. Nach Firmenangaben bietet er im Vergleich zum Vorgänger die dreifache Effizienz auf gleicher Chipfläche, die 16-fache Datenmenge zur Umgebungserkennung und die fünffache Leistung bei KI-Modellen. Die Verzögerung bei der Bildverarbeitung sinkt laut Firma auf ein Fünfzigstel. BPU Riemann kann mit Zahlen von 2 bis 32 Bit rechnen. Zwölf Kameras laufen gleichzeitig. Horizon Robotics nennt außerdem mehr als 17 Millionen ausgelieferte Auto-Chips.",
+   "art": "KI und Chips",
+   "bild": "rechenzentrum",
+   "original": "Horizon Robotics Unveils Journey 7P Autonomous Driving Chip and BPU Riemann Architecture",
+   "quelle": "Pandaily",
+   "link": "https://pandaily.com/horizon-robotics-journey-7p-autonomous-driving-chip-bpu-riemann",
+   "datum": "2026-12-18T06:49:24+00:00"
+  },
+  {
+   "titel": "Yarbo Y40: Schneeräumroboter kostet in den USA 5.199 Dollar im Weihnachtsangebot",
+   "text": "Yarbo aus Shenzhen gibt an, weltweit über 50.000 Geräte verkauft zu haben. Der Roboter fährt auf Ketten und wechselt zwischen Aufsätzen für Schneeräumen, Rasenmähen, Laubblasen und Kantenschneiden. Der Schneeräumer Y40 kostet in den USA regulär 6.199 Dollar, zur Weihnachtszeit 5.199 Dollar. Laut Firma wirft er Schnee bis zu 40 Fuß (etwa 12 Meter) weit und arbeitet bis minus 25 Grad Celsius. Er folgt festen Routen und lädt sich selbst auf. Eine offene Plattform könnte Dritten langfristig erlauben, weitere Aufsätze zu entwickeln. Nach einer Untersuchung des Magazins The Verge im Mai 2026 gab es Sicherheitslücken. Laut Yarbo wurden sie bis Juni 2026 mit geräteeigenen Zugangsdaten und strengeren Zugriffskontrollen behoben.",
+   "art": "Selbstfahrend",
+   "bild": "hund",
+   "original": "Is it worth buying a $5,000 snow removal robot to replace traditional tools and tend your yard year-round?",
+   "quelle": "TechNode",
+   "link": "https://technode.com/2026/12/18/is-it-worth-buying-a-5000-snow-removal-robot-to-replace-traditional-tools-and-tend-your-yard-year-round/",
+   "datum": "2026-12-18T03:10:55+00:00"
+  },
+  {
+   "titel": "FEAGINE öffnet Schnittstelle zu Fi-1-Preview mit 36 Milliarden Parametern",
+   "text": "Das chinesische Unternehmen FEAGINE hat am 17. Dezember eine Schnittstelle (API) für sein Modell Fi-1-Preview geöffnet. Das Modell umfasst 36 Milliarden Parameter, also Rechengrößen eines neuronalen Netzes, und steuert Roboter beim Greifen. Industriepartner und Entwickler erhalten nach Prüfung ihres Antrags kostenlosen Zugang, dazu gibt es einen Online-Simulationsbereich. Laut QbitAI nutzte ein einziger Gewichtssatz, also die gelernten Modellwerte, im Test mit echten Robotern Einarm- und Zweiarmbetrieb, ohne Nachtraining. Im Prüftest LIBERO-Pro 2.0 nennt FEAGINE einen Gesamtwert von 86,5 Prozent. Die Steuerung teilt sich in eine langsamere Aufgabenebene und eine schnellere Bewegungsebene. Für eine Greifaufgabe auf einer NVIDIA-H20-Grafikkarte nennt das Unternehmen im Schnitt 52 Sekunden und Kosten unter 0,20 Yuan.",
+   "art": "KI und Chips",
+   "bild": "netz",
+   "original": "FEAGINE Opens Free API and Simulation Playground for 36B Embodied Model Fi-1-Preview",
+   "quelle": "Pandaily",
+   "link": "https://pandaily.com/feagine-fi-1-preview-36b-embodied-manipulation-model-free-api-playground",
+   "datum": "2026-12-18T01:48:05+00:00"
+  },
   {
    "titel": "SF Express testet laut Quelle Roboter von Moqi Zhineng und investiert in RobotEra",
    "text": "Der Logistikkonzern SF Express hat laut einer Quelle Roboter des Startups Moqi Zhineng in einem Sortierlager in Südchina getestet. Beide Seiten haben dazu nichts gesagt. Eine Investition wird noch geprüft, eine größere Bestellung gibt es bisher nicht. Anders ist es bei RobotEra: Das Unternehmen erklärt, SF Express habe im April 2026 eine Finanzierungsrunde mit über 200 Millionen US-Dollar angeführt. Laut RobotEra arbeiten seine Roboter in mehr als zehn Logistikzentren, darunter bei China Post und SF Express. SF Express meldete für das erste Halbjahr 2026 rund 2400 fahrerlose Transportfahrzeuge (AGV, automatische Wagen im Lager) und 7,4 Prozent mehr Effizienz beim Umschlag der Waren. Dieser Fortschritt kommt nicht allein von menschenähnlichen Robotern.",

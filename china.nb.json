@@ -1,6 +1,39 @@
 {
- "aktualisiert": "2026-12-17T19:25:43.888494+00:00",
+ "aktualisiert": "2026-12-18T10:48:31.268601+00:00",
  "meldungen": [
+  {
+   "titel": "Horizon Robotics presenterer brikken Journey 7P for selvkjørende biler",
+   "text": "Horizon Robotics presenterte prosessoren Journey 7P for selvkjørende kjøretøy på sin teknologikonferanse 18. desember 2026. I tillegg kommer en ny regnearkitektur kalt BPU Riemann og en bildeprosessor som forbereder kamerabilder for maskiner. Ifølge selskapet er markedslansering planlagt for 2027. Brikken selges altså ikke ennå. Sammenlignet med forgjengeren skal den ifølge selskapet gi tre ganger så høy effektivitet på samme brikkeareal, 16 ganger så mye data til omgivelsesgjenkjenning og fem ganger så høy ytelse på KI-modeller. Forsinkelsen i bildebehandlingen skal ifølge selskapet synke til en femtidel. BPU Riemann kan regne med tall fra 2 til 32 bit. Tolv kameraer kan kjøre samtidig. Horizon Robotics oppgir også at selskapet har levert over 17 millioner brikker til biler.",
+   "art": "KI und Chips",
+   "bild": "rechenzentrum",
+   "original": "Horizon Robotics Unveils Journey 7P Autonomous Driving Chip and BPU Riemann Architecture",
+   "quelle": "Pandaily",
+   "link": "https://pandaily.com/horizon-robotics-journey-7p-autonomous-driving-chip-bpu-riemann",
+   "datum": "2026-12-18T06:49:24+00:00",
+   "de": "Horizon Robotics hat auf seiner Technik-Konferenz am 18. Dezember 2026 den Prozessor Journey 7P für autonomes Fahren vorgestellt. Dazu kommen eine neue Rechenstruktur namens BPU Riemann und ein Bildprozessor, der Kamerabilder für Maschinen aufbereitet. Der Marktstart ist laut Firma für 2027 geplant. Verkauft wird der Chip also noch nicht. Nach Firmenangaben bietet er im Vergleich zum Vorgänger die dreifache Effizienz auf gleicher Chipfläche, die 16-fache Datenmenge zur Umgebungserkennung und die fünffache Leistung bei KI-Modellen. Die Verzögerung bei der Bildverarbeitung sinkt laut Firma auf ein Fünfzigstel. BPU Riemann kann mit Zahlen von 2 bis 32 Bit rechnen. Zwölf Kameras laufen gleichzeitig. Horizon Robotics nennt außerdem mehr als 17 Millionen ausgelieferte Auto-Chips."
+  },
+  {
+   "titel": "Yarbo Y40 snørydder koster 5 199 dollar i USA i julekampanje",
+   "text": "Yarbo fra Shenzhen oppgir å ha solgt over 50 000 enheter over hele verden. Roboten kjører på belter og skifter mellom redskaper til snørydding, gressklipping, løvblåsing og kantklipping. Snørydderen Y40 koster normalt 6 199 dollar i USA, men i julesesongen 5 199 dollar. Ifølge selskapet kaster den snø opptil 40 fot (omtrent 12 meter) og fungerer ned til minus 25 grader celsius. Den følger faste ruter og lader seg selv. En åpen plattform kan på sikt gjøre det mulig for tredjeparter å utvikle flere redskaper. Etter en undersøkelse fra magasinet The Verge i mai 2026 ble det avdekket sikkerhetshull. Ifølge Yarbo ble disse rettet innen juni 2026 med enhetsspesifikke innloggingsdata og strengere tilgangskontroll.",
+   "art": "Selbstfahrend",
+   "bild": "hund",
+   "original": "Is it worth buying a $5,000 snow removal robot to replace traditional tools and tend your yard year-round?",
+   "quelle": "TechNode",
+   "link": "https://technode.com/2026/12/18/is-it-worth-buying-a-5000-snow-removal-robot-to-replace-traditional-tools-and-tend-your-yard-year-round/",
+   "datum": "2026-12-18T03:10:55+00:00",
+   "de": "Yarbo aus Shenzhen gibt an, weltweit über 50.000 Geräte verkauft zu haben. Der Roboter fährt auf Ketten und wechselt zwischen Aufsätzen für Schneeräumen, Rasenmähen, Laubblasen und Kantenschneiden. Der Schneeräumer Y40 kostet in den USA regulär 6.199 Dollar, zur Weihnachtszeit 5.199 Dollar. Laut Firma wirft er Schnee bis zu 40 Fuß (etwa 12 Meter) weit und arbeitet bis minus 25 Grad Celsius. Er folgt festen Routen und lädt sich selbst auf. Eine offene Plattform könnte Dritten langfristig erlauben, weitere Aufsätze zu entwickeln. Nach einer Untersuchung des Magazins The Verge im Mai 2026 gab es Sicherheitslücken. Laut Yarbo wurden sie bis Juni 2026 mit geräteeigenen Zugangsdaten und strengeren Zugriffskontrollen behoben."
+  },
+  {
+   "titel": "FEAGINE åpner grensesnitt til Fi-1-Preview med 36 milliarder parametere",
+   "text": "Det kinesiske selskapet FEAGINE åpnet 17. desember et grensesnitt (API) for modellen Fi-1-Preview. Modellen har 36 milliarder parametere, altså regnestørrelser i et nevralt nettverk, og styrer roboter når de griper gjenstander. Industripartnere og utviklere får gratis tilgang etter godkjenning av søknaden, i tillegg finnes et simuleringsområde på nett. Ifølge QbitAI brukte ett enkelt vektsett, altså de lærte modellverdiene, i tester med ekte roboter både enarms- og toarmsdrift, uten ekstra trening. I prøven LIBERO-Pro 2.0 oppgir FEAGINE en samlet score på 86,5 prosent. Styringen er delt inn i et langsommere oppgavenivå og et raskere bevegelsesnivå. For en grepsoppgave på et NVIDIA-H20-grafikkort oppgir selskapet i snitt 52 sekunder og kostnader under 0,20 yuan.",
+   "art": "KI und Chips",
+   "bild": "netz",
+   "original": "FEAGINE Opens Free API and Simulation Playground for 36B Embodied Model Fi-1-Preview",
+   "quelle": "Pandaily",
+   "link": "https://pandaily.com/feagine-fi-1-preview-36b-embodied-manipulation-model-free-api-playground",
+   "datum": "2026-12-18T01:48:05+00:00",
+   "de": "Das chinesische Unternehmen FEAGINE hat am 17. Dezember eine Schnittstelle (API) für sein Modell Fi-1-Preview geöffnet. Das Modell umfasst 36 Milliarden Parameter, also Rechengrößen eines neuronalen Netzes, und steuert Roboter beim Greifen. Industriepartner und Entwickler erhalten nach Prüfung ihres Antrags kostenlosen Zugang, dazu gibt es einen Online-Simulationsbereich. Laut QbitAI nutzte ein einziger Gewichtssatz, also die gelernten Modellwerte, im Test mit echten Robotern Einarm- und Zweiarmbetrieb, ohne Nachtraining. Im Prüftest LIBERO-Pro 2.0 nennt FEAGINE einen Gesamtwert von 86,5 Prozent. Die Steuerung teilt sich in eine langsamere Aufgabenebene und eine schnellere Bewegungsebene. Für eine Greifaufgabe auf einer NVIDIA-H20-Grafikkarte nennt das Unternehmen im Schnitt 52 Sekunden und Kosten unter 0,20 Yuan."
+  },
   {
    "titel": "Ifølge kilde tester SF Express roboter fra Moqi Zhineng og investerer i RobotEra",
    "text": "Logistikkonsernet SF Express har ifølge en kilde testet roboter fra startupselskapet Moqi Zhineng i et sorteringslager i Sør-Kina. Begge parter har ikke kommentert saken. En investering vurderes fortsatt, og en større bestilling foreligger så langt ikke. Det er annerledes med RobotEra. Selskapet opplyser at SF Express i april 2026 ledet en finansieringsrunde på over 200 millioner amerikanske dollar. Ifølge RobotEra er robotene i bruk i mer enn ti logistikksentre, blant dem hos China Post og SF Express. SF Express rapporterte for første halvår 2026 om rundt 2 400 førerløse transportkjøretøy (AGV, automatiske vogner i lageret) og 7,4 prosent bedre effektivitet ved omlasting av varer. Fremgangen skyldes ikke bare menneskelignende roboter.",
