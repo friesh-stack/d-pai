@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-18T10:48:31.268601+00:00",
+ "aktualisiert": "2026-12-18T11:07:31.914744+00:00",
  "meldungen": [
   {
    "titel": "Horizon Robotics presenterar chipet Journey 7P för självkörande bilar",
@@ -154,6 +154,17 @@
    "link": "https://pandaily.com/action-intelligence-duet-human-robot-shared-deployment-system",
    "datum": "2026-12-16T02:02:15+00:00",
    "de": "Action Intelligence hat am 15. Dezember das System Duet vorgestellt. Es soll Roboter in Hotels und Restaurants einsetzbar machen. Laut Firma erledigt das Programm die Aufgabe selbst, während Menschen aus der Ferne zusehen und bei Bedarf eingreifen. Ein Bediener kann nach Angaben der Firma sechs Roboter gleichzeitig beaufsichtigen. Im Hotel der Universität Nanjing in Suzhou füllten Roboter Zimmer auf, wischten Teller ab und deckten Tische. Beim Abwischen schaffte ein Roboter 532 Teller, bei 37 Eingriffen von Menschen, die je rund 7,6 Sekunden dauerten. Bei einem Dauerlauf von 5 Stunden und 20 Minuten machten die Eingriffe 1,46 Prozent der Zeit aus. Ab dem ersten Quartal 2027 will die Firma Produkte rund um Duet verkaufen."
+  },
+  {
+   "titel": "Doktorand från Kina påstår sig ha löst KI-bygget JEPA helt",
+   "text": "En doktorand vid Zhejiang-universitetet har i ett kort inlägg i sociala medier förklarat att han helt har löst JEPA. JEPA står för Joint Embedding Predictive Architecture, en arkitektur för artificiell intelligens som utgör ett alternativ till stora språkmodeller och som är tänkt att användas vid träning av robotar och självkörande bilar. Han meddelade att en ny multimodal era väntar för den globala AI-branschen, alltså en tid då AI kopplar samman olika typer av data som text, bilder och ljud. Påståendet har väckt uppmärksamhet och skepsis världen över. Även upphovsmannen till metoden, datavetaren Yann LeCun, mottagare av Turing Award, har reagerat. Uppgifterna kommer från doktoranden själv. Rapporten nämner inte någon oberoende granskning.",
+   "art": "KI und Chips",
+   "bild": "labor",
+   "original": "Chinese student claims to have ‘completely solved’ key physical AI problem",
+   "quelle": "South China Morning Post",
+   "link": "https://www.scmp.com/tech/tech-trends/article/3378200/chinese-student-claims-have-completely-solved-key-physical-ai-problem",
+   "datum": "2026-12-15T13:00:10+00:00",
+   "de": "Ein Doktorand der Zhejiang-Universität hat in einem kurzen Beitrag in sozialen Medien erklärt, JEPA vollständig gelöst zu haben. JEPA steht für Joint Embedding Predictive Architecture, einen KI-Bauplan, der eine Alternative zu großen Sprachmodellen darstellt und für das Training von Robotern und selbstfahrenden Autos gedacht ist. Er kündigte an, dass eine neue, multimodale Ära für die globale KI-Branche komme, also eine Zeit, in der KI verschiedene Arten von Daten wie Text, Bilder und Ton verbindet. Die Aussage hat weltweit Aufsehen und Skepsis ausgelöst. Auch der Entwickler des Verfahrens, der Informatiker Yann LeCun und Träger des Turing Award, hat darauf reagiert. Die Angaben stammen vom Doktoranden selbst, eine unabhängige Prüfung nennt der Bericht nicht."
   },
   {
    "titel": "Seres lanserar varumärket AIROB, robothund för konsumenter visas 17 december",

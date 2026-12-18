@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-18T10:47:48.336763+00:00",
+ "aktualisiert": "2026-12-18T11:06:42.890643+00:00",
  "meldungen": [
   {
    "titel": "Die US-Politik zum Verkauf von Nvidia-Chips nach China hat sich wiederholt geändert.",
@@ -30,6 +30,13 @@
    "thema": "Roboter"
   },
   {
+   "titel": "Nvidia-Chipschmuggel-Skandal in China: Droht Jensen Huangs Ex-Geliebter eine Strafverfolgung?",
+   "quelle": "Vietnam.vn",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPbDNGWGRzVlBEWUpNTlpiLTRBdzdYU2hPcXdnYWptMEFPTTBwRVRwTkVWakNiYzZLb2FZVnY4cWR5Ti1MaFlNUjdvN2E2bzIxVzFwM1RyT20tUTRlTXhtNENXVVJXYmM5WlE0NGJHZzRsdnlNMThhMy04MkpkeXBjSkYzYXlTTTlTZGNaSlFSdlpReFc1V2lZNXlPVWVteU9MM2FGckN3?oc=5",
+   "datum": "2026-12-18T08:19:03+00:00",
+   "thema": "Handel"
+  },
+  {
    "titel": "Mercedes-Benz, Momenta und Lumo testen ihr Robotaxi in Abu Dhabi",
    "quelle": "Foro3D",
    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQWGJVSnhSOGk1VHdFZ0pZX245YjE2d3o2YktfZ1EwWmEtTGFvbGFfeFQzdkZpa1FidzhkQ2xmSHI2QkJtMk5FQ1dmMDRVajRmSHp0WEhSOEt1Mkd5b2ZWSGNXQkU2c05tYmFSelhoWGtENjBEaUcwWHJQLUNFWGV6YjJxOWdEZ0ljcmoxM3U1dlptTEItV1p2YTFXSzdDU0trQVMzdkJn?oc=5",
@@ -51,6 +58,28 @@
    "thema": "Selbstfahrend"
   },
   {
+   "titel": "Vor der CES 2027: LG zeigt ein Robotergesicht, das wie ein Mensch Blickkontakt hält",
+   "quelle": "Cybernews",
+   "link": "https://cybernews.com/de/news/ces-2027-lg-robotergesicht-blickkontakt/",
+   "datum": "2026-12-18T03:02:00+00:00",
+   "thema": "Roboter"
+  },
+  {
+   "titel": "Mein Robotikjahr 2026: Humanoide zwischen Hype und Pragmatismus",
+   "quelle": "Automationspraxis",
+   "link": "https://automationspraxis.industrie.de/artikel/mein-robotikjahr-2026-humanoide-zwischen-hype-und-pragmatismus/",
+   "datum": "2026-12-18T02:14:00+00:00",
+   "thema": "Roboter",
+   "text": "Der Autor blickt auf ein Jahr mit humanoiden Robotern zurück. Die Finanzierungsrunden von Neura Robotics und Agile Robots sorgten für Aufsehen. Agile Robots nennt nach eigenen Angaben eine Bewertung von 8,5 Milliarden US-Dollar. Auch neue europäische Anbieter wie Vesoma und Wandercraft traten hervor. Wandercraft nennt als langfristiges Ziel die Produktion von bis zu einer Million Robotern pro Jahr."
+  },
+  {
+   "titel": "Chinesische humanoide Roboter im Rampenlicht bei Laufveranstaltung in Mexiko-Stadt - Xinhua | German.news.cn",
+   "quelle": "新华网",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9FaW5MU1JaNWpnVkl5b3cyVlhXR3R3Zk0wVDZhVWJ4ZzJXQVNFRXB1VVhyRkxXUTRNaXo4cWhNdVZGUzEzNjBISTAzSVFSYWtzZW42UDlnbnQ3eTMwbDdOdC1rV2dZZkE4Z01NenZjU0dRM2tQS0ZpSlFDcw?oc=5",
+   "datum": "2026-12-18T02:10:11+00:00",
+   "thema": "Roboter"
+  },
+  {
    "titel": "Mehr KI, mehr Rechenzentren – Woher kommt der Strom?",
    "quelle": "DataCenter-Insider",
    "link": "https://www.datacenter-insider.de/mehr-ki-mehr-rechenzentren-woher-kommt-der-strom-a-3b857fa7f72f2c03bfced47ec541afa0/",
@@ -64,7 +93,7 @@
    "link": "https://www.krone.at/4418141",
    "datum": "2026-12-18T01:54:00+00:00",
    "thema": "Handel",
-   "text": "Im Skandal um geschmuggelte KI-Chips des US-Konzerns Nvidia nach China gibt es Streit in der Regierung von Präsident Donald Trump. Handelsminister Howard Lutnick erwartet sehr bald eine Anklage gegen eine frühere Managerin von Megaspeed. Justizminister Todd Blanche widersprach und sagte, er habe dies nicht autorisiert. Lutnick entlastete Nvidia-Chef Jensen Huang. Die Nvidia-Aktie stieg daraufhin um zwölf Prozent."
+   "text": "Im Skandal um geschmuggelte KI-Chips von Nvidia nach China gibt es Streit in der US-Regierung. Handelsminister Howard Lutnick erwartet nach eigenen Angaben sehr bald eine Anklage gegen eine ehemalige Managerin der Firma Megaspeed. Justizminister Todd Blanche widersprach: Er habe Lutnick nicht ermächtigt, eine Anklage anzukündigen. Lutnick entlastete Nvidia-Chef Jensen Huang. Die Nvidia-Aktie stieg daraufhin um zwölf Prozent."
   },
   {
    "titel": "USA planen Kill-Switch: Nvidia-Chips sollen sich bei Schmuggel nach China abschalten",
@@ -151,7 +180,8 @@
    "quelle": "heise online",
    "link": "https://www.heise.de/news/Freitag-Google-beschraenkt-Suchergebnisse-US-Senat-laedt-Nvidia-Vorstaende-vor-11565396.html",
    "datum": "2026-12-17T16:00:00+00:00",
-   "thema": "Handel"
+   "thema": "Handel",
+   "text": "Google zeigt auf Computern ohne Anmeldung nur noch 30 Treffer an. Das Unternehmen will damit maschinelle Abfragen begrenzen. Mobile Ansichten sind bislang nicht betroffen. Außerdem laden US-Senatoren Vorstände des Chipkonzerns Nvidia sowie den zuständigen Staatssekretär für Exportkontrollen zu Befragungen ein. Es geht vorrangig um möglichen Chipschmuggel nach China. Die Einladung gilt für Januar."
   },
   {
    "titel": "Physical AI: Warum 2027 zum Wendepunkt für die Intralogistik werden könnte",
@@ -194,14 +224,8 @@
    "quelle": "Euronews Deutsch",
    "link": "https://de.euronews.com/2026/12/17/nvidia-huang-ex-geliebte-alice-huang-soll-angeklagt-werden",
    "datum": "2026-12-17T09:55:00+00:00",
-   "thema": "Handel"
-  },
-  {
-   "titel": "17. Dezember 2026: Das Wichtigste des Tages",
-   "quelle": "Tages-Anzeiger",
-   "link": "https://www.tagesanzeiger.ch/17-dezember-2026-das-wichtigste-des-tages-623118978764",
-   "datum": "2026-12-17T09:02:00+00:00",
-   "thema": "Handel"
+   "thema": "Handel",
+   "text": "Handelsminister Howard Lutnick sagte im Senat, er erwarte bald Anklagen gegen eine chinesische Geschäftsfrau und einen Geschäftspartner. Die Frau steht im Zentrum der Untersuchung zu Nvidias KI-Chips, die nach China gelangten. Die Senatoren fragen, ob das Handelsministerium den Verkauf erleichtert hat. Lutnick wies Berichte zurück, er habe Schmuggelversuche behindert. Peking bezeichnet die Spionagevorwürfe gegen die Frau als unbelegt."
   },
   {
    "titel": "Arm und Anthropic erweitern Model Hardware Standard auf Robotik und Industrieautomation",
@@ -210,6 +234,13 @@
    "datum": "2026-12-17T08:50:00+00:00",
    "thema": "Roboter",
    "text": "Arm, Anthropic und der HHMI Janelia Research Campus erweitern laut Angaben von Arm den Model Hardware Standard (MHS) auf Robotik und Industrieautomation. Der modellunabhängige Standard soll KI-Agenten erlauben, Geräte verschiedener Hersteller im Netzwerk zu finden und zu steuern. Gerätebetreiber legen über Device Connect fest, welche Agenten sich verbinden dürfen. AWS, Infineon und Universal Robots testen den Standard bereits."
+  },
+  {
+   "titel": "Anhörung im US-Senat - Handelsminister: Anklage gegen Geliebte von Nvidia-Chef geplant",
+   "quelle": "Schweizer Radio und Fernsehen (SRF)",
+   "link": "https://www.srf.ch/news/international/anhoerung-im-us-senat-handelsminister-anklage-gegen-geliebte-von-nvidia-chef-geplant",
+   "datum": "2026-12-17T07:42:00+00:00",
+   "thema": "Handel"
   },
   {
    "titel": "Für die Onlinesuche nach Schnäppchen drängen sich KI-Chatbots auf. Für weniger Aufwand sorgen die aber keineswegs – und haben weitere Nebenwirkungen.",
@@ -233,7 +264,7 @@
    "link": "https://www.welt.de/regionales/hamburg/article6b23f4152864999b0c26ab4a/zwoelf-millionen-euro-ausgegeben-hamburg-beendet-prestigeprojekt-zum-autonomen-fahren.html",
    "datum": "2026-12-17T07:13:00+00:00",
    "thema": "Selbstfahrend",
-   "text": "Die Verkehrsbetriebe Hamburg-Holstein beenden das Forschungsprojekt ahoi vorzeitig zum 31. Dezember 2026. Ursprünglich sollten bis zu 20 selbstfahrende Kleinbusse in Harburg fahren. Nach Angaben der VHH kann der österreichische Hersteller eVersum die Fahrzeuge nicht rechtzeitig liefern. Bisher seien rund zwölf Millionen Euro ausgegeben worden, das Projekt umfasst insgesamt etwa 37 Millionen Euro. Die CDU kritisiert den Senat scharf."
+   "text": "Das Projekt ahoi zum autonomen Fahren in Hamburg wird vorzeitig beendet. Die Verkehrsbetriebe Hamburg-Holstein nennen als Grund, dass der österreichische Hersteller eVersum die Kleinbusse nicht liefern kann. Bereits rund zwölf Millionen Euro sind ausgegeben, und kein Fahrzeug ist im Einsatz. Das Projekt endet zum 31. Dezember 2026. Die CDU kritisiert den grünen Verkehrssenator Anjes Tjarks scharf."
   },
   {
    "titel": "Der Handelsminister verteidigt die Exportregeln für KI-Chips in vorbereiteter Senatsaussage.",
@@ -312,7 +343,7 @@
    "link": "https://www.datacenter-insider.de/sind-ki-rechenzentren-wassersaeufer-a-11983f1219063864291270c35b1f3636/",
    "datum": "2026-12-17T02:00:00+00:00",
    "thema": "Rechenzentren",
-   "text": "Nach Angaben von Greenpeace verbrauchten deutsche Rechenzentren 2025 rund 13 Milliarden Liter Wasser, berechnet in einer Kurzstudie des Öko-Instituts. Gegenrechnungen kommen auf 2 bis 6 Milliarden Liter. Fast alle Fachleute halten die Datenbasis für dünn. Der Registerwert erfasst das gesamte zufließende Wasser, nicht nur die verdunstete Menge. Die Studie sagt, die Auswirkungen seien vor allem lokal spürbar."
+   "text": "Laut einer Kurzstudie des Öko-Instituts für Greenpeace verbrauchten deutsche Rechenzentren 2025 rund 13 Milliarden Liter Wasser, bis 2030 könnten es bis zu 27 Milliarden sein. Gegenrechnungen kommen auf 2 bis 6 Milliarden Liter. Fachleute urteilen unterschiedlich, die Datenbasis gilt als dünn. Die Studie betont lokal spürbare Auswirkungen. Die Registerwerte erfassen auch zurückfließendes Wasser, weshalb der Verbrauch überschätzt sein kann."
   },
   {
    "titel": "Interne US-Berichte zeigen industriellen GPU-Schmuggel mit Nvidia-Hardware nach China",
@@ -328,7 +359,7 @@
    "link": "https://www.watson.ch/international/auto/152934306-cybercab-robotaxi-von-tesla-verirrt-sich-in-fussgaenger-zone-in-florida",
    "datum": "2026-12-17T01:24:00+00:00",
    "thema": "Selbstfahrend",
-   "text": "Ein fahrerloses Cybercab-Robotaxi von Tesla ist in Miami Beach auf eine Strandpromenade für Fussgänger und Radfahrer gefahren. Spaziergänger und Jogger mussten ausweichen. Ein Augenzeuge stellte sich mit seinem Fahrrad in den Weg, woraufhin das Auto anhielt. Ein Polizeisprecher sagte, jemand hätte erfasst werden können. Tesla äusserte sich zunächst nicht. Die Polizei bat Tesla, die Promenade per Geoblocking zu sperren."
+   "text": "Ein fahrerloses Cybercab-Robotaxi von Tesla ist in Miami Beach auf eine Fußgänger-Strandpromenade geraten. Ein Augenzeuge berichtete, Passanten hätten ausweichen müssen, bis er sich mit seinem Fahrrad in den Weg stellte und der Wagen anhielt. Ein Polizeisprecher sagte, der Vorfall hätte tragisch ausgehen können. Tesla äußerte sich zunächst nicht. Laut Polizei kam ein Tesla-Mitarbeiter und steuerte den Wagen manuell."
   },
   {
    "titel": "Tesla-Robotaxi verirrte sich auf Strandpromenade",
@@ -337,6 +368,13 @@
    "datum": "2026-12-17T01:23:00+00:00",
    "thema": "Selbstfahrend",
    "text": "Ein fahrerloses Tesla-Robotaxi ist wenige Tage nach dem Start in Miami auf eine Strandpromenade gefahren. Ein Polizeisprecher sagte, dies hätte tragisch enden können, doch niemand wurde verletzt. Ein Augenzeuge stellte sich mit seinem Fahrrad in den Weg, bis das Fahrzeug stoppte. Die Polizei bat Tesla, die Promenade in den Navigationskarten zu sperren. Ein Tesla-Mitarbeiter übernahm die manuelle Steuerung."
+  },
+  {
+   "titel": "USA-News | Demokraten wollen Elon Musks SpaceX die Mittel streichen",
+   "quelle": "t-online.de",
+   "link": "https://www.t-online.de/nachrichten/ausland/usa/id_101582004/usa-news-demokraten-wollen-elon-musks-spacex-die-mittel-streichen.html",
+   "datum": "2026-12-17T01:18:00+00:00",
+   "thema": "Handel"
   },
   {
    "titel": "Miami Beach: Teslas Robotaxi verirrt sich an Fußgänger-Promenade",
@@ -362,19 +400,19 @@
    "thema": "Selbstfahrend"
   },
   {
-   "titel": "Teslas Robotaxi Cybercab verirrt sich auf Strandpromenade",
-   "quelle": "Dosya Haber",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPOHJqTkNGdmNjSDFTTDh2U1R6NzBWQURKT2R2UWJvSkwyVHhmd1d3OGxkRVNuWGJEQTl6SmdfWjh0TExrbklRbFZhT1pISnMwX3ZnbEQwSkh6V1U0Zld6dGZmVDFGTFdPMy0tTHdJZnl3X2lGVTlzUFZjUmNhSHlqeDZWLWVpTUFKOUk5dkNvTERWVE1ORUhQeWEzcW9jZVQyREE?oc=5",
-   "datum": "2026-12-16T22:52:00+00:00",
-   "thema": "Selbstfahrend"
+   "titel": "Teslas Cybercab-Robotaxi verirrt sich in Fussgänger-Promenade",
+   "quelle": "SWI swissinfo.ch",
+   "link": "https://www.swissinfo.ch/ger/teslas-cybercab-robotaxi-verirrt-sich-in-fussg%c3%a4nger-promenade/92556925",
+   "datum": "2026-12-16T23:09:00+00:00",
+   "thema": "Selbstfahrend",
+   "text": "Ein fahrerloses Cybercab-Robotaxi von Tesla ist in Miami Beach in Florida auf eine Strandpromenade für Fussgänger und Radfahrer geraten. Laut einem Augenzeugen mussten Spaziergänger und Jogger ausweichen, bis ein Radfahrer sich in den Weg stellte und der Wagen anhielt. Die Polizei sagte, der Vorfall hätte tragisch enden können. Sie habe Tesla aufgefordert, die Promenade in den Navigationskarten zu sperren."
   },
   {
    "titel": "Teslas Cybercab-Robotaxi verirrt sich in Fußgängerpromenade",
    "quelle": "heise online",
    "link": "https://www.heise.de/news/Teslas-Cybercab-Robotaxi-verirrt-sich-in-Fussgaengerpromenade-11563824.html",
    "datum": "2026-12-16T22:33:00+00:00",
-   "thema": "Selbstfahrend",
-   "text": "Ein fahrerloses Cybercab-Robotaxi von Tesla ist in Miami Beach auf eine Strandpromenade geraten. Laut NBC mussten Spaziergänger und Jogger ausweichen. Ein Augenzeuge stellte sich mit seinem Fahrrad in den Weg, woraufhin das Auto anhielt. Ein Polizeisprecher sagte, der Vorfall hätte tragisch enden können. Tesla äußerte sich zunächst nicht. Die Polizei forderte Tesla auf, die Promenade zu sperren."
+   "thema": "Selbstfahrend"
   },
   {
    "titel": "So unhygienisch sind Saug-Wischroboter wirklich",
@@ -987,7 +1025,7 @@
    "link": "https://www.maschinenmarkt.vogel.de/humanoide-robotik-in-der-industrieautomatisierung-a-cfb067950cdac69919df88bd691f4b66/",
    "datum": "2026-12-13T16:00:00+00:00",
    "thema": "Roboter",
-   "text": "PIA Automation zeigte in Amberg eine Linie für Batteriemanagementsysteme, an der vier humanoide Roboter vom Typ I-Bot 2.0 beim Materialhandling, Labeling und bei Prüfschritten unterstützten. Rund 130 Gäste sahen die Vorführung am 26. November 2026. Im Siemens Gerätewerk Amberg erproben die Partner in der Relaisfertigung einen Proof of Concept. Der Roboter holt dort Behälter ab, bringt sie zur Montagezelle und zurück."
+   "text": "PIA Automation hat in Amberg eine Demonstrationslinie für Batteriemanagementsysteme vorgeführt, an der vier humanoide Roboter des Typs I-Bot 2.0 Materialhandling, Labeling und Prüfschritte übernahmen. Rund 130 Gäste nahmen am 26. November 2026 teil. Im Siemens Gerätewerk Amberg erproben die Partner den Roboter in der Relaisfertigung, etwa beim Transport von Gehäusen zur Montagezelle. Der I-Bot nutzt 3D-Kameras und LiDAR."
   },
   {
    "titel": "Zu wuchtig für den Forchheimer Süden? Wie ein geplantes Rechenzentrum die Gemüter spaltet",
@@ -1030,7 +1068,8 @@
    "quelle": "Augsburger Allgemeine",
    "link": "https://www.augsburger-allgemeine.de/bayern/smartwatch-saugroboter-und-smart-home-ist-bayern-ein-smartes-bundesland-2-115872897",
    "datum": "2026-12-13T05:12:00+00:00",
-   "thema": "Pflege und Alltag"
+   "thema": "Pflege und Alltag",
+   "text": "In Bayern haben 21 Prozent der Haushalte vernetzte Haushaltsgeräte, die sich etwa per App steuern lassen, knapp über dem Bundesdurchschnitt von 20 Prozent. Intelligente Systeme zur Steuerung des Energieverbrauchs gibt es in 15 Prozent der Haushalte. Rund 3,2 Millionen Menschen zwischen 16 und 74 Jahren nutzten 2026 Smartwatches oder Fitnessarmbänder. Laut Statistischem Bundesamt spielt auch das Einkommen eine Rolle."
   },
   {
    "titel": "Bester Saug-Wisch-Roboter: Hier ist unser Testsieger im Angebot",
@@ -1283,13 +1322,6 @@
    "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNR1JYcEE5Y0V4bXk0dkpPM3djNDN4VzgxS1F1anJOQndiMkJYb1RhcVFGMWM1Zk9Fd3dYVlpaMFRIV2NRczlITXBkOUtKcERTOXJxbnB2V0lQdUozTEFqUEd6U1Fvd2FJWG5EdENYMmpPR2ZiTm81OHNlMXpNaDNxSXJ3c1l1N2ctWUtUV0pnMVd2dnR1NEcxdDdmV3ZYblRtVGxZTmc1RnZoWTA2bVlJdEZRcWhvVjk1QkdXNHJpQmw1ckNpb3RmbjZMdHgwT1lELXc?oc=5",
    "datum": "2026-12-11T12:16:38+00:00",
    "thema": "Handel"
-  },
-  {
-   "titel": "Europäer sind geteilter Meinung über Teslas Technologie für autonomes Fahren, während EU-Abstimmung näher rückt",
-   "quelle": "TradingView",
-   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBINmZnZmgwcmQzMVl0MXdhRFlna1kzSlVLcnVVbkNlQ1VJaFo0dVNvR1RSX2d6WFdJVWk3a050dWRVQmNJR1owYnVNd09uU1VWNFA2MFBPWjduRjdPWUplV2dNUkhORGlST3FVNkE0YVQwdVhMRUk1Uw?oc=5",
-   "datum": "2026-12-11T11:00:31+00:00",
-   "thema": "Selbstfahrend"
   }
  ]
 }

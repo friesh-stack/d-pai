@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-18T10:48:31.268601+00:00",
+ "aktualisiert": "2026-12-18T11:07:31.914744+00:00",
  "meldungen": [
   {
    "titel": "Horizon Robotics stellt Chip Journey 7P für autonomes Fahren vor",
@@ -140,6 +140,16 @@
    "quelle": "Pandaily",
    "link": "https://pandaily.com/action-intelligence-duet-human-robot-shared-deployment-system",
    "datum": "2026-12-16T02:02:15+00:00"
+  },
+  {
+   "titel": "Doktorand aus China behauptet, KI-Bauplan JEPA vollständig gelöst zu haben",
+   "text": "Ein Doktorand der Zhejiang-Universität hat in einem kurzen Beitrag in sozialen Medien erklärt, JEPA vollständig gelöst zu haben. JEPA steht für Joint Embedding Predictive Architecture, einen KI-Bauplan, der eine Alternative zu großen Sprachmodellen darstellt und für das Training von Robotern und selbstfahrenden Autos gedacht ist. Er kündigte an, dass eine neue, multimodale Ära für die globale KI-Branche komme, also eine Zeit, in der KI verschiedene Arten von Daten wie Text, Bilder und Ton verbindet. Die Aussage hat weltweit Aufsehen und Skepsis ausgelöst. Auch der Entwickler des Verfahrens, der Informatiker Yann LeCun und Träger des Turing Award, hat darauf reagiert. Die Angaben stammen vom Doktoranden selbst, eine unabhängige Prüfung nennt der Bericht nicht.",
+   "art": "KI und Chips",
+   "bild": "labor",
+   "original": "Chinese student claims to have ‘completely solved’ key physical AI problem",
+   "quelle": "South China Morning Post",
+   "link": "https://www.scmp.com/tech/tech-trends/article/3378200/chinese-student-claims-have-completely-solved-key-physical-ai-problem",
+   "datum": "2026-12-15T13:00:10+00:00"
   },
   {
    "titel": "Seres stellt Marke AIROB vor, Roboterhund für Verbraucher wird am 17. Dezember gezeigt",
