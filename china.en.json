@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-19T10:19:38.841266+00:00",
+ "aktualisiert": "2026-12-19T11:21:10.239945+00:00",
  "meldungen": [
   {
    "titel": "EngineAI says its T800 humanoid robot pulled off a triple backflip",
@@ -11,6 +11,17 @@
    "link": "https://www.ithome.com/1/044/525.htm",
    "datum": "2026-12-19T08:23:02+00:00",
    "de": "Der Hersteller EngineAI teilt mit, dass die Serienversion seines humanoiden Roboters T800 auf der Stelle drei volle Drehungen rückwärts in der Luft geschafft hat. Nach Firmenangaben ist das weltweit die erste Leistung dieser Art. Der T800 ist 1,73 Meter groß und wiegt laut Hersteller etwa 75 Kilogramm. Er war im Dezember 2025 vorgestellt worden, der Preis beginnt bei 180.000 Yuan. Die Gelenke erreichen laut Firma 450 Newtonmeter Drehmoment, also eine Drehkraft, sowie eine Spitzenleistung von 14.000 Watt. Ein 360-Grad-Lidar, ein Laser-Sensor, der die Umgebung abtastet, soll die Wahrnehmung übernehmen. Die Hand ist eigenentwickelt und trägt mehrere Sensoren. Das Gehäuse besteht aus einer Magnesium-Aluminium-Legierung."
+  },
+  {
+   "titel": "Humanoid robots plan 2027 half marathon, with over 1,000 technical upgrades",
+   "text": "The Beijing Humanoid Robot Innovation Center plans a half marathon for humanoid robots on April 18, 2027. According to the center, the team has made more than 1,000 technical improvements while preparing. Factory customers now want one robot to operate several machines and handle longer work sequences, rather than just a single task. Robots still lack enough intelligence for that, meaning the ability to recognize their surroundings and plan steps. To bring in developers, the center announced the Symbiosis Plan. It aims to invest 3 billion yuan over five years to strengthen the industry. Many customers want their money back within six to 12 months. According to the center, that is usually hard to achieve.",
+   "art": "Humanoide",
+   "bild": "apollo",
+   "original": "人形机器人跑一场马拉松，能改进技术上千项",
+   "quelle": "TMTPost",
+   "link": "https://www.tmtpost.com/8246636.html",
+   "datum": "2026-12-19T07:55:38+00:00",
+   "de": "Das Beijing Humanoid Robot Innovation Center plant einen Halbmarathon für humanoide Roboter am 18. April 2027. Nach Angaben des Zentrums hat das Team bei der Vorbereitung über tausend technische Verbesserungen umgesetzt. Kunden in Fabriken wollen inzwischen, dass ein Roboter mehrere Geräte bedient und längere Arbeitsschritte erledigt, statt nur eine einzige Aufgabe. Dafür fehlt den Robotern noch genug Intelligenz, also die Fähigkeit, ihre Umgebung zu erkennen und Schritte zu planen. Um Entwickler einzubinden, kündigte das Zentrum den Symbiose-Plan an: Es will 3 Milliarden Yuan über fünf Jahre investieren, um die Branche zu stärken. Viele Kunden wollen ihr Geld in sechs bis zwölf Monaten zurück. Laut Zentrum ist das meist schwer zu schaffen."
   },
   {
    "titel": "Humanoid robot marathon rules get stricter through 2027",

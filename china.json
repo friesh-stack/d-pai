@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-19T10:19:38.841266+00:00",
+ "aktualisiert": "2026-12-19T11:21:10.239945+00:00",
  "meldungen": [
   {
    "titel": "EngineAI meldet Dreifach-Salto mit humanoidem Roboter T800",
@@ -10,6 +10,16 @@
    "quelle": "IT之家",
    "link": "https://www.ithome.com/1/044/525.htm",
    "datum": "2026-12-19T08:23:02+00:00"
+  },
+  {
+   "titel": "Humanoide Roboter sollen 2027 einen Halbmarathon laufen: über tausend Verbesserungen",
+   "text": "Das Beijing Humanoid Robot Innovation Center plant einen Halbmarathon für humanoide Roboter am 18. April 2027. Nach Angaben des Zentrums hat das Team bei der Vorbereitung über tausend technische Verbesserungen umgesetzt. Kunden in Fabriken wollen inzwischen, dass ein Roboter mehrere Geräte bedient und längere Arbeitsschritte erledigt, statt nur eine einzige Aufgabe. Dafür fehlt den Robotern noch genug Intelligenz, also die Fähigkeit, ihre Umgebung zu erkennen und Schritte zu planen. Um Entwickler einzubinden, kündigte das Zentrum den Symbiose-Plan an: Es will 3 Milliarden Yuan über fünf Jahre investieren, um die Branche zu stärken. Viele Kunden wollen ihr Geld in sechs bis zwölf Monaten zurück. Laut Zentrum ist das meist schwer zu schaffen.",
+   "art": "Humanoide",
+   "bild": "apollo",
+   "original": "人形机器人跑一场马拉松，能改进技术上千项",
+   "quelle": "TMTPost",
+   "link": "https://www.tmtpost.com/8246636.html",
+   "datum": "2026-12-19T07:55:38+00:00"
   },
   {
    "titel": "Marathon für humanoide Roboter: Regeln werden bis 2027 strenger",
