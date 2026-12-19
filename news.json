@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-19T11:20:29.150005+00:00",
+ "aktualisiert": "2026-12-19T11:27:59.573905+00:00",
  "meldungen": [
   {
    "titel": "Exportbeschränkungen nach China: Trump will Kabinettsstreit um Nvidia-Chips geschlichtet haben",
@@ -109,6 +109,13 @@
    "text": "Die USA haben im Spionageskandal um den Chipentwickler Nvidia 47 Firmen auf eine schwarze Liste gesetzt. Laut US-Handelsministerium gehört dazu auch die indonesische Tochter von Megaspeed. Das Unternehmen soll US-Exportbeschränkungen umgangen und Nvidia-Chips für künstliche Intelligenz nach China geliefert haben. Handelsminister Howard Lutnick wies eine Mitverantwortung zurück. Mehrere Senatoren forderten seinen Rücktritt."
   },
   {
+   "titel": "Nvidia fordert Neoclouds auf, Verstöße gegen Exportkontrollen zu melden",
+   "quelle": "news.lavx.hu",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPQWNrbUtTT0FGUTlkdGZ0blRUa1NLa1BRWmVHaFNHZUNNWlZaWERia1M1aGVHcEl3bDktRks5WjNteHhJYTUyTnBXYjVqVElUVURiazNTamlwVWg1OG9vWk1ZVkJpMXBDQ0kwMi1COWE0NUFPSXpyeVBFQTdlWmVVdmpBRVI4QWdnUjBycGRxVVJ3WmkwU0VKRUpFTTRvMWJJSlN3Zw?oc=5",
+   "datum": "2026-12-18T14:01:02+00:00",
+   "thema": "Handel"
+  },
+  {
    "titel": "Pony.ai und Verne erweitern Robotaxi-Abdeckung in Zagreb",
    "quelle": "MarketScreener Deutschland",
    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQNFFVY1dubW13Sm5QeURiWlYyQ3ZIaFZBT3M3VW5hV3J6SjFRS21RX3hBRENuYlVFUTF0d0hhTi1vMkVCaWdTZlQ3Q3RqeS1yNnVhb2Rwa213SHBLeDRKSGZvbGowd05VRG1xclNSWllOU080UUZ1Q19Gem9idnQ3REF2c0NnOWNZc0swU2lwcktTT0d0ZkFlbXc2N18wNTctS2ZXUFpDb2JELVRPQW5PaHJxRVVRRjBnLWxuZnY2WQ?oc=5",
@@ -143,7 +150,7 @@
    "link": "https://www.deskmodder.de/blog/2026/12/18/irobot-roomba-mini-ausprobiert/",
    "datum": "2026-12-18T07:29:00+00:00",
    "thema": "Pflege und Alltag",
-   "text": "Der Roomba Mini ist ein kompakter Saugroboter mit 24,5 Zentimetern Durchmesser. Er gehört zu den ersten neuen Geräten, seit Picea iRobot nach dessen Insolvenz Ende 2025 übernommen hat. Im Test fuhr er zwischen Stuhlbeinen hindurch, wo größere Modelle umdrehen. Die Einrichtung scheiterte zunächst an einem WLAN-Namen mit Sonderzeichen und einem langen Passwort. Die Saugleistung war in Ordnung."
+   "text": "Der Test des Roomba Mini von iRobot beschreibt einen Saugroboter mit 24,5 Zentimetern Durchmesser und rund zwei Kilo Gewicht. Die Einrichtung scheiterte zunächst an Sonderzeichen im WLAN-Namen und einem langen Passwort. Danach lief die Verbindung problemlos. Dank der geringen Größe fährt das Gerät zwischen Stuhlbeinen hindurch, wo größere Modelle wenden müssen. Die Saugleistung wird als in Ordnung beschrieben."
   },
   {
    "titel": "Mercedes-Benz, Momenta und Lumo testen ihr Robotaxi in Abu Dhabi",
@@ -157,6 +164,13 @@
    "quelle": "Vorsprung Wetterau",
    "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNWTlTa0NWb0NnMUFnRTZRaEF0aXc3anhVY00yZURhQkVDYVEtbHIwcEFJRkZQMWVvZHBwX2hBMHZabVBhcmJVMnRPcGEzVEhBWFBBYUt3VTJBQ0lFZjhZUE5Xd3U3WkliUkNWMmJ6N3B4QzFXeWVaOVk1SW9jczQ0b1R1Q3ptVHZvbjlIdUJhbXEzR3dnRmxWVTI0S19kb1dlSk1TRVdzdFcxTGZOaGNLbE90ejQ3TzdvekZNYlRGd3pFOG9zTkNxa0NucG9VbzdKd3Utc25R?oc=5",
    "datum": "2026-12-18T07:23:15+00:00",
+   "thema": "Selbstfahrend"
+  },
+  {
+   "titel": "TIER IV präsentiert auf der CES 2027 skalierbare Lösungen für autonomes Fahren",
+   "quelle": "MarketScreener Deutschland",
+   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNZ05VSkpYamJQVS0tbmhybThxSERYUUNuYUI5anR6dmVTMUlxb3ZXYk5FQ19kZTdicEE2SFljLWF5RlVmU1JxN2ZjdUNUSEczaFdVNmNTR3R5SVBlVE5Ra2paVDlpX2RNWkpOWi1SOHJLNEtUX3JRWnRqRUFOMjdmZE82ck84Z25hTnhlXzdnSnYtaVp4T05XWXFWdExBbk9iQjBybldoNXFaNUFMUlpkbC10a2VkVW10endES2lQQ1Q1MGN4Y2FuNk05cGlfa2EzbnFITFRPNWdSRVhWQWg0Vg?oc=5",
+   "datum": "2026-12-18T07:22:42+00:00",
    "thema": "Selbstfahrend"
   },
   {
@@ -402,7 +416,8 @@
    "quelle": "Schweizer Radio und Fernsehen (SRF)",
    "link": "https://www.srf.ch/news/international/anhoerung-im-us-senat-handelsminister-anklage-gegen-geliebte-von-nvidia-chef-geplant",
    "datum": "2026-12-17T07:42:00+00:00",
-   "thema": "Handel"
+   "thema": "Handel",
+   "text": "US-Handelsminister Lutnick sagte bei einer Anhörung im US-Senat, die frühere Managerin Alice Huang und ihr Partner würden sehr bald angeklagt. Huang war bei Megaspeed tätig, einem in Singapur ansässigen Nvidia-Kunden, der im Verdacht steht, Technik mit Nvidia-Chips unter Umgehung von Verkaufsverboten nach China geliefert zu haben. Nvidia stoppte daraufhin die Verkäufe an die Firma."
   },
   {
    "titel": "Für die Onlinesuche nach Schnäppchen drängen sich KI-Chatbots auf. Für weniger Aufwand sorgen die aber keineswegs – und haben weitere Nebenwirkungen.",
@@ -503,7 +518,8 @@
    "quelle": "DataCenter-Insider",
    "link": "https://www.datacenter-insider.de/sind-ki-rechenzentren-wassersaeufer-a-11983f1219063864291270c35b1f3636/",
    "datum": "2026-12-17T02:00:00+00:00",
-   "thema": "Rechenzentren"
+   "thema": "Rechenzentren",
+   "text": "Eine Kurzstudie des Öko-Instituts im Auftrag von Greenpeace beziffert den Wasserverbrauch deutscher Rechenzentren für 2025 auf rund 13 Milliarden Liter, bis 2030 seien bis zu 27 Milliarden möglich. Grundlage sind Registerangaben, die gesamtes zugeflossenes Wasser erfassen, nicht nur die verdunstete Menge. Fachleute halten die Datenbasis für dünn. Die Studie selbst sieht die Auswirkungen vor allem lokal spürbar."
   },
   {
    "titel": "Interne US-Berichte zeigen industriellen GPU-Schmuggel mit Nvidia-Hardware nach China",
@@ -549,15 +565,15 @@
    "quelle": "heise online",
    "link": "https://www.heise.de/news/Teslas-Cybercab-Robotaxi-verirrt-sich-in-Fussgaengerpromenade-11563824.html",
    "datum": "2026-12-16T22:33:00+00:00",
-   "thema": "Selbstfahrend"
+   "thema": "Selbstfahrend",
+   "text": "Ein fahrerloses Cybercab-Robotaxi von Tesla ist in Miami Beach auf eine Strandpromenade für Fußgänger und Radfahrer gefahren. Laut einem Augenzeugen mussten Passanten ausweichen, bis ein Radfahrer sich in den Weg stellte und das Auto anhielt. Die Polizei sagte, es hätte tragisch enden können. Tesla äußerte sich zunächst nicht. Die Polizei forderte, die Promenade per Geofencing zu sperren."
   },
   {
    "titel": "So unhygienisch sind Saug-Wischroboter wirklich",
    "quelle": "FAZ.NET",
    "link": "https://www.faz.net/aktuell/wissen/medizin-ernaehrung/so-unhygienisch-sind-saug-wischroboter-wirklich-accg-201756724.html",
    "datum": "2026-12-16T21:57:00+00:00",
-   "thema": "Pflege und Alltag",
-   "text": "Der Biologe Markus Egert erforscht das Mikrobiom alltäglicher Gegenstände. Nun hat er untersucht, welche Bakterien sich in Saug- und Wischrobotern befinden. Der Beitrag stellt diese Untersuchung in den Mittelpunkt. Ergänzend werden in dem Text auch Themen wie Probiotika, Spermien und erhöhte Cholesterinwerte behandelt, die mit den Robotern nichts zu tun haben."
+   "thema": "Pflege und Alltag"
   },
   {
    "titel": "Wie hygienisch sind Saug-Wischroboter wirklich? So viele Bakterien befinden in den Maschinen",
@@ -679,7 +695,8 @@
    "quelle": "elektroquatsch",
    "link": "https://www.elektroquatsch.de/artikel/tesla-ai4-jedes-auto-soll-zum-robotaxi-werden",
    "datum": "2026-12-16T08:28:00+00:00",
-   "thema": "Selbstfahrend"
+   "thema": "Selbstfahrend",
+   "text": "Laut Elon Musk sind alle Tesla mit AI4-Hardware grundsätzlich für Robotaxi-Dienste geeignet. Für Besitzer beginnt der Einsatz jedoch nicht sofort, da Software, Freigaben und ein Kundennetz fehlen. Für Fahrzeuge mit dem älteren HW3-Rechner gibt es keine Zusage. In Texas waren zuletzt 2.295 Fahrzeuge für fahrerlosen Betrieb registriert. Für Deutschland, Österreich und die Schweiz nannte Tesla keinen Termin."
   },
   {
    "titel": "Neura Robotics baut Fitnessstudio für Roboter bei Stuttgart",
