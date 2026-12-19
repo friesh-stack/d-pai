@@ -1,6 +1,61 @@
 {
- "aktualisiert": "2026-12-18T11:07:31.914744+00:00",
+ "aktualisiert": "2026-12-19T10:19:38.841266+00:00",
  "meldungen": [
+  {
+   "titel": "EngineAI melder tredobbelt salto med humanoid robot T800",
+   "text": "Producenten EngineAI oplyser, at serieversionen af dens humanoide robot T800 fra stand har udført tre fulde omdrejninger baglæns i luften. Ifølge virksomheden er det verdens første præstation af denne slags. T800 er 1,73 meter høj og vejer ifølge producenten omkring 75 kilogram. Den blev præsenteret i december 2025, og prisen starter på 180.000 yuan. Ifølge virksomheden yder leddene 450 newtonmeter i drejningsmoment, altså en drejekraft, og en topydelse på 14.000 watt. Et 360-graders lidar, en lasersensor der scanner omgivelserne, skal står for opfattelsen. Hånden er udviklet internt og har flere sensorer. Kabinettet er lavet af en magnesium-aluminium-legering.",
+   "art": "Humanoide",
+   "bild": "p_h2",
+   "original": "全球首例！众擎量产版人形机器人 T800 完成三周空翻特技",
+   "quelle": "IT之家",
+   "link": "https://www.ithome.com/1/044/525.htm",
+   "datum": "2026-12-19T08:23:02+00:00",
+   "de": "Der Hersteller EngineAI teilt mit, dass die Serienversion seines humanoiden Roboters T800 auf der Stelle drei volle Drehungen rückwärts in der Luft geschafft hat. Nach Firmenangaben ist das weltweit die erste Leistung dieser Art. Der T800 ist 1,73 Meter groß und wiegt laut Hersteller etwa 75 Kilogramm. Er war im Dezember 2025 vorgestellt worden, der Preis beginnt bei 180.000 Yuan. Die Gelenke erreichen laut Firma 450 Newtonmeter Drehmoment, also eine Drehkraft, sowie eine Spitzenleistung von 14.000 Watt. Ein 360-Grad-Lidar, ein Laser-Sensor, der die Umgebung abtastet, soll die Wahrnehmung übernehmen. Die Hand ist eigenentwickelt und trägt mehrere Sensoren. Das Gehäuse besteht aus einer Magnesium-Aluminium-Legierung."
+  },
+  {
+   "titel": "Maraton for humanoide robotter: reglerne bliver strengere frem til 2027",
+   "text": "Ifølge generaldirektør Xiong Youjun fra Beijing Humanoid Robot Innovation Center er maratonløbet en hård prøve for led, navigation og styring. Reglerne skal blive strengere år for år. I 2026 er en del af løbet fjernstyret og en del autonomt. I 2027 skal der være flere autonome forløb, og det vil ikke være tilladt at ledsage robotterne over hele distancen. Desuden skal batteriets levetid og leddenes stabilitet testes. Ifølge centret er der i fabrikker langt mindre plads til fejl, og derfor sker overgangen gradvist. Kabelproblemer forårsaget af rystelser er ifølge centret stort set løst under løbet. Led blev tidligere varme i fabrikker efter ti til tyve minutter, i dag klarer de hele distancen. Samlet set er der opstået over tusind tekniske forbedringer.",
+   "art": "Humanoide",
+   "bild": "halle",
+   "original": "北京人形熊友军：马拉松是机器人极限测试场景，明年全程不允许跟随",
+   "quelle": "IT之家",
+   "link": "https://www.ithome.com/1/044/519.htm",
+   "datum": "2026-12-19T07:39:51+00:00",
+   "de": "Laut Generalmanager Xiong Youjun vom Beijing Humanoid Robot Innovation Center ist der Marathon ein Härtetest für Gelenke, Navigation und Steuerung. Die Regeln sollen von Jahr zu Jahr strenger werden. 2026 ist ein Teil des Rennens ferngesteuert, ein Teil autonom. 2027 soll es mehr autonome Abläufe geben, und ein Begleiten über die ganze Strecke ist dann nicht erlaubt. Zudem sollen Akkulaufzeit und Stabilität der Gelenke geprüft werden. In Fabriken gibt es laut Zentrum deutlich weniger Spielraum für Fehler, deshalb wird der Übergang schrittweise erfolgen. Kabelprobleme durch Erschütterungen seien durch den Lauf weitgehend behoben. Gelenke wurden in Fabriken früher nach zehn bis zwanzig Minuten heiß, heute schaffen sie die ganze Strecke. Insgesamt seien über tausend technische Verbesserungen entstanden."
+  },
+  {
+   "titel": "X-Humanoid viser tredje generation af en hjulbåret humanoid robot",
+   "text": "Beijing Innovation Center of Humanoid Robotics, kortnavnet X-Humanoid, præsenterede den 19. december på sin Global Ecosystem Conference i Beijing den tredje generation af en robot på hjul. Ifølge virksomheden er robotten beregnet til serieproduktion, og den adskiller sig fra den tobenede platform TianGong 3.0. Den skal bruges på produktionslinjer, i lagre, til kontrol af elnet og i laboratorier. Målet er høj pålidelighed, kraftig gribeevne og nem anvendelse. Derudover var der tre nyheder inden for kunstig intelligens. Pelican-VL 3.0 er en AI-model med 100 milliarder parametre, altså interne regnestørrelser. Den arbejder sammen med TG-WGI, som ifølge virksomheden lå øverst på NVIDIAs RoboLab-rangliste i december. Pelican-Unify 2.0 er kernen i den gren af verdensmodeller, der skal forudsige omgivelserne.",
+   "art": "Humanoide",
+   "bild": "start",
+   "original": "X-Humanoid Unveils Wheeled Humanoid Robot for Industrial Work and Three Core Embodied AI Models",
+   "quelle": "Pandaily",
+   "link": "https://pandaily.com/x-humanoid-unveils-wheeled-humanoid-robot-embodied-ai-stack",
+   "datum": "2026-12-19T06:44:14+00:00",
+   "de": "Das Beijing Innovation Center of Humanoid Robotics, kurz X-Humanoid, hat auf seiner Global Ecosystem Conference in Peking am 19. Dezember die dritte Generation eines Roboters auf Rädern vorgestellt. Er ist laut Firma für Serienfertigung gedacht und unterscheidet sich von der zweibeinigen Plattform TianGong 3.0. Einsatzorte sind Fertigungslinien, Lager, Prüfung von Stromnetzen und Labore. Ziel seien hohe Zuverlässigkeit, kräftiges Greifen und einfacher Einsatz. Außerdem gab es drei KI-Neuheiten. Pelican-VL 3.0 ist ein KI-Modell mit 100 Milliarden Parametern, also internen Rechengrößen. Es arbeitet mit TG-WGI zusammen, das laut Firma im Dezember auf der RoboLab-Rangliste von NVIDIA vorn lag. Pelican-Unify 2.0 ist der Kern des Weltmodell-Zweigs, der die Umgebung vorhersagen soll."
+  },
+  {
+   "titel": "AIVA ME7 får Doubao-assistent med AI i bilen og i skyen",
+   "text": "Volcano Engine præsenterede på FORCE-kongressen i Shanghai en ny version af Doubao-assistenten til biler. Den bruger to AI-systemer: en del i køretøjet og en del i skyen. Nyt er, at Doubao-modellen for første gang kører direkte i bilen og samarbejder med skyen. Den første bil med denne teknologi er AIVA ME7. Ifølge firmaerne lytter systemet hele tiden, uden at man skal sige et aktiveringsord, og det kan skelne mellem flere stemmer. Enkle kørselskommandoer udfører systemet ifølge producenten på cirka et sekund. Svære opgaver, for eksempel ruteplanlægning ud fra tidligere ture, overtager skyen. Ifølge oplysningerne er over tusind bilfunktioner tilsluttet. Systemet skal desuden tilpasse sig brugernes tilbagemeldinger.",
+   "art": "KI und Chips",
+   "bild": "netz",
+   "original": "豆包座舱助手双擎版首搭AIVA ME7具身智能体落地生活",
+   "quelle": "TMTPost",
+   "link": "https://www.tmtpost.com/8246158.html",
+   "datum": "2026-12-19T03:18:48+00:00",
+   "de": "Volcano Engine hat auf dem FORCE-Kongress in Shanghai eine neue Version des Doubao-Assistenten für Autos vorgestellt. Sie nutzt zwei KI-Systeme: einen Teil im Fahrzeug und einen in der Cloud. Neu ist, dass das Doubao-Modell erstmals direkt im Auto läuft und mit der Cloud zusammenarbeitet. Das erste Auto mit dieser Technik ist der AIVA ME7. Nach Angaben der Firmen hört das System ständig zu, ohne dass man ein Aktivierungswort sagen muss, und kann mehrere Stimmen unterscheiden. Einfache Fahrbefehle führt das Gerät laut Hersteller in etwa einer Sekunde aus. Schwierige Aufgaben, etwa eine Routenplanung anhand früherer Fahrten, übernimmt die Cloud. Laut Angaben sind über tausend Fahrzeugfunktionen angebunden. Das System soll sich außerdem an Rückmeldungen der Nutzer anpassen."
+  },
+  {
+   "titel": "Unitree udgiver datasæt med 300 timers bevægelsesdata til humanoide robotter",
+   "text": "Virksomheden Unitree har ifølge egne oplysninger gjort sit datasæt UnifoLM-WBT-Dataset i version 3.0 frit tilgængeligt på platformen Hugging Face. Ifølge firmaets meddelelse af 17. december omfatter datasættet mere end 300 timers optagelser fra virkeligheden, som er lavet med den humanoide robot G1. I alt er der 25.760 fjernstyrede demonstrationer af 213 opgaver i otte miljøer, for eksempel køkkener, kontorer og butikker. Hver optagelse indeholder fire kamerastrømme (videostrømme) samt kropsstillingerne for hele kroppen. Dataene er gemt i formatet LeRobot v3.0, så udviklere kan hente enkelte opgaver uden at downloade hele arkivet. Ifølge Unitree kombinerer humanoider bevægelse, balance og at gribe. Udviklere kan bruge datasættet til at træne styringsmodeller (software, der bestemmer bevægelserne).",
+   "art": "Humanoide",
+   "bild": "greifer",
+   "original": "Unitree Open-Sources 300-Hour UnifoLM-WBT-Dataset V3.0 for Humanoid Manipulation",
+   "quelle": "Pandaily",
+   "link": "https://pandaily.com/unitree-open-sources-unifolm-wbt-dataset-v3-humanoid-manipulation",
+   "datum": "2026-12-19T02:06:28+00:00",
+   "de": "Das Unternehmen Unitree hat nach eigenen Angaben seinen Datensatz UnifoLM-WBT-Dataset in Version 3.0 auf der Plattform Hugging Face frei zugänglich gemacht. Laut Firmenmitteilung vom 17. Dezember umfasst er mehr als 300 Stunden realer Aufnahmen, die mit dem humanoiden Roboter G1 entstanden sind. Insgesamt gibt es 25.760 ferngesteuerte Demonstrationen zu 213 Aufgaben in acht Umgebungen, etwa Küchen, Büros und Geschäften. Jede Aufnahme enthält vier Kamerastreams (Videoströme) sowie die Stellungen des gesamten Körpers. Die Daten sind im Format LeRobot v3.0 abgelegt, sodass Entwickler einzelne Aufgaben laden können, ohne das gesamte Archiv herunterzuladen. Laut Unitree verbinden Humanoide Fortbewegung, Gleichgewicht und Greifen. Entwickler können damit Steuerungsmodelle (Software, die Bewegungen bestimmt) trainieren."
+  },
   {
    "titel": "Horizon Robotics præsenterer chippen Journey 7P til selvkørende biler",
    "text": "Horizon Robotics har på sin teknologikonference den 18. december 2026 præsenteret processoren Journey 7P til selvkørende biler. Derudover kommer en ny regnearkitektur ved navn BPU Riemann og en billedprocessor, der gør kamerabilleder klar til maskiner. Ifølge virksomheden er markedslanceringen planlagt til 2027. Chippen sælges altså endnu ikke. Ifølge virksomhedens oplysninger giver den sammenlignet med forgængeren tre gange så høj effektivitet på samme chipareal, 16 gange så stor datamængde til genkendelse af omgivelserne og fem gange så høj ydeevne ved AI-modeller. Forsinkelsen ved billedbehandlingen falder ifølge virksomheden til en halvtredsdel. BPU Riemann kan regne med tal fra 2 til 32 bit. Tolv kameraer kører samtidig. Horizon Robotics oplyser desuden, at mere end 17 millioner chips til biler er blevet leveret.",
