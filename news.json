@@ -1,6 +1,20 @@
 {
- "aktualisiert": "2026-12-20T10:24:30.252980+00:00",
+ "aktualisiert": "2026-12-20T10:57:45.499599+00:00",
  "meldungen": [
+  {
+   "titel": "„Autopilot gleich autonomes Fahren?“ Kalifornien bremst Tesla-Werbung aus",
+   "quelle": "재경일보",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5IUU5lQk9jR1J6akF2bzhoR1RkWGJnSnloZjFoT1ZJVmhUMWhKeWlPeFhmWnZlUkNyaF9vT2VtdjRTSFh1MEpBNVFCbExCWktJdzd2UU8yRU5FYTlQYWUzSw?oc=5",
+   "datum": "2026-12-20T09:45:17+00:00",
+   "thema": "Selbstfahrend"
+  },
+  {
+   "titel": "Die USA verschärfen die Überprüfung von KI-Chips mit Verbindungen nach China.",
+   "quelle": "Vietnam.vn",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQbFJhcVNhai1BLUFab0U4Z3FQTEN3cE9BTDRTNm1GZ21uQkRFZnZKeXBJdnUyampsalJsdEh3SUZ2N21ib2J4MmFVTUE4RVVsSzRNdGMyT1Vrb2dzV28xVld6a0ZrZWFEaUpPS1ZKZGdTcldMdnZLd3BNWW1JTkotLWNrUUpNMzhWT2c?oc=5",
+   "datum": "2026-12-20T09:32:57+00:00",
+   "thema": "Handel"
+  },
   {
    "titel": "China entwickelt 100 Standards für humanoide Roboter.",
    "quelle": "Vietnam.vn",
@@ -40,7 +54,7 @@
   {
    "titel": "EngineAI T800: Schafft dieser Roboter wirklich 3 Saltos aus dem Stand?",
    "quelle": "YouTube via MSN",
-   "link": "https://www.msn.com/de-de/technik/k%C3%BCnstliche-intelligenz:/engineai-t800-schafft-dieser-roboter-wirklich-3-saltos-aus-dem-stand/vi-AA2jYcmd",
+   "link": "https://www.msn.com/de-de/nachrichten/other/engineai-t800-schafft-dieser-roboter-wirklich-3-saltos-aus-dem-stand/vi-AA2jYcmd",
    "datum": "2026-12-19T22:30:00+00:00",
    "thema": "Roboter"
   },
@@ -67,18 +81,18 @@
    "text": "Spot ist ein vierbeiniger Roboter des US-Unternehmens Boston Dynamics. Laut Hersteller wiegt er knapp 34 Kilogramm und kann rund 20 Kilogramm tragen. Mit Kameras und Sensoren weicht er Hindernissen aus. Industriekunden wie AB Inbev, Michelin und Globalfoundries setzen ihn für Inspektionen ein. Nach Herstellerangaben sind mehr als 1.500 Exemplare im Einsatz. Nach rund 90 Minuten muss er laden."
   },
   {
-   "titel": "China: Experten befürchten US-Führung bei der Produktion integrierter humanoider Roboter",
-   "quelle": "Agenzia Nova",
-   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPVVp2Q3VGamRjdk51V3JIVmRpSTVDNWpGMkJuVzBZODRPSWkxb1B3RWdZN0pVbXp1RERvWVAtU09WMm1hMEhHUThsQlhOLUpHQW93RV85XzE2YUJjSGdFN3U1cGE3WHVzMGF6TWZqZEp4WEtzRG5hYk1rZHVlaFhNdDdWMzZBVEMzcmtMOTJra1ZRX1ZfUWtuUlhOQkRnM1pnZXdCaEdNUVNzaFl1SDZpSHdXTjJzbDBpWXR5N1k2aWZLQlBKa2trOTBWWVZqcDE1WnVWVDgzYTA?oc=5",
-   "datum": "2026-12-19T13:27:35+00:00",
-   "thema": "Roboter"
-  },
-  {
    "titel": "Die USA setzen nach dem Skandal um den Schmuggel von Nvidia-Chips nach China Unternehmen auf die schwarze Liste",
    "quelle": "Informat.ro",
    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQaWtydTFYRkV2Qi1LRkR0SkZGalloQUZRNkRBczZuSWU5YjE2alFYNEkzNXhGcVYwQ3loUFpUV05XbHZNc2lkM09uY3A4SS1OeHNMYUlHUS1Gc3R4aGJ3TGNfNXF2eEUxa0NzZ3MzZEd5RmVEdFFFOE1zMDFqUnhmVEFmSUpiYTZvbHhyaWpiOHFGVFRsZkRwQTd0QmJMdWJsY2JuTDBLenhyVGVzYTZLWkZSbE9MNTRVT3hQZ3ktV2RmcHBS?oc=5",
    "datum": "2026-12-19T11:44:43+00:00",
    "thema": "Handel"
+  },
+  {
+   "titel": "Affolter fertigte Zahnräder für die Uhrenindustrie, als eine Armee humanoider Roboter an seine Tür klopfte",
+   "quelle": "Le Temps",
+   "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNWUtWeDI3eDYwYUF6eFVQeENEYzU5WmQtSC1fNHpEUHAyYWI5OEdCUDNzWjZaOVdycW1YN3hfVGdUbDhQR2lVUTVMcWtpLXQtQVEtV3N2TVU4MTF6aC1CQ2ZSNnZCN3VLS3Z6UGh1X2pka2I4bVp6NW1rajNjUmhRbzJhdlotdl9KMF9CUHUweDBhSHg4ZkxmSjdTMktaeVZZU1JrT05xMldrQlM0SWQ4NjJTczZHdGU2T0Nhb1VLd2RkcGlEVjBGYWg2ZEhnMWh5dVZOSm51cEg0ek1ZUjdrWnk5NHM3bkg4Y2o0VDluZHhYc3FW?oc=5",
+   "datum": "2026-12-19T11:01:28+00:00",
+   "thema": "Roboter"
   },
   {
    "titel": "Lefant M280 im Test: Saug- und Wischroboter für Hartböden mit aktiver Wischwalze",
@@ -92,6 +106,13 @@
    "titel": "Saugroboter-Angebote: Aktuelle Deals von Roborock, Dreame, Ecovacs und Co.",
    "quelle": "Netzwelt",
    "link": "https://www.netzwelt.de/schnaeppchen/195074-saugroboter-angebote.html",
+   "datum": "2026-12-19T09:22:00+00:00",
+   "thema": "Pflege und Alltag"
+  },
+  {
+   "titel": "Ecovacs-Angebote: Die besten Deals für Deebot, Winbot und GOAT im Überblick",
+   "quelle": "Netzwelt",
+   "link": "https://www.netzwelt.de/schnaeppchen/248791-ecovacs-angebote.html",
    "datum": "2026-12-19T09:22:00+00:00",
    "thema": "Pflege und Alltag"
   },
@@ -110,6 +131,13 @@
    "thema": "Handel"
   },
   {
+   "titel": "Key facts: NVIDIA revenue rose 103%; some China chips halted; Trump says dispute resolved",
+   "quelle": "TradingView",
+   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNRTFwNElkVGVSc1NXU2gwQW1ndUM4aUV3ZjJPWWNoanNnQ2d3dm5TSlFkSUkta1U1NzZ1a28yWDdkanpYZloySGp2WlZGVG9hM3RpSk9rRDM1eFBmZ19BRXlDa1VsaEJfRG5lT0xWWkVHTEFGemRpckUySzBtQmdaRlRqWjNQVFJ2bWpWUTJFd0dBS3J2REI4LUk4ZF9hSlBjMzNETDZyNkJRY0xjYUZBMHlDSmo1czRQZ2pTTzlfZUtfRnoydUVTeWllUk9fV21DemlvcnlYV2pTUElhUzFR?oc=5",
+   "datum": "2026-12-19T08:00:00+00:00",
+   "thema": "Handel"
+  },
+  {
    "titel": "Nvidia-Skandal: Die erfolgreichste Industriespionageoperation der Geschichte",
    "quelle": "Deutsche Wirtschafts Nachrichten via MSN",
    "link": "https://www.msn.com/de-de/technik/technologieunternehmen/nvidia-skandal-die-erfolgreichste-industriespionageoperation-der-geschichte/ar-AA2jWbo8",
@@ -122,6 +150,13 @@
    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOVlFQN3NrR1dmRjd0WWI1REJfRjgtb2JaVl9hSDQ5WDM0MEhXbVBlby10NzJuTnRnbVpmbXRhZUU5cFl4TWsxeDdYZHNQZ2F0S0UySlNLN293dEhtX2RsOXh1WERGcWZiZ2RTSmFTZVZRbi1OWm1lSVJfVGpNVFBVWThWUkh3Nld2R28zVklGNkNqYmRaUEFEeTdjOW4?oc=5",
    "datum": "2026-12-19T05:06:04+00:00",
    "thema": "Selbstfahrend"
+  },
+  {
+   "titel": "China treibt die Standardisierung in der humanoiden Roboterindustrie voran.",
+   "quelle": "Vietnam.vn",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPVzAzOGJBay1JZVdmUXdTUjRQc3F3cWJ0azlJRTlGU0VLRHRHcm1VUkdmYmdqVEtNM0VuOW9fSUZvTk1TM0Z2a0FBRmoyM0dBNGJLNmtKc0s5dDczY1hYb09SQXRmMjMwN3hlb1dyZnNRWVBqVXNLQWVVSURxa3pySTAzQnp2YVZ4R3JwUjNaUTRRYXF6ekVnOVc5RQ?oc=5",
+   "datum": "2026-12-19T03:57:37+00:00",
+   "thema": "Roboter"
   },
   {
    "titel": "Künstliche Intelligenz: Anthropic bremst KI-Forschung mit Sprachmodell Claude",
@@ -137,13 +172,6 @@
    "datum": "2026-12-19T01:20:00+00:00",
    "thema": "Selbstfahrend",
    "text": "Das Technische Hilfswerk und das DFKI in Bremen haben den Assistenzroboter KRIS entwickelt. Der Roboter auf vier Rädern soll bis zu 150 Kilogramm schwere Lasten auch durch unwegsames Gelände bringen. Er erkennt Gesten per neuronalem Netz, folgt Einsatzkräften und fährt im Shuttle-Modus gelernte Routen selbstständig ab. Das Projekt lief vom 1. September 2021 bis zum 31. August 2025."
-  },
-  {
-   "titel": "Der Winbot W2S Omni braucht dank Akkustation keine Steckdose direkt am Fenster. Bei Amazon ist das Set für 278,55 Euro inklusive Versand gelistet",
-   "quelle": "COMPUTER BILD",
-   "link": "https://www.computerbild.de/artikel/deals-haus-garten-fensterputzroboter-ecovacs-winbot-w2s-omni-amazon.-42516257.html",
-   "datum": "2026-12-19T01:02:00+00:00",
-   "thema": "Pflege und Alltag"
   },
   {
    "titel": "Vor Norwegen wird ein KI-Rechenzentrum in einem schwimmenden Windrad erprobt",
@@ -244,7 +272,7 @@
    "link": "https://www.deskmodder.de/blog/2026/12/18/irobot-roomba-mini-ausprobiert/",
    "datum": "2026-12-18T07:29:00+00:00",
    "thema": "Pflege und Alltag",
-   "text": "Der Roomba Mini von iRobot misst 24,5 Zentimeter im Durchmesser und wiegt rund zwei Kilo. Normalgroße Modelle kommen eher auf etwa 35 Zentimeter. Die WLAN-Verbindung klappte erst mit einem schlichten Netzwerknamen und einem einfacheren Passwort. Danach lief die Einrichtung über die Roomba Home App problemlos. Der kleine Sauger fährt zwischen Stuhlbeinen hindurch und erreicht Ecken, die große Geräte auslassen."
+   "text": "Ein Autor hat den Saugroboter Roomba Mini von iRobot getestet. Mit 24,5 Zentimetern Durchmesser und rund zwei Kilo ist das Gerät deutlich kleiner als übliche Modelle mit etwa 35 Zentimetern. Die Einrichtung scheiterte zunächst an Sonderzeichen im WLAN-Namen und einem langen Passwort. Seine Stärke liegt darin, zwischen Stuhlbeinen und in Nischen zu fahren, wo große Geräte umdrehen."
   },
   {
    "titel": "Mercedes-Benz, Momenta und Lumo testen ihr Robotaxi in Abu Dhabi",
@@ -258,6 +286,13 @@
    "quelle": "Vorsprung Wetterau",
    "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNWTlTa0NWb0NnMUFnRTZRaEF0aXc3anhVY00yZURhQkVDYVEtbHIwcEFJRkZQMWVvZHBwX2hBMHZabVBhcmJVMnRPcGEzVEhBWFBBYUt3VTJBQ0lFZjhZUE5Xd3U3WkliUkNWMmJ6N3B4QzFXeWVaOVk1SW9jczQ0b1R1Q3ptVHZvbjlIdUJhbXEzR3dnRmxWVTI0S19kb1dlSk1TRVdzdFcxTGZOaGNLbE90ejQ3TzdvekZNYlRGd3pFOG9zTkNxa0NucG9VbzdKd3Utc25R?oc=5",
    "datum": "2026-12-18T07:23:15+00:00",
+   "thema": "Selbstfahrend"
+  },
+  {
+   "titel": "TIER IV präsentiert auf der CES 2027 skalierbare Lösungen für autonomes Fahren",
+   "quelle": "MarketScreener Deutschland",
+   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNZ05VSkpYamJQVS0tbmhybThxSERYUUNuYUI5anR6dmVTMUlxb3ZXYk5FQ19kZTdicEE2SFljLWF5RlVmU1JxN2ZjdUNUSEczaFdVNmNTR3R5SVBlVE5Ra2paVDlpX2RNWkpOWi1SOHJLNEtUX3JRWnRqRUFOMjdmZE82ck84Z25hTnhlXzdnSnYtaVp4T05XWXFWdExBbk9iQjBybldoNXFaNUFMUlpkbC10a2VkVW10endES2lQQ1Q1MGN4Y2FuNk05cGlfa2EzbnFITFRPNWdSRVhWQWg0Vg?oc=5",
+   "datum": "2026-12-18T07:22:42+00:00",
    "thema": "Selbstfahrend"
   },
   {
@@ -282,6 +317,13 @@
    "datum": "2026-12-18T06:08:00+00:00",
    "thema": "Roboter",
    "text": "Das Unternehmen Neura Robotics aus Reutlingen will Firmen helfen, Produktionsprozesse mit Künstlicher Intelligenz und Robotern zu optimieren. Es sieht darin eine Chance, den Fachkräftemangel auszugleichen. Laut Firmenchef Daniel Reger könne KI-gestützte Robotik die Produktionskosten um bis zu 30 Prozent senken. Im Frühjahr 2027 soll in Leinfelden-Echterdingen ein Fitnessstudio für Roboter öffnen, in einer ehemaligen Halle von Bosch Power Tools."
+  },
+  {
+   "titel": "Anthropic verbietet KI-Grausamkeit – Amodei vergleicht Claude mit Hunden",
+   "quelle": "Business Insider Deutschland",
+   "link": "https://www.businessinsider.de/wirtschaft/anthropic-verbietet-ki-grausamkeit-amodei-vergleicht-claude-mit-hunden/9hb64zp/",
+   "datum": "2026-12-18T06:02:00+00:00",
+   "thema": "Roboter"
   },
   {
    "titel": "Nvidia hat ein Milliardenproblem: Verbotene KI-Chips tauchen in China auf",
@@ -371,13 +413,6 @@
    "text": "Laut einer Untersuchung des Biologen Markus Egert wurden im Staub von Saugrobotern bis zu zehn Milliarden Bakterien gezählt. Egert nennt Feuchtigkeit als mögliche Ursache und hält die Bakterien für potenziell gesundheitsgefährdend. Er rät zu einer Maske beim Reinigen und zu Spülwasser statt Desinfektionsmittel. 2024 stieg der Umsatz mit den Geräten laut Branchenverband um gut ein Viertel."
   },
   {
-   "titel": "„Wie ein braver Hund“: Warum der Anthropic-Chef seine KI Claude mit einem Golden Retriever vergleicht",
-   "quelle": "Yahoo Finanzen",
-   "link": "https://de.finance.yahoo.com/nachrichten/braver-hund-anthropic-chef-ki-130217718.html",
-   "datum": "2026-12-18T00:02:00+00:00",
-   "thema": "Roboter"
-  },
-  {
    "titel": "Wirtschaftsminister Lutnick sieht sich 9 Vorwürfen im Zusammenhang mit Nvidia-Chips gegenüber.",
    "quelle": "de.qz.com",
    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQRm5DRjdXc2VKbml5OG9xWEo0VzdKNlNUUGVHVjZGVlhpSmkyaFZYcnRnZ2Z6dUwySkFwM040OUpCdzVHZU1qcGZHZFVYa2JSU3J2M1dqcTlkeXByYm9HU1VkaHN4OGw5Tk5pX3M4M3B6TUpPakVXd01rZTNwVXpkNG5GcUhQRW5PZGQzZmRwYWppZw?oc=5",
@@ -413,11 +448,11 @@
    "thema": "Selbstfahrend"
   },
   {
-   "titel": "Chip-Schmuggel nach China: Nvidia-Skandal sorgt für offenen Streit in Trumps Regierung",
-   "quelle": "Tagesspiegel",
-   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOZVJ3dDJDVmZDOEFtc3pTR2JCQnFVRUFBbHZONXlvYVN4TS0wenV4cUV3SFRWbE1wOF9haVlwbEtuSWZ2TENQU1h3MlpaWW9XYm1kRVVGd3VjeXJCX1FySXF6djl1NkN6ZDZsbUJ4cEVkZkxJTGR4OFdfTEwzRXZROTFpQWhQbDFJNk9XV25Ocmh3VVp2R0pKUzFqMjNPam4tTW1BTXBTRC1ROWpYZ05uZV9BY2VYYjc5RXd3NUdYVU0tdzJUTXdLaEpTeGFUR0Y2dmdtWHVBaGVpc2s?oc=5",
-   "datum": "2026-12-17T20:29:04+00:00",
-   "thema": "Handel"
+   "titel": "Kawasaki-Roboter-Hund als Alltagshilfe und \"Kaleido\"-Humanoid für Industrie",
+   "quelle": "MOTORRADonline.de",
+   "link": "https://www.motorradonline.de/ratgeber/kawasaki-roboter-home-leo-alltagshilfe-fuer-aeltere-menschen/",
+   "datum": "2026-12-17T21:30:00+00:00",
+   "thema": "Roboter"
   },
   {
    "titel": "Autonomes Fahren: Deutsch-französischer Erprobungsraum soll entstehen",
@@ -463,13 +498,6 @@
    "thema": "Selbstfahrend"
   },
   {
-   "titel": "Physical AI: Warum 2027 zum Wendepunkt für die Intralogistik werden könnte",
-   "quelle": "Technische Logistik",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQX25EQ2M5bi1qOGVTSTRWZjI3M24xRkFHaDBXZWZjZVhURC05aXlhQUxUamllUEliS0FITHZIbmtwTWZQVktrTUN5RVp5NHJKUkhPM0dnOGkyZm03bXFPY1k4Q09LUTk3aUd0VzhJZENKbW1VLV9BZWRMZXpJN3lyZ0h1SmtocWNCOEVfZGZZMHk2a29mYlhhdXpjSExXMlZUWTRLWjFpWjlKUWoycVVGakdQbWNabWhJcjZHZnpLWGJzQ2t0M0E?oc=5",
-   "datum": "2026-12-17T15:25:00+00:00",
-   "thema": "Roboter"
-  },
-  {
    "titel": "Über sechs Jahre Wartezeit auf Strom: Alternde Netze bremsen Europas neue KI-Rechenzentren",
    "quelle": "Merkur.de",
    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPeWhRX1RmN1ZsLXQ2REltTVpWYUZlX2FxSzR0NTh1VE9CR3RyMFZsUTZqU0pnRlNFWWlOelMxOS1WNkx4SS1LSEdpV3hCbFVCdTRaR09MdThGMll0VUwxWllDbExYaHBqcWdDeUVCWWpkb095VWxHNF9OTVdYN3hXSWViUm9sbGdDZkp6TzFiYUpSRW5OV3BvQnB0bGxVUWhKbVlMRw?oc=5",
@@ -490,6 +518,13 @@
    "datum": "2026-12-17T10:42:00+00:00",
    "thema": "Handel",
    "text": "Laut US-Handelsminister Howard Lutnick steht eine Anklage gegen eine Frau aus China und ihren Geschäftspartner bevor. Beide stehen im Zusammenhang mit dem Schmuggel von Nvidia-Chips nach China. Die Frau war ranghohe Managerin beim Singapurer Kunden Megaspeed. Megaspeed geriet ins Visier von US-Behörden. Medienberichten zufolge hält sie sich in China auf."
+  },
+  {
+   "titel": "Nvidia: US-Wirtschaftsminister Lutnick bestreitet Mitschuld im Spionageskandal",
+   "quelle": "ZEIT ONLINE",
+   "link": "https://www.zeit.de/politik/ausland/2026-12/howard-lutnick-nvidia-cantor-fitzgerald-china",
+   "datum": "2026-12-17T10:41:00+00:00",
+   "thema": "Handel"
   },
   {
    "titel": "17. Dezember 2026: Das Wichtigste des Tages",
@@ -636,7 +671,7 @@
    "link": "https://www.watson.ch/international/auto/152934306-cybercab-robotaxi-von-tesla-verirrt-sich-in-fussgaenger-zone-in-florida",
    "datum": "2026-12-17T01:24:00+00:00",
    "thema": "Selbstfahrend",
-   "text": "Ein fahrerloses Robotaxi des Herstellers Tesla ist in Miami Beach im US-Bundesstaat Florida auf eine Strandpromenade für Fussgänger und Radfahrer geraten. Passanten mussten ausweichen. Ein Radfahrer stellte sich in den Weg, woraufhin der Wagen anhielt. Die Polizei warnte, jemand hätte erfasst werden können. Tesla äusserte sich zunächst nicht. Tesla wurde aufgefordert, die Promenade in den Navigationskarten zu sperren."
+   "text": "In Miami Beach in Florida geriet ein fahrerloses Cybercab-Robotaxi von Tesla auf eine Strandpromenade für Fußgänger und Radfahrer. Nach Angaben eines Augenzeugen mussten Passanten ausweichen, bis ein Radfahrer den Wagen stoppte. Ein Polizeisprecher sagte, jemand hätte erfasst werden können. Die Behörden baten Tesla, die Promenade in den Navigationskarten zu sperren. Tesla äußerte sich zunächst nicht."
   },
   {
    "titel": "Tesla-Robotaxi verirrte sich auf Strandpromenade",
@@ -675,7 +710,7 @@
    "link": "https://www.heise.de/news/Teslas-Cybercab-Robotaxi-verirrt-sich-in-Fussgaengerpromenade-11563824.html",
    "datum": "2026-12-16T22:33:00+00:00",
    "thema": "Selbstfahrend",
-   "text": "Ein fahrerloses Cybercab-Robotaxi von Tesla ist in Miami Beach in Florida auf eine Strandpromenade für Fußgänger und Radfahrer geraten. Ein Augenzeuge berichtete dem Sender NBC, Spaziergänger und Jogger hätten ausweichen müssen, bis er sich mit dem Fahrrad in den Weg stellte und das Auto stoppte. Die Polizei bat Tesla, die Promenade per Geofencing zu sperren. Tesla äußerte sich zunächst nicht."
+   "text": "Ein fahrerloses Cybercab-Robotaxi von Tesla ist in Miami Beach in Florida auf eine Strandpromenade für Fußgänger und Radfahrer geraten. Ein Augenzeuge stellte sich mit dem Fahrrad in den Weg, daraufhin hielt der Wagen an. Ein Polizeisprecher sagte, es hätte jemand erfasst werden können. Die Polizei forderte Tesla auf, die Promenade zu sperren. Tesla äußerte sich zunächst nicht."
   },
   {
    "titel": "So unhygienisch sind Saug-Wischroboter wirklich",
@@ -713,13 +748,6 @@
    "thema": "Selbstfahrend"
   },
   {
-   "titel": "Künstliche Intelligenz: Trump zeigt sich nach Gespräch mit Xi offen für KI-Richtlinien",
-   "quelle": "ZEIT ONLINE",
-   "link": "https://www.zeit.de/politik/ausland/2026-12/donald-trump-xi-jinping-china-ki-leitplanken-g20",
-   "datum": "2026-12-16T17:37:00+00:00",
-   "thema": "Handel"
-  },
-  {
    "titel": "Neue Absatzchancen für NVIDIA: USA und China signalisieren Entspannung im Chipkrieg",
    "quelle": "Hardwareluxx",
    "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPaFV0TXRoSElSYlViWGI5Rzl6WDdzWTdSaTlNVERnQlJiV0hfc3BjOEl4bkFON3REN1pnSERnbGpXakYwNXNlLWlCOVN4QnpacnktRlg4ODRSOGpaMXNFNkRHYTdlREFhV0g3ZTJyNmtGc296QmIxUTJsZGZtZDJ3c0ZUQTlyU0xVRzgzLWxzelJuVTBwcks4OG9DWHktdERxZ29jY2VCUzVlb05jYk1GbU94SnBNeXYwRTd0T3lxT19iTUZrbE4yWWN3bWdwVTFtTm5RQmJxMzBwcVhHQmRsU3JRTnVkRWVpenpTTi1yWQ?oc=5",
@@ -740,6 +768,13 @@
    "datum": "2026-12-16T17:11:00+00:00",
    "thema": "Rechenzentren",
    "text": "Die Louisiana Public Service Commission hat einen Stromversorgungsplan für Metas Rechenzentrum in Richland Parish genehmigt. Sieben zusätzliche Erzeugungseinheiten und drei Batteriespeicher sollen voraussichtlich rund 5.300 Megawatt liefern. Entergy Louisiana rechnet damit, dass andere Kunden über zwanzig Jahre Vorteile von mehr als 4 Milliarden Dollar erhalten. Meta zahlt außerdem jährlich 3 Millionen Dollar an The Power to Care."
+  },
+  {
+   "titel": "Nvidia: Wie viel Wachstum ist ohne China überhaupt möglich?",
+   "quelle": "wallstreetONLINE",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPMUhXTGhCcEgxZi1RR2dtU3VTaUIwem9wOGpQbUlRQkZNTWVYUENzc3ZhQzk5Y0hTa3laTG51a2FxSlppMWtteExoR0cta19rWlFEcVQyc3NEUjZLaVdnUzQ0cWgyTDY4YmEyNFJZN1BNV1RTTW8wX0NDcktQUElmZXMwVVFEd0FveHJ3dUdiUzVuZkdVUWxibjRTVTlFVEtSTVhtelBxQUZRT1BvVUdMc2Z1MFlqa2NiQ1E?oc=5",
+   "datum": "2026-12-16T16:59:00+00:00",
+   "thema": "Handel"
   },
   {
    "titel": "„Das hätte tragisch ausgehen können“: Teslas Cybercab-Robotaxi verirrt sich in Fußgänger-Promenade",
@@ -1058,6 +1093,13 @@
    "thema": "Selbstfahrend"
   },
   {
+   "titel": "Assistiertes Fahren: Auto ohne Fahrer: Tesla sieht autonomes Fahren als Zukunft",
+   "quelle": "Tagesspiegel",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPVWVKRXQ3ekRhMS1MaUgycW1aTkduOXY2WDVUdWViMU1mZklFLWx4WDVtV09IZTk0dkVJcFNWZG03NzNGMjF6QW1reEdwVU5sSVVhVUVzSFJHVVpFVUdkcGpvSS1rTWRBMEZ1c0tPU2NqU1R5VFc3MGZQWGNScVZtMmJlVXA3bUxabktoenY3S3hQSng3UHZyZXg0QXhENkZmLUh2OGZGRl82cGo1c3hKNkJHbkNkWFdNZzhuSGtMdHVnRXk0M3pRdi1sWkV6OWs?oc=5",
+   "datum": "2026-12-15T04:02:24+00:00",
+   "thema": "Selbstfahrend"
+  },
+  {
    "titel": "Exportkontrollen: Millisekunden-Ping soll Schmuggel mit Nvidia-Chips aufdecken",
    "quelle": "Golem.de",
    "link": "https://www.golem.de/news/exportkontrollen-millisekunden-ping-soll-schmuggel-mit-nvidia-chips-aufdecken-2612-216368.html",
@@ -1069,13 +1111,6 @@
    "quelle": "NeoTeo",
    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOUzE5MHhfSUtTREViQ25VRTZlN1NETlEzay10cmdvNlZoU2ROVWF0Q0VrZGl1WUI4aHNQRXN3eFNvc0JDQ2FWc3R3eDU1UU9EWlB4TTdIOG02LXRTR3JYTTFHbjVVRDlad1NLRnFpU0RyX3VSQTVocjJCS0t1cmtUem42SDVsbzAzTkQ1dml3MXkzY3Z3ZHlpcXYzRG90VUlPdzJV?oc=5",
    "datum": "2026-12-14T22:38:37+00:00",
-   "thema": "Selbstfahrend"
-  },
-  {
-   "titel": "Assistiertes Fahren: Auto ohne Fahrer: Tesla sieht autonomes Fahren als Zukunft",
-   "quelle": "ZEIT ONLINE",
-   "link": "https://www.zeit.de/news/2026-12/15/auto-ohne-fahrer-tesla-sieht-autonomes-fahren-als-zukunft",
-   "datum": "2026-12-14T21:00:00+00:00",
    "thema": "Selbstfahrend"
   },
   {

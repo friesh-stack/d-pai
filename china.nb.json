@@ -1,6 +1,17 @@
 {
- "aktualisiert": "2026-12-20T10:29:59.522850+00:00",
+ "aktualisiert": "2026-12-20T10:58:17.138910+00:00",
  "meldungen": [
+  {
+   "titel": "UBTECH lanserer Thinker-RSI: Humanoide roboter skal lære av erfaring",
+   "text": "UBTECH har ifølge egne opplysninger presentert et nytt system kalt Thinker-RSI. Bak ideen ligger at roboter gradvis kan forbedre seg selv. Før hver bevegelse anslår den menneskelignende roboten hvordan omgivelsene sannsynligvis vil endre seg. Underveis i arbeidet retter den feil basert på de målte resultatene. En KI-assistent ved navn Astra henter da frem et minne der tidligere vellykkede arbeidsforløp er lagret. Ifølge selskapet økte suksessraten til roboten Walker C1 når det gjelder å plukke opp og legge fra seg gjenstander, fra 6 til 44 prosent. I simuleringer på datamaskin ble resultatene også klart bedre, avhengig av test, for eksempel i RoboColiseum, der de gikk fra 14 til 32 prosent. Metoden skal dessuten redusere forbruket av token, altså små tekstenheter for KI-modeller, med omtrent 90 prosent.",
+   "art": "Humanoide",
+   "bild": "p_h2",
+   "original": "优必选发布 Thinker-RSI 人形机器人自进化框架，抓放成功率从 6% 升至 44%",
+   "quelle": "IT之家",
+   "link": "https://www.ithome.com/1/044/790.htm",
+   "datum": "2026-12-20T10:02:48+00:00",
+   "de": "UBTECH hat nach eigenen Angaben ein neues System namens Thinker-RSI vorgestellt. Dahinter steht die Idee, dass sich Roboter Schritt für Schritt selbst verbessern. Vor jeder Bewegung schätzt der menschenähnlich gebaute Roboter, wie sich seine Umgebung voraussichtlich verändert. Während der Arbeit korrigiert er Fehler anhand der gemessenen Ergebnisse. Ein KI-Helfer namens Astra greift dabei auf ein Gedächtnis zurück, in dem frühere erfolgreiche Abläufe gespeichert sind. Laut Firma stieg die Erfolgsquote des Roboters Walker C1 beim Greifen und Ablegen von Gegenständen von 6 auf 44 Prozent. In Simulationen am Computer verbesserten sich die Ergebnisse je nach Test deutlich, etwa bei RoboColiseum von 14 auf 32 Prozent. Außerdem soll das Verfahren den Verbrauch an Token, also kleinen Texteinheiten für KI-Modelle, um etwa 90 Prozent senken."
+  },
   {
    "titel": "EngineAI melder trippelsalto med humanoid robot T800",
    "text": "Produsenten EngineAI opplyser at serieversjonen av den humanoide roboten T800 har fullført tre hele baklengs rotasjoner i luften fra stillstand. Ifølge selskapet er dette den første prestasjonen av sitt slag i verden. T800 er 1,73 meter høy og veier ifølge produsenten omtrent 75 kilo. Den ble presentert i desember 2025, og prisen starter på 180 000 yuan. Leddene skal ifølge selskapet yte 450 newtonmeter dreiemoment, altså en vridekraft, og en toppytelse på 14 000 watt. Et lidar med 360 graders dekning, altså en lasersensor som skanner omgivelsene, skal ta seg av oppfattelsen. Hånden er utviklet internt og har flere sensorer. Kabinettet er laget av en legering av magnesium og aluminium.",

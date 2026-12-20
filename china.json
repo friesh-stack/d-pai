@@ -1,6 +1,16 @@
 {
- "aktualisiert": "2026-12-20T10:29:59.522850+00:00",
+ "aktualisiert": "2026-12-20T10:58:17.138910+00:00",
  "meldungen": [
+  {
+   "titel": "UBTECH stellt Thinker-RSI vor: Humanoide Roboter sollen aus Erfahrung lernen",
+   "text": "UBTECH hat nach eigenen Angaben ein neues System namens Thinker-RSI vorgestellt. Dahinter steht die Idee, dass sich Roboter Schritt für Schritt selbst verbessern. Vor jeder Bewegung schätzt der menschenähnlich gebaute Roboter, wie sich seine Umgebung voraussichtlich verändert. Während der Arbeit korrigiert er Fehler anhand der gemessenen Ergebnisse. Ein KI-Helfer namens Astra greift dabei auf ein Gedächtnis zurück, in dem frühere erfolgreiche Abläufe gespeichert sind. Laut Firma stieg die Erfolgsquote des Roboters Walker C1 beim Greifen und Ablegen von Gegenständen von 6 auf 44 Prozent. In Simulationen am Computer verbesserten sich die Ergebnisse je nach Test deutlich, etwa bei RoboColiseum von 14 auf 32 Prozent. Außerdem soll das Verfahren den Verbrauch an Token, also kleinen Texteinheiten für KI-Modelle, um etwa 90 Prozent senken.",
+   "art": "Humanoide",
+   "bild": "p_h2",
+   "original": "优必选发布 Thinker-RSI 人形机器人自进化框架，抓放成功率从 6% 升至 44%",
+   "quelle": "IT之家",
+   "link": "https://www.ithome.com/1/044/790.htm",
+   "datum": "2026-12-20T10:02:48+00:00"
+  },
   {
    "titel": "EngineAI meldet Dreifach-Salto mit humanoidem Roboter T800",
    "text": "Der Hersteller EngineAI teilt mit, dass die Serienversion seines humanoiden Roboters T800 auf der Stelle drei volle Drehungen rückwärts in der Luft geschafft hat. Nach Firmenangaben ist das weltweit die erste Leistung dieser Art. Der T800 ist 1,73 Meter groß und wiegt laut Hersteller etwa 75 Kilogramm. Er war im Dezember 2025 vorgestellt worden, der Preis beginnt bei 180.000 Yuan. Die Gelenke erreichen laut Firma 450 Newtonmeter Drehmoment, also eine Drehkraft, sowie eine Spitzenleistung von 14.000 Watt. Ein 360-Grad-Lidar, ein Laser-Sensor, der die Umgebung abtastet, soll die Wahrnehmung übernehmen. Die Hand ist eigenentwickelt und trägt mehrere Sensoren. Das Gehäuse besteht aus einer Magnesium-Aluminium-Legierung.",

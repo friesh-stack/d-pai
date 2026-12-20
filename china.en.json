@@ -1,6 +1,17 @@
 {
- "aktualisiert": "2026-12-20T10:29:59.522850+00:00",
+ "aktualisiert": "2026-12-20T10:58:17.138910+00:00",
  "meldungen": [
+  {
+   "titel": "UBTECH unveils Thinker-RSI, a system that lets humanoid robots learn from experience",
+   "text": "UBTECH says it has unveiled a new system called Thinker-RSI. The idea behind it is that robots can improve themselves step by step. Before each movement, the human-like robot estimates how its surroundings are likely to change. During work, it corrects errors based on the measured results. An AI assistant called Astra draws on a memory that stores earlier successful sequences of actions. According to the company, the success rate of the Walker C1 robot in grasping and placing objects rose from 6% to 44%. In computer simulations, results improved significantly depending on the test, such as RoboColiseum, where they rose from 14% to 32%. The method is also said to cut the use of tokens, small units of text used by AI models, by about 90%.",
+   "art": "Humanoide",
+   "bild": "p_h2",
+   "original": "优必选发布 Thinker-RSI 人形机器人自进化框架，抓放成功率从 6% 升至 44%",
+   "quelle": "IT之家",
+   "link": "https://www.ithome.com/1/044/790.htm",
+   "datum": "2026-12-20T10:02:48+00:00",
+   "de": "UBTECH hat nach eigenen Angaben ein neues System namens Thinker-RSI vorgestellt. Dahinter steht die Idee, dass sich Roboter Schritt für Schritt selbst verbessern. Vor jeder Bewegung schätzt der menschenähnlich gebaute Roboter, wie sich seine Umgebung voraussichtlich verändert. Während der Arbeit korrigiert er Fehler anhand der gemessenen Ergebnisse. Ein KI-Helfer namens Astra greift dabei auf ein Gedächtnis zurück, in dem frühere erfolgreiche Abläufe gespeichert sind. Laut Firma stieg die Erfolgsquote des Roboters Walker C1 beim Greifen und Ablegen von Gegenständen von 6 auf 44 Prozent. In Simulationen am Computer verbesserten sich die Ergebnisse je nach Test deutlich, etwa bei RoboColiseum von 14 auf 32 Prozent. Außerdem soll das Verfahren den Verbrauch an Token, also kleinen Texteinheiten für KI-Modelle, um etwa 90 Prozent senken."
+  },
   {
    "titel": "EngineAI says its T800 humanoid robot pulled off a triple backflip",
    "text": "EngineAI says the production version of its T800 humanoid robot performed three full backflips in place. According to the company, it is the first feat of its kind in the world. The T800 is 1.73 meters tall and weighs about 75 kilograms, according to the manufacturer. It was unveiled in December 2025, and pricing starts at 180,000 yuan. The company says its joints reach 450 newton-meters of torque, a measure of rotational force, and a peak power output of 14,000 watts. A 360-degree lidar, a laser sensor that scans the surroundings, is meant to handle perception. The hand was developed in-house and carries several sensors. The housing is made of a magnesium-aluminum alloy.",

@@ -1,6 +1,17 @@
 {
- "aktualisiert": "2026-12-20T10:29:59.522850+00:00",
+ "aktualisiert": "2026-12-20T10:58:17.138910+00:00",
  "meldungen": [
+  {
+   "titel": "UBTECH presenterar Thinker-RSI, ett system som ska låta humanoida robotar lära av erfarenhet",
+   "text": "UBTECH har enligt eget uppgift presenterat ett nytt system som heter Thinker-RSI. Bakom tanken ligger att robotar steg för steg ska kunna förbättra sig själva. Innan varje rörelse uppskattar den människoliknande roboten hur dess omgivning sannolikt kommer att förändras. Under arbetet rättar den fel utifrån de uppmätta resultaten. En AI-assistent med namnet Astra använder ett minne där tidigare lyckade förlopp är sparade. Enligt företaget steg framgångsgraden för roboten Walker C1 vid att greppa och placera föremål från 6 till 44 procent. I datorsimuleringar förbättrades resultaten beroende på test, till exempel i RoboColiseum där de gick från 14 till 32 procent. Dessutom ska metoden minska förbrukningen av token, alltså små textenheter för AI-modeller, med cirka 90 procent.",
+   "art": "Humanoide",
+   "bild": "p_h2",
+   "original": "优必选发布 Thinker-RSI 人形机器人自进化框架，抓放成功率从 6% 升至 44%",
+   "quelle": "IT之家",
+   "link": "https://www.ithome.com/1/044/790.htm",
+   "datum": "2026-12-20T10:02:48+00:00",
+   "de": "UBTECH hat nach eigenen Angaben ein neues System namens Thinker-RSI vorgestellt. Dahinter steht die Idee, dass sich Roboter Schritt für Schritt selbst verbessern. Vor jeder Bewegung schätzt der menschenähnlich gebaute Roboter, wie sich seine Umgebung voraussichtlich verändert. Während der Arbeit korrigiert er Fehler anhand der gemessenen Ergebnisse. Ein KI-Helfer namens Astra greift dabei auf ein Gedächtnis zurück, in dem frühere erfolgreiche Abläufe gespeichert sind. Laut Firma stieg die Erfolgsquote des Roboters Walker C1 beim Greifen und Ablegen von Gegenständen von 6 auf 44 Prozent. In Simulationen am Computer verbesserten sich die Ergebnisse je nach Test deutlich, etwa bei RoboColiseum von 14 auf 32 Prozent. Außerdem soll das Verfahren den Verbrauch an Token, also kleinen Texteinheiten für KI-Modelle, um etwa 90 Prozent senken."
+  },
   {
    "titel": "EngineAI meddelar trippel baklängesvolt med humanoiden T800",
    "text": "Tillverkaren EngineAI uppger att den serietillverkade versionen av deras humanoida robot T800 från stillastående klarade tre hela rotationer bakåt i luften. Enligt företaget är det den första prestationen av det slaget i världen. T800 är 1,73 meter lång och väger enligt tillverkaren cirka 75 kilogram. Den presenterades i december 2025 och priset börjar på 180 000 yuan. Lederna ska enligt företaget klara ett vridmoment på 450 newtonmeter, alltså en vridkraft, samt en toppeffekt på 14 000 watt. Ett 360-graders lidar, en lasersensor som skannar omgivningen, ska sköta uppfattningen. Handen är utvecklad internt och har flera sensorer. Höljet är gjort av en magnesium-aluminiumlegering.",

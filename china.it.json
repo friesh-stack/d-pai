@@ -1,6 +1,17 @@
 {
- "aktualisiert": "2026-12-20T10:29:59.522850+00:00",
+ "aktualisiert": "2026-12-20T10:58:17.138910+00:00",
  "meldungen": [
+  {
+   "titel": "UBTECH presenta Thinker-RSI: robot umanoidi che imparano dall'esperienza",
+   "text": "UBTECH ha presentato Thinker-RSI, un nuovo sistema che, secondo l'azienda, permette ai robot di migliorarsi passo dopo passo da soli. L'idea di fondo è che il robot umanoide, prima di ogni movimento, stimi come probabilmente cambierà l'ambiente circostante. Durante il lavoro corregge gli errori in base ai risultati misurati. Un assistente IA chiamato Astra attinge a una memoria in cui sono archiviate le sequenze di operazioni riuscite in passato. Secondo l'azienda, il tasso di successo del robot Walker C1 nella presa e nel posizionamento degli oggetti è salito dal 6 al 44%. Nelle simulazioni al computer i risultati sono migliorati in modo marcato a seconda del test, ad esempio con RoboColiseum, dove si è passati dal 14 al 32%. Inoltre il metodo dovrebbe ridurre di circa il 90% il consumo di token, cioè piccole unità di testo utilizzate dai modelli di IA.",
+   "art": "Humanoide",
+   "bild": "p_h2",
+   "original": "优必选发布 Thinker-RSI 人形机器人自进化框架，抓放成功率从 6% 升至 44%",
+   "quelle": "IT之家",
+   "link": "https://www.ithome.com/1/044/790.htm",
+   "datum": "2026-12-20T10:02:48+00:00",
+   "de": "UBTECH hat nach eigenen Angaben ein neues System namens Thinker-RSI vorgestellt. Dahinter steht die Idee, dass sich Roboter Schritt für Schritt selbst verbessern. Vor jeder Bewegung schätzt der menschenähnlich gebaute Roboter, wie sich seine Umgebung voraussichtlich verändert. Während der Arbeit korrigiert er Fehler anhand der gemessenen Ergebnisse. Ein KI-Helfer namens Astra greift dabei auf ein Gedächtnis zurück, in dem frühere erfolgreiche Abläufe gespeichert sind. Laut Firma stieg die Erfolgsquote des Roboters Walker C1 beim Greifen und Ablegen von Gegenständen von 6 auf 44 Prozent. In Simulationen am Computer verbesserten sich die Ergebnisse je nach Test deutlich, etwa bei RoboColiseum von 14 auf 32 Prozent. Außerdem soll das Verfahren den Verbrauch an Token, also kleinen Texteinheiten für KI-Modelle, um etwa 90 Prozent senken."
+  },
   {
    "titel": "EngineAI annuncia un salto mortale triplo con il robot umanoide T800",
    "text": "Il produttore EngineAI comunica che la versione di serie del suo robot umanoide T800 è riuscita a eseguire, da fermo, tre giri completi all'indietro in aria. Secondo l'azienda si tratta della prima impresa di questo tipo al mondo. Il T800 è alto 1,73 metri e pesa circa 75 chilogrammi, secondo il produttore. È stato presentato nel dicembre 2025 e il prezzo parte da 180.000 yuan. Le articolazioni raggiungono, sempre secondo l'azienda, una coppia di 450 newtonmetri, cioè una forza di rotazione, e una potenza di picco di 14.000 watt. A occuparsi della percezione dovrebbe essere un lidar a 360 gradi, un sensore laser che scansiona l'ambiente. La mano è stata sviluppata internamente e integra diversi sensori. La struttura è in lega di magnesio e alluminio.",
