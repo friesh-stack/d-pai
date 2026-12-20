@@ -1,6 +1,16 @@
 {
- "aktualisiert": "2026-12-20T10:58:17.138910+00:00",
+ "aktualisiert": "2026-12-20T11:27:48.264462+00:00",
  "meldungen": [
+  {
+   "titel": "6G-Testlauf in Wuhan soll Roboter und Maschinen in Fabrik kabellos vernetzen",
+   "text": "In Wuhan hat ein Test begonnen, der prüft, wie die sechste Mobilfunkgeneration (6G) in Fabriken genutzt werden kann. Er folgt einem Pilotprogramm des chinesischen Ministeriums für Industrie und Informationstechnologie. Der Mobilfunkbetreiber China Mobile führt den Versuch im Klimaanlagenwerk von TCL durch. Das bestehende Produktionsnetz bleibt dabei unverändert. Getestet werden die Steuerung von Maschinen, intelligente Logistik und digitale Zwillinge, also virtuelle Abbilder realer Anlagen. Ziel ist, Roboterarme und Roboter ohne Kabel anzubinden, damit Produktionslinien flexibel umgebaut werden können. Laut Bericht zeigte die Verbindung in der Testumgebung kaum Verzögerung, hohe Zuverlässigkeit und geringe Schwankungen. Die Rechenleistung sitzt direkt in den Funkstationen, nicht in der Cloud. Experten betonen jedoch, dass 6G noch in der Forschung, bei der Festlegung von Standards und in der Erprobung steckt.",
+   "art": "Industrie",
+   "bild": "autowerk",
+   "original": "让生产线上的机械臂和机器人摆脱有线连接，6G 工业场景技术试验在湖北武汉启动",
+   "quelle": "IT之家",
+   "link": "https://www.ithome.com/1/044/806.htm",
+   "datum": "2026-12-20T10:57:00+00:00"
+  },
   {
    "titel": "UBTECH stellt Thinker-RSI vor: Humanoide Roboter sollen aus Erfahrung lernen",
    "text": "UBTECH hat nach eigenen Angaben ein neues System namens Thinker-RSI vorgestellt. Dahinter steht die Idee, dass sich Roboter Schritt für Schritt selbst verbessern. Vor jeder Bewegung schätzt der menschenähnlich gebaute Roboter, wie sich seine Umgebung voraussichtlich verändert. Während der Arbeit korrigiert er Fehler anhand der gemessenen Ergebnisse. Ein KI-Helfer namens Astra greift dabei auf ein Gedächtnis zurück, in dem frühere erfolgreiche Abläufe gespeichert sind. Laut Firma stieg die Erfolgsquote des Roboters Walker C1 beim Greifen und Ablegen von Gegenständen von 6 auf 44 Prozent. In Simulationen am Computer verbesserten sich die Ergebnisse je nach Test deutlich, etwa bei RoboColiseum von 14 auf 32 Prozent. Außerdem soll das Verfahren den Verbrauch an Token, also kleinen Texteinheiten für KI-Modelle, um etwa 90 Prozent senken.",

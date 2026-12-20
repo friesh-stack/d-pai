@@ -1,6 +1,17 @@
 {
- "aktualisiert": "2026-12-20T10:58:17.138910+00:00",
+ "aktualisiert": "2026-12-20T11:27:48.264462+00:00",
  "meldungen": [
+  {
+   "titel": "6G test in Wuhan aims to wirelessly connect robots and machines in factory",
+   "text": "A test began in Wuhan to see how the sixth generation of mobile networks, known as 6G, can be used in factories. It follows a pilot program run by China's Ministry of Industry and Information Technology. The mobile carrier China Mobile is conducting the trial at a TCL air conditioner plant. The existing production network stays unchanged. The test covers machine control, smart logistics and digital twins, meaning virtual models of real equipment. The goal is to connect robotic arms and robots without cables so production lines can be reconfigured more flexibly. According to the report, the connection showed almost no delay, high reliability and little fluctuation in the test environment. The computing power sits directly in the radio stations rather than in the cloud. Experts stress, however, that 6G is still in research, standards development and testing.",
+   "art": "Industrie",
+   "bild": "autowerk",
+   "original": "让生产线上的机械臂和机器人摆脱有线连接，6G 工业场景技术试验在湖北武汉启动",
+   "quelle": "IT之家",
+   "link": "https://www.ithome.com/1/044/806.htm",
+   "datum": "2026-12-20T10:57:00+00:00",
+   "de": "In Wuhan hat ein Test begonnen, der prüft, wie die sechste Mobilfunkgeneration (6G) in Fabriken genutzt werden kann. Er folgt einem Pilotprogramm des chinesischen Ministeriums für Industrie und Informationstechnologie. Der Mobilfunkbetreiber China Mobile führt den Versuch im Klimaanlagenwerk von TCL durch. Das bestehende Produktionsnetz bleibt dabei unverändert. Getestet werden die Steuerung von Maschinen, intelligente Logistik und digitale Zwillinge, also virtuelle Abbilder realer Anlagen. Ziel ist, Roboterarme und Roboter ohne Kabel anzubinden, damit Produktionslinien flexibel umgebaut werden können. Laut Bericht zeigte die Verbindung in der Testumgebung kaum Verzögerung, hohe Zuverlässigkeit und geringe Schwankungen. Die Rechenleistung sitzt direkt in den Funkstationen, nicht in der Cloud. Experten betonen jedoch, dass 6G noch in der Forschung, bei der Festlegung von Standards und in der Erprobung steckt."
+  },
   {
    "titel": "UBTECH unveils Thinker-RSI, a system that lets humanoid robots learn from experience",
    "text": "UBTECH says it has unveiled a new system called Thinker-RSI. The idea behind it is that robots can improve themselves step by step. Before each movement, the human-like robot estimates how its surroundings are likely to change. During work, it corrects errors based on the measured results. An AI assistant called Astra draws on a memory that stores earlier successful sequences of actions. According to the company, the success rate of the Walker C1 robot in grasping and placing objects rose from 6% to 44%. In computer simulations, results improved significantly depending on the test, such as RoboColiseum, where they rose from 14% to 32%. The method is also said to cut the use of tokens, small units of text used by AI models, by about 90%.",
