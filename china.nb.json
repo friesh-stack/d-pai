@@ -1,6 +1,50 @@
 {
- "aktualisiert": "2026-12-20T11:27:48.264462+00:00",
+ "aktualisiert": "2026-12-21T12:20:22.472346+00:00",
  "meldungen": [
+  {
+   "titel": "IM Motors LS9 får testtillatelse for selvkjørende biler i byen",
+   "text": "Bilen IM Motors LS9 har fått testtillatelse for selvkjørende kjøring i byen, ifølge IT Home. Tillatelsen gjelder automatisk kjøring på nivå L4 på bygater. På nivå L4 kjører bilen innenfor et avgrenset område uten at føreren må gripe inn. Modellen kom på markedet 17. desember i fire varianter. Tre lasersensorer (lidar) registrerer omgivelsene. En brikke fra NVIDIA med 700 TOPS, et mål på regnekraft, behandler dataene. En rekkeviddeforlenger, altså en liten motor som lager strøm til batteriet, supplerer drivlinjen. Versjonen med tre motorer yter 550 kilowatt ifølge oppgitte tall og akselererer til 100 km/t på 3,9 sekunder. Prisen ved markedslansering ligger ifølge kilden på 319 800 til 369 800 yuan, med lanseringsfordeler.",
+   "art": "Selbstfahrend",
+   "bild": "robotaxi",
+   "original": "智己 LS9 获批 L4 级自动驾驶牌照，搭载 Momenta 世界模型三激光",
+   "quelle": "IT之家",
+   "link": "https://www.ithome.com/1/045/188.htm",
+   "datum": "2026-12-21T08:56:39+00:00",
+   "de": "Das Auto IM Motors LS9 hat laut IT Home eine Testgenehmigung für automatisches Fahren der Stufe L4 auf Stadtstraßen erhalten. Bei Stufe L4 fährt das Auto in einem festgelegten Gebiet ohne Eingreifen des Fahrers. Das Modell kam am 17. Dezember in vier Varianten auf den Markt. Drei Laser-Sensoren (Lidar) erfassen die Umgebung. Ein Chip von NVIDIA mit 700 TOPS, einer Kennzahl für Rechenleistung, verarbeitet die Daten. Ein Reichweitenverlängerer, also ein kleiner Motor, der Strom für die Batterie erzeugt, ergänzt den Antrieb. Die Version mit drei Motoren leistet laut Angabe 550 Kilowatt und beschleunigt in 3,9 Sekunden auf 100 km/h. Der Preis liegt zum Marktstart laut Quelle bei 319.800 bis 369.800 Yuan, mit Einführungsvorteilen."
+  },
+  {
+   "titel": "GENISOM AI starter serieproduksjon av leddmoduler til roboter",
+   "text": "Datterselskapet til GENISOM AI i Gui'an i provinsen Guizhou produserer nå leddmoduler til roboter på løpende bånd. Modulene brukes i firbeinte roboter og humanoide roboter. En talsperson for selskapet sa til Guiyang Evening News at en firbeint robot trenger tolv av dem. Linjen for modellen P65 skal produsere rundt 1 500 stykker per dag, og 300 000 i året. En fullautomatisk linje for den sterkere P85MAX-S skal etter planen levere 800 moduler per dag. Ifølge rapporten skal modulene avhjelpe en flaskehals for viktige komponenter. Ifølge produsenten oppnår P65 et dreiemoment på 48 newtonmeter, altså vridningskraft, ved 520 gram. P85MAX-S kommer på 220 newtonmeter ved 1,01 kilo. Innen juni 2026 har selskapet ifølge egen oppgave bygget over 15 000 roboter som har KI i en kropp.",
+   "art": "Industrie",
+   "bild": "werkbank",
+   "original": "GENISOM AI's Gui'an Subsidiary Ramps Up CHAMP Joint Module Production for Robots",
+   "quelle": "Pandaily",
+   "link": "https://pandaily.com/genisom-ai-guian-champ-joint-module-production-quadruped-humanoid-robots",
+   "datum": "2026-12-21T06:59:39+00:00",
+   "de": "Die Tochtergesellschaft von GENISOM AI in Gui'an, Provinz Guizhou, fertigt nun in Serie Gelenkmodule für Vierbeiner und Humanoide. Ein Firmenvertreter sagte laut Guiyang Evening News, dass ein Vierbeiner zwölf davon braucht. Die Linie für das Modell P65 soll täglich rund 1.500 Stück schaffen, jährlich 300.000. Eine vollautomatische Linie für das stärkere P85MAX-S soll künftig 800 Module am Tag liefern. Laut Bericht sollen die Module einen Engpass bei wichtigen Bauteilen entschärfen. Nach Herstellerangaben erreicht das P65 48 Newtonmeter Drehmoment, also Drehkraft, bei 520 Gramm. Das P85MAX-S kommt auf 220 Newtonmeter bei 1,01 Kilogramm. Bis Juni 2026 hat das Unternehmen laut eigener Angabe über 15.000 Roboter gebaut, die KI in einem Körper haben."
+  },
+  {
+   "titel": "TaichuAI slipper åpen kildekode-modellen ZDTaichu5.1-4B for robotstyring",
+   "text": "TaichuAI har sluppet modellen ZDTaichu5.1-4B som en åpen kildekode-versjon, altså med åpent tilgjengelige vekter (de lærte parameterne). Ifølge selskapet kobler den sammen persepsjon, planlegging og robotstyring. Med 4 milliarder parametere har den under halvparten av forgjengeren med 9 milliarder. Inndata er tekst, bilder og video, mens utdata er planer og Python-kode for styring. I gjennomsnitt oppnår den 71,06 poeng i 14 benchmarker, altså standardiserte tester, 8,93 poeng mer enn Qwen3.5-4B. I simuleringen RoboDojo kom en spesielt optimalisert versjon opp i en suksessrate på 34,17 prosent. Disse spesialvektene er ikke åpne. Vektene finnes på Hugging Face og ModelScope, koden på GitHub.",
+   "art": "KI und Chips",
+   "bild": "netz",
+   "original": "TaichuAI Open-Sources ZDTaichu5.1-4B Multimodal Embodied Foundation Model for Robot Tasks",
+   "quelle": "Pandaily",
+   "link": "https://pandaily.com/taichuai-zdtaichu5-1-4b-multimodal-embodied-foundation-model-open-source",
+   "datum": "2026-12-21T06:59:37+00:00",
+   "de": "TaichuAI hat das Modell ZDTaichu5.1-4B als Open-Source-Version veröffentlicht, also mit offen zugänglichen Gewichten (den gelernten Parametern). Laut Firmenangaben verbindet es Wahrnehmung, Planung und Robotersteuerung. Mit 4 Milliarden Parametern hat es weniger als die Hälfte des Vorgängers mit 9 Milliarden. Eingaben sind Text, Bilder und Videos, Ausgaben Pläne und Python-Code zur Steuerung. Im Schnitt erreicht es in 14 Benchmarks, also standardisierten Tests, 71,06 Punkte, 8,93 mehr als Qwen3.5-4B. In der Simulation RoboDojo kam eine speziell optimierte Version auf 34,17 Prozent Erfolgsquote. Diese Spezialgewichte sind nicht offen. Gewichte gibt es auf Hugging Face und ModelScope, den Code auf GitHub."
+  },
+  {
+   "titel": "Datalager for KI i roboter åpnet i Yizhuang, handel med data blir mulig",
+   "text": "Den 18. desember ble datalageret til selskapet Kaiwang Shuju åpnet i bydelen Yizhuang i Beijing. Ifølge selskapet er det verdens første ferdige datalager for KI i roboter og biler i reell bruk som er åpent for markedet. Besøkende kan utføre en enkel oppgave, for eksempel en betjeningsoppgave på en enhet. Bevegelsene deres lagres som læringsmateriale. Fire områder viser veien fra innsamling gjennom trening og anvendelse til handel. Dataene behandles automatisk, merkes, kontrolleres og velges ut. Ifølge selskapet er det allerede samlet inn 890 000 timer med reelle arbeidsdata. De stammer fra 10 bransjer, 94 hovedområder, 322 delområder og 3 251 oppgaver.",
+   "art": "KI und Chips",
+   "bild": "rechenzentrum",
+   "original": "全球首个面向物理AI（Physical AI）实体数据商店在北京亦庄开业",
+   "quelle": "Leiphone",
+   "link": "https://www.leiphone.com/category/robot/wkOsE37RGxKSfafp.html",
+   "datum": "2026-12-21T06:18:00+00:00",
+   "de": "Am 18. Dezember wurde im Stadtteil Yizhuang in Peking der Datenstore des Unternehmens Kaiwang Shuju eröffnet. Laut Firma ist es der weltweit erste fertige Datenstore für KI in Robotern und Autos im echten Einsatz, der für den Markt offen ist. Besucher können eine einfache Arbeit ausführen, etwa eine Bedienaufgabe an einem Gerät. Ihre Bewegungen werden als Lernmaterial gespeichert. Vier Bereiche zeigen den Weg von der Erfassung über Training und Anwendung bis zum Handel. Die Daten werden automatisch verarbeitet, beschriftet, geprüft und ausgewählt. Nach Angaben des Unternehmens wurden bereits 890.000 Stunden echte Arbeitsdaten gesammelt. Sie stammen aus 10 Branchen, 94 Hauptbereichen, 322 Teilbereichen und 3.251 Aufgaben."
+  },
   {
    "titel": "6G-test i Wuhan skal koble roboter og maskiner trådløst i fabrikk",
    "text": "I Wuhan har det startet en test som skal undersøke hvordan sjette mobilgeneration (6G) kan brukes i fabrikker. Den bygger på et pilotprogram fra det kinesiske departementet for industri og informasjonsteknologi. Mobiloperatøren China Mobile gjennomfører forsøket i klimaanleggfabrikken til TCL. Det eksisterende produksjonsnettet forblir uendret. Det som testes, er styring av maskiner, smart logistikk og digitale tvillinger, altså virtuelle kopier av faktiske anlegg. Målet er å koble robotarmer og roboter til nettet uten kabler, slik at produksjonslinjer kan bygges om fleksibelt. Ifølge rapporten viste forbindelsen nesten ingen forsinkelse, høy pålitelighet og små svingninger i testmiljøet. Regnekraften sitter rett i radiostasjonene, ikke i skyen. Eksperter understreker likevel at 6G fortsatt er i forskningsfasen, der standarder fastsettes og teknologien prøves ut.",

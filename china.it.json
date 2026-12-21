@@ -1,6 +1,50 @@
 {
- "aktualisiert": "2026-12-20T11:27:48.264462+00:00",
+ "aktualisiert": "2026-12-21T12:20:22.472346+00:00",
  "meldungen": [
+  {
+   "titel": "IM Motors LS9 ottiene l'autorizzazione per la guida autonoma in città",
+   "text": "Secondo IT Home, l'auto IM Motors LS9 ha ottenuto un'autorizzazione di prova per la guida automatica di livello L4 sulle strade urbane. Al livello L4 il veicolo viaggia in un'area definita senza l'intervento del conducente. Il modello è arrivato sul mercato il 17 dicembre in quattro versioni. Tre sensori laser (lidar) rilevano l'ambiente circostante. Un chip di NVIDIA da 700 TOPS, un indice della potenza di calcolo, elabora i dati. Un prolungatore di autonomia, cioè un piccolo motore che produce elettricità per la batteria, integra la trazione. La versione con tre motori eroga, secondo le specifiche, 550 kilowatt e raggiunge i 100 km/h in 3,9 secondi. Al lancio, secondo la fonte, il prezzo va da 319.800 a 369.800 yuan, con vantaggi promozionali per i primi acquirenti.",
+   "art": "Selbstfahrend",
+   "bild": "robotaxi",
+   "original": "智己 LS9 获批 L4 级自动驾驶牌照，搭载 Momenta 世界模型三激光",
+   "quelle": "IT之家",
+   "link": "https://www.ithome.com/1/045/188.htm",
+   "datum": "2026-12-21T08:56:39+00:00",
+   "de": "Das Auto IM Motors LS9 hat laut IT Home eine Testgenehmigung für automatisches Fahren der Stufe L4 auf Stadtstraßen erhalten. Bei Stufe L4 fährt das Auto in einem festgelegten Gebiet ohne Eingreifen des Fahrers. Das Modell kam am 17. Dezember in vier Varianten auf den Markt. Drei Laser-Sensoren (Lidar) erfassen die Umgebung. Ein Chip von NVIDIA mit 700 TOPS, einer Kennzahl für Rechenleistung, verarbeitet die Daten. Ein Reichweitenverlängerer, also ein kleiner Motor, der Strom für die Batterie erzeugt, ergänzt den Antrieb. Die Version mit drei Motoren leistet laut Angabe 550 Kilowatt und beschleunigt in 3,9 Sekunden auf 100 km/h. Der Preis liegt zum Marktstart laut Quelle bei 319.800 bis 369.800 Yuan, mit Einführungsvorteilen."
+  },
+  {
+   "titel": "GENISOM AI avvia la produzione in serie di moduli articolari per robot",
+   "text": "La controllata di GENISOM AI a Gui'an, nella provincia del Guizhou, ha avviato la produzione in serie di moduli articolari per robot quadrupedi e umanoidi. Un rappresentante dell'azienda ha dichiarato al Guiyang Evening News che un robot quadrupede ne richiede dodici. La linea per il modello P65 dovrebbe produrre circa 1.500 pezzi al giorno, ovvero 300.000 all'anno. Una linea completamente automatica per il più potente P85MAX-S dovrebbe fornire in futuro 800 moduli al giorno. Secondo il rapporto, i moduli dovrebbero alleviare una strozzatura nella fornitura di componenti importanti. Secondo il produttore, il P65 raggiunge una coppia di 48 newtonmetri, cioè una forza di rotazione, con un peso di 520 grammi. Il P85MAX-S arriva a 220 newtonmetri con 1,01 chilogrammi. Fino a giugno 2026 l'azienda afferma di aver costruito oltre 15.000 robot dotati di intelligenza artificiale in un corpo.",
+   "art": "Industrie",
+   "bild": "werkbank",
+   "original": "GENISOM AI's Gui'an Subsidiary Ramps Up CHAMP Joint Module Production for Robots",
+   "quelle": "Pandaily",
+   "link": "https://pandaily.com/genisom-ai-guian-champ-joint-module-production-quadruped-humanoid-robots",
+   "datum": "2026-12-21T06:59:39+00:00",
+   "de": "Die Tochtergesellschaft von GENISOM AI in Gui'an, Provinz Guizhou, fertigt nun in Serie Gelenkmodule für Vierbeiner und Humanoide. Ein Firmenvertreter sagte laut Guiyang Evening News, dass ein Vierbeiner zwölf davon braucht. Die Linie für das Modell P65 soll täglich rund 1.500 Stück schaffen, jährlich 300.000. Eine vollautomatische Linie für das stärkere P85MAX-S soll künftig 800 Module am Tag liefern. Laut Bericht sollen die Module einen Engpass bei wichtigen Bauteilen entschärfen. Nach Herstellerangaben erreicht das P65 48 Newtonmeter Drehmoment, also Drehkraft, bei 520 Gramm. Das P85MAX-S kommt auf 220 Newtonmeter bei 1,01 Kilogramm. Bis Juni 2026 hat das Unternehmen laut eigener Angabe über 15.000 Roboter gebaut, die KI in einem Körper haben."
+  },
+  {
+   "titel": "TaichuAI pubblica il modello open source ZDTaichu5.1-4B per il controllo dei robot",
+   "text": "TaichuAI ha pubblicato il modello ZDTaichu5.1-4B in versione open source, quindi con pesi accessibili a tutti, cioè i parametri appresi durante l'addestramento. Secondo l'azienda, il modello unisce percezione, pianificazione e controllo dei robot. Con 4 miliardi di parametri ha meno della metà dei parametri del predecessore, che ne conta 9 miliardi. In ingresso accetta testo, immagini e video, mentre in uscita fornisce piani e codice Python per il controllo. In media raggiunge 71,06 punti nei 14 benchmark, ovvero test standardizzati, con 8,93 punti in più rispetto a Qwen3.5-4B. Nella simulazione RoboDojo una versione specificamente ottimizzata ha raggiunto un tasso di successo del 34,17 per cento. Questi pesi specializzati non sono aperti. I pesi sono disponibili su Hugging Face e ModelScope, il codice su GitHub.",
+   "art": "KI und Chips",
+   "bild": "netz",
+   "original": "TaichuAI Open-Sources ZDTaichu5.1-4B Multimodal Embodied Foundation Model for Robot Tasks",
+   "quelle": "Pandaily",
+   "link": "https://pandaily.com/taichuai-zdtaichu5-1-4b-multimodal-embodied-foundation-model-open-source",
+   "datum": "2026-12-21T06:59:37+00:00",
+   "de": "TaichuAI hat das Modell ZDTaichu5.1-4B als Open-Source-Version veröffentlicht, also mit offen zugänglichen Gewichten (den gelernten Parametern). Laut Firmenangaben verbindet es Wahrnehmung, Planung und Robotersteuerung. Mit 4 Milliarden Parametern hat es weniger als die Hälfte des Vorgängers mit 9 Milliarden. Eingaben sind Text, Bilder und Videos, Ausgaben Pläne und Python-Code zur Steuerung. Im Schnitt erreicht es in 14 Benchmarks, also standardisierten Tests, 71,06 Punkte, 8,93 mehr als Qwen3.5-4B. In der Simulation RoboDojo kam eine speziell optimierte Version auf 34,17 Prozent Erfolgsquote. Diese Spezialgewichte sind nicht offen. Gewichte gibt es auf Hugging Face und ModelScope, den Code auf GitHub."
+  },
+  {
+   "titel": "Aperto a Yizhuang il datastore per l'IA dei robot, con scambio di dati possibile",
+   "text": "Il 18 dicembre è stato aperto nel quartiere di Yizhuang, a Pechino, il datastore dell'azienda Kaiwang Shuju. Secondo l'azienda è il primo datastore al mondo già pronto e in uso reale per l'intelligenza artificiale di robot e auto, aperto al mercato. I visitatori possono svolgere un compito semplice, come un'operazione su un dispositivo. I loro movimenti vengono salvati come materiale di apprendimento. Quattro aree mostrano il percorso dalla raccolta all'addestramento e all'applicazione, fino allo scambio. I dati vengono elaborati, etichettati, verificati e selezionati in modo automatico. Secondo l'azienda sono già state raccolte 890.000 ore di dati di lavoro reali, provenienti da 10 settori, 94 aree principali, 322 sottoaree e 3.251 attività.",
+   "art": "KI und Chips",
+   "bild": "rechenzentrum",
+   "original": "全球首个面向物理AI（Physical AI）实体数据商店在北京亦庄开业",
+   "quelle": "Leiphone",
+   "link": "https://www.leiphone.com/category/robot/wkOsE37RGxKSfafp.html",
+   "datum": "2026-12-21T06:18:00+00:00",
+   "de": "Am 18. Dezember wurde im Stadtteil Yizhuang in Peking der Datenstore des Unternehmens Kaiwang Shuju eröffnet. Laut Firma ist es der weltweit erste fertige Datenstore für KI in Robotern und Autos im echten Einsatz, der für den Markt offen ist. Besucher können eine einfache Arbeit ausführen, etwa eine Bedienaufgabe an einem Gerät. Ihre Bewegungen werden als Lernmaterial gespeichert. Vier Bereiche zeigen den Weg von der Erfassung über Training und Anwendung bis zum Handel. Die Daten werden automatisch verarbeitet, beschriftet, geprüft und ausgewählt. Nach Angaben des Unternehmens wurden bereits 890.000 Stunden echte Arbeitsdaten gesammelt. Sie stammen aus 10 Branchen, 94 Hauptbereichen, 322 Teilbereichen und 3.251 Aufgaben."
+  },
   {
    "titel": "Un test 6G a Wuhan collegherà senza cavi robot e macchinari in fabbrica",
    "text": "A Wuhan è iniziato un test che verifica come la sesta generazione di telefonia mobile (6G) possa essere usata nelle fabbriche. Il test segue un programma pilota del Ministero cinese dell'Industria e della Tecnologia dell'informazione. L'operatore di telefonia mobile China Mobile conduce l'esperimento nello stabilimento di condizionatori di TCL. La rete di produzione esistente resta invariata. Vengono testati il controllo delle macchine, la logistica intelligente e i gemelli digitali, cioè le copie virtuali degli impianti reali. L'obiettivo è collegare senza cavi bracci robotici e robot, così da poter riconfigurare le linee di produzione in modo flessibile. Secondo il rapporto, nell'ambiente di prova il collegamento ha mostrato quasi nessun ritardo, alta affidabilità e scarse oscillazioni. La potenza di calcolo si trova direttamente nelle stazioni radio e non nel cloud. Gli esperti sottolineano però che il 6G è ancora in fase di ricerca, di definizione degli standard e di sperimentazione.",
