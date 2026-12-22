@@ -1,6 +1,56 @@
 {
- "aktualisiert": "2026-12-21T12:20:22.472346+00:00",
+ "aktualisiert": "2026-12-22T12:05:29.670166+00:00",
  "meldungen": [
+  {
+   "titel": "Horizon Robotics stellt Modelle für Roboter auf dem Gerät vor",
+   "text": "Horizon Robotics hat auf seiner Technik-Konferenz neue Modelle für Roboter vorgestellt, die direkt im Gerät laufen. Laut Firma besteht das System aus drei Ebenen: Planung von Aufgaben, Bewegungsabläufe und schnelle Steuerung des ganzen Körpers. HoloMotion-1 hat 0,4 Milliarden Parameter und arbeitet mit 300 Hertz. Dabei sind immer nur Teile des Netzes aktiv. Bei einem Bewegungsmodell sank die Leistung laut Firma nur leicht, von 76,78 auf 75,92 Punkte, als die Zahl der Steuerpunkte von 14 auf 5 sank. Die Ausführung im Gerät dauert 6,4 Millisekunden. HWM verbindet Verstehen, Vorhersage und Handeln. Beim Befolgen von Anweisungen zur Zukunftsvorhersage erreichte es 90,56 Prozent.",
+   "art": "KI und Chips",
+   "bild": "rechenzentrum",
+   "original": "地平线苏治中：如何做好端侧具身智能",
+   "quelle": "Leiphone",
+   "link": "https://www.leiphone.com/category/robot/HFTWw84IfNXUhSkg.html",
+   "datum": "2026-12-22T09:14:00+00:00"
+  },
+  {
+   "titel": "D-Robotics setzt auf Entwickler und Chips mit bis zu 560 TOPS",
+   "text": "D-Robotics will Entwickler für Roboter gewinnen. Nach Angaben des Unternehmens haben die Produkte, die auf seiner Technik basieren, mehr als 10 Millionen Stück erreicht. Das Entwicklernetz erreicht laut Firma mehr als 42 Länder. Bei einem Hackathon wählte das Unternehmen aus über 3000 Anmeldungen 124 Teilnehmer aus, die in 48 Stunden KI-Hardware und einen Roboter entwickelten. Sieben davon kamen aus dem Ausland, mehr als zwölf waren jünger als 18 Jahre. Die Chip-Reihe reicht laut Firma von 5 bis 560 TOPS, einem Maß für KI-Rechenleistung. Der Chip S600 wurde im Juni dieses Jahres vorgestellt. Vom Einfall bis zur Markteinführung vergehen laut Vortrag beim schnellsten Projekt nur noch sechs statt früher 18 Monate.",
+   "art": "KI und Chips",
+   "bild": "labor",
+   "original": "地瓜机器人胡春旭：构建机器人“母生态”，让开发更简单",
+   "quelle": "Leiphone",
+   "link": "https://www.leiphone.com/category/robot/ipJBS7ryYfl4LWXo.html",
+   "datum": "2026-12-22T09:12:00+00:00"
+  },
+  {
+   "titel": "Horizon und Xiangxing Jiqiren entwickeln Plattform für fahrerlose Kleinfahrzeuge",
+   "text": "Horizon Robotics und Xiangxing Jiqiren haben auf der Technologiekonferenz von Horizon eine Zusammenarbeit vereinbart. Ziel ist eine Plattform für fahrerlose Kleinfahrzeuge mit niedriger Geschwindigkeit, die nach Angaben der Partner der Stufe L4 entspricht, also ohne Eingreifen eines Menschen in einem festgelegten Bereich fährt. Die Lösung setzt auf einen einzelnen Chip vom Typ Journey 6M, der laut den Unternehmen mehrere bisher nötige Steuerrechner ersetzt. Dadurch sollen sich laut den Unternehmen die Zahl der Hardware-Bauteile, der Stromverbrauch und der Platzbedarf verringern. Die Plattform soll unterschiedliche Fahrzeugtypen tragen, etwa Shuttles, Lieferfahrzeuge oder Patrouillenfahrzeuge. Xiangxing Jiqiren gibt an, bereits 5000 vorläufige Bestellungen zu haben. Die Auslieferung in Serie ist für das erste Quartal 2027 (Januar bis März) geplant.",
+   "art": "Selbstfahrend",
+   "bild": "robotaxi",
+   "original": "征程®生态版图再拓宽！地平线携手象形机器人打造通用型低速无人车平台",
+   "quelle": "Leiphone",
+   "link": "https://www.leiphone.com/category/transportation/ZJBwdrMhikG8GhUm.html",
+   "datum": "2026-12-22T08:34:00+00:00"
+  },
+  {
+   "titel": "XPENG öffnet Robotaxi-Dienst in Guangzhou für die Öffentlichkeit",
+   "text": "XPENG hat seinen Robotaxi-Dienst der Stufe L4 (weitgehend autonomes Fahren) in Guangzhou für die Öffentlichkeit geöffnet. Zunächst gilt das Angebot in Teilen der Stadtbezirke Tianhe und Huangpu. Fahrgäste buchen über eine kleine App innerhalb von WeChat, einem beliebten Chat-Dienst in China. Nach Angaben des Unternehmens gab es seit Juli interne Tests mit mehr als 5000 Teilnehmern, die über 10.000 Fahrten absolvierten. Im Oktober erhielt XPENG die behördliche Genehmigung für einen Probebetrieb mit einem Sicherheitsfahrer am Steuer. Der Start folgt gut ein Jahr nach der Ankündigung der Robotaxi-Pläne im November 2025. Die Abdeckung soll schrittweise wachsen. Dabei prüft das Unternehmen, wie die Fahrzeuge eingesetzt werden, wie gut der Dienst arbeitet und wie die Flotte verwaltet wird.",
+   "art": "Selbstfahrend",
+   "bild": "lkw",
+   "original": "Xpeng opens L4 robotaxi service to the public in Guangzhou",
+   "quelle": "TechNode",
+   "link": "https://technode.com/2026/12/22/xpeng-opens-l4-robotaxi-service-to-the-public-in-guangzhou/",
+   "datum": "2026-12-22T06:51:20+00:00"
+  },
+  {
+   "titel": "X Square Robot stellt Serviceroboter XCOCOBOT für Hotels und Pflege vor",
+   "text": "X Square Robot hat nach eigenen Angaben seinen Serviceroboter XCOCOBOT vorgestellt. Er ist für Hotels, Serviceapartments und Pflegeeinrichtungen gedacht. Er fährt auf vier Rädern, die sich lenken lassen und seitlich fahren können. Laut Firma misst er 490 mal 550 mal 323 Millimeter und passt durch eine 60 Zentimeter breite Tür. Seine Hand erreicht bis 1,8 Meter Höhe. Ein Arm trägt 3 Kilogramm, beide zusammen 6 Kilogramm. Serienmäßig hat er einen G-Greifer, optional eine Dreifingerhand mit 9 Bewegungsmöglichkeiten, davon 8 angetrieben. Er trägt das Grundmodell WALL-B, eine KI, die Sehen, Sprache und Bewegung gemeinsam lernt. Laut Hersteller bleibt er unter 50 Dezibel leise, und der Akku hält über 4 Stunden.",
+   "art": "Humanoide",
+   "bild": "start",
+   "original": "终于等到真·通用服务机器人！自变量发布「椰仔」，复杂生活场景也能丝滑干活",
+   "quelle": "ifanr",
+   "link": "https://www.ifanr.com/1703310",
+   "datum": "2026-12-22T05:01:05+00:00"
+  },
   {
    "titel": "IM Motors LS9 erhält Testgenehmigung für autonomes Fahren in der Stadt",
    "text": "Das Auto IM Motors LS9 hat laut IT Home eine Testgenehmigung für automatisches Fahren der Stufe L4 auf Stadtstraßen erhalten. Bei Stufe L4 fährt das Auto in einem festgelegten Gebiet ohne Eingreifen des Fahrers. Das Modell kam am 17. Dezember in vier Varianten auf den Markt. Drei Laser-Sensoren (Lidar) erfassen die Umgebung. Ein Chip von NVIDIA mit 700 TOPS, einer Kennzahl für Rechenleistung, verarbeitet die Daten. Ein Reichweitenverlängerer, also ein kleiner Motor, der Strom für die Batterie erzeugt, ergänzt den Antrieb. Die Version mit drei Motoren leistet laut Angabe 550 Kilowatt und beschleunigt in 3,9 Sekunden auf 100 km/h. Der Preis liegt zum Marktstart laut Quelle bei 319.800 bis 369.800 Yuan, mit Einführungsvorteilen.",

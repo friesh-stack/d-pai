@@ -1,6 +1,61 @@
 {
- "aktualisiert": "2026-12-21T12:20:22.472346+00:00",
+ "aktualisiert": "2026-12-22T12:05:29.670166+00:00",
  "meldungen": [
+  {
+   "titel": "Horizon Robotics presenta modelli per robot che girano direttamente sul dispositivo",
+   "text": "Horizon Robotics ha presentato alla sua conferenza tecnologica nuovi modelli per robot che funzionano direttamente sul dispositivo. Secondo l'azienda, il sistema si articola su tre livelli: pianificazione dei compiti, sequenze di movimento e controllo rapido dell'intero corpo. HoloMotion-1 ha 0,4 miliardi di parametri e opera a 300 hertz. Solo parti della rete sono attive contemporaneamente. In un modello di movimento, secondo l'azienda, le prestazioni sono calate solo leggermente, da 76,78 a 75,92 punti, quando il numero dei punti di controllo è sceso da 14 a 5. L'esecuzione sul dispositivo richiede 6,4 millisecondi. HWM unisce comprensione, previsione e azione. Nel seguire le istruzioni per la previsione del futuro ha raggiunto il 90,56%.",
+   "art": "KI und Chips",
+   "bild": "rechenzentrum",
+   "original": "地平线苏治中：如何做好端侧具身智能",
+   "quelle": "Leiphone",
+   "link": "https://www.leiphone.com/category/robot/HFTWw84IfNXUhSkg.html",
+   "datum": "2026-12-22T09:14:00+00:00",
+   "de": "Horizon Robotics hat auf seiner Technik-Konferenz neue Modelle für Roboter vorgestellt, die direkt im Gerät laufen. Laut Firma besteht das System aus drei Ebenen: Planung von Aufgaben, Bewegungsabläufe und schnelle Steuerung des ganzen Körpers. HoloMotion-1 hat 0,4 Milliarden Parameter und arbeitet mit 300 Hertz. Dabei sind immer nur Teile des Netzes aktiv. Bei einem Bewegungsmodell sank die Leistung laut Firma nur leicht, von 76,78 auf 75,92 Punkte, als die Zahl der Steuerpunkte von 14 auf 5 sank. Die Ausführung im Gerät dauert 6,4 Millisekunden. HWM verbindet Verstehen, Vorhersage und Handeln. Beim Befolgen von Anweisungen zur Zukunftsvorhersage erreichte es 90,56 Prozent."
+  },
+  {
+   "titel": "D-Robotics punta su sviluppatori e chip fino a 560 TOPS",
+   "text": "D-Robotics vuole conquistare sviluppatori per i robot. Secondo l'azienda, i prodotti basati sulla sua tecnologia hanno raggiunto oltre 10 milioni di unità. La rete di sviluppatori raggiunge, secondo l'azienda, oltre 42 Paesi. In un hackathon, l'azienda ha selezionato 124 partecipanti su oltre 3.000 candidature; in 48 ore hanno sviluppato hardware per l'intelligenza artificiale e un robot. Sette di loro venivano dall'estero, e oltre dodici avevano meno di 18 anni. La gamma di chip va, secondo l'azienda, da 5 a 560 TOPS, unità di misura della potenza di calcolo per l'IA. Il chip S600 è stato presentato a giugno di quest'anno. Dall'idea al lancio sul mercato passano, secondo l'intervento sul progetto più rapido, solo sei mesi invece dei 18 di prima.",
+   "art": "KI und Chips",
+   "bild": "labor",
+   "original": "地瓜机器人胡春旭：构建机器人“母生态”，让开发更简单",
+   "quelle": "Leiphone",
+   "link": "https://www.leiphone.com/category/robot/ipJBS7ryYfl4LWXo.html",
+   "datum": "2026-12-22T09:12:00+00:00",
+   "de": "D-Robotics will Entwickler für Roboter gewinnen. Nach Angaben des Unternehmens haben die Produkte, die auf seiner Technik basieren, mehr als 10 Millionen Stück erreicht. Das Entwicklernetz erreicht laut Firma mehr als 42 Länder. Bei einem Hackathon wählte das Unternehmen aus über 3000 Anmeldungen 124 Teilnehmer aus, die in 48 Stunden KI-Hardware und einen Roboter entwickelten. Sieben davon kamen aus dem Ausland, mehr als zwölf waren jünger als 18 Jahre. Die Chip-Reihe reicht laut Firma von 5 bis 560 TOPS, einem Maß für KI-Rechenleistung. Der Chip S600 wurde im Juni dieses Jahres vorgestellt. Vom Einfall bis zur Markteinführung vergehen laut Vortrag beim schnellsten Projekt nur noch sechs statt früher 18 Monate."
+  },
+  {
+   "titel": "Horizon e Xiangxing Jiqiren sviluppano una piattaforma per mezzi senza guidatore",
+   "text": "Horizon Robotics e Xiangxing Jiqiren hanno concordato una collaborazione presentata alla conferenza tecnologica di Horizon. L'obiettivo è una piattaforma per veicoli senza conducente a bassa velocità che, secondo i partner, corrisponde al livello L4, cioè può muoversi in un'area definita senza l'intervento di una persona. La soluzione si basa su un unico chip del tipo Journey 6M che, secondo le aziende, sostituisce diversi computer di controllo finora necessari. In questo modo, sempre secondo le aziende, si ridurranno il numero di componenti hardware, il consumo energetico e lo spazio occupato. La piattaforma dovrebbe ospitare diversi tipi di veicoli, come navette, furgoni per le consegne o mezzi di pattugliamento. Xiangxing Jiqiren dichiara di avere già 5.000 ordini preliminari. La produzione in serie è prevista per il primo trimestre 2027 (da gennaio a marzo).",
+   "art": "Selbstfahrend",
+   "bild": "robotaxi",
+   "original": "征程®生态版图再拓宽！地平线携手象形机器人打造通用型低速无人车平台",
+   "quelle": "Leiphone",
+   "link": "https://www.leiphone.com/category/transportation/ZJBwdrMhikG8GhUm.html",
+   "datum": "2026-12-22T08:34:00+00:00",
+   "de": "Horizon Robotics und Xiangxing Jiqiren haben auf der Technologiekonferenz von Horizon eine Zusammenarbeit vereinbart. Ziel ist eine Plattform für fahrerlose Kleinfahrzeuge mit niedriger Geschwindigkeit, die nach Angaben der Partner der Stufe L4 entspricht, also ohne Eingreifen eines Menschen in einem festgelegten Bereich fährt. Die Lösung setzt auf einen einzelnen Chip vom Typ Journey 6M, der laut den Unternehmen mehrere bisher nötige Steuerrechner ersetzt. Dadurch sollen sich laut den Unternehmen die Zahl der Hardware-Bauteile, der Stromverbrauch und der Platzbedarf verringern. Die Plattform soll unterschiedliche Fahrzeugtypen tragen, etwa Shuttles, Lieferfahrzeuge oder Patrouillenfahrzeuge. Xiangxing Jiqiren gibt an, bereits 5000 vorläufige Bestellungen zu haben. Die Auslieferung in Serie ist für das erste Quartal 2027 (Januar bis März) geplant."
+  },
+  {
+   "titel": "XPENG apre al pubblico il suo servizio di robotaxi a Guangzhou",
+   "text": "XPENG ha aperto al pubblico il suo servizio di robotaxi di livello L4 (guida in gran parte autonoma) a Guangzhou. Per ora l'offerta vale in parte dei distretti urbani di Tianhe e Huangpu. I passeggeri prenotano tramite una piccola app all'interno di WeChat, un servizio di chat molto diffuso in Cina. Secondo l'azienda, dal mese di luglio si sono svolti test interni con più di 5.000 partecipanti, che hanno effettuato oltre 10.000 corse. In ottobre XPENG ha ottenuto l'autorizzazione delle autorità per una fase di prova con un conducente di sicurezza al volante. L'avvio arriva poco più di un anno dopo l'annuncio dei piani per il robotaxi, avvenuto nel novembre 2025. La copertura dovrebbe crescere gradualmente. Nel frattempo l'azienda verifica come vengono impiegati i veicoli, quanto bene funziona il servizio e come viene gestita la flotta.",
+   "art": "Selbstfahrend",
+   "bild": "lkw",
+   "original": "Xpeng opens L4 robotaxi service to the public in Guangzhou",
+   "quelle": "TechNode",
+   "link": "https://technode.com/2026/12/22/xpeng-opens-l4-robotaxi-service-to-the-public-in-guangzhou/",
+   "datum": "2026-12-22T06:51:20+00:00",
+   "de": "XPENG hat seinen Robotaxi-Dienst der Stufe L4 (weitgehend autonomes Fahren) in Guangzhou für die Öffentlichkeit geöffnet. Zunächst gilt das Angebot in Teilen der Stadtbezirke Tianhe und Huangpu. Fahrgäste buchen über eine kleine App innerhalb von WeChat, einem beliebten Chat-Dienst in China. Nach Angaben des Unternehmens gab es seit Juli interne Tests mit mehr als 5000 Teilnehmern, die über 10.000 Fahrten absolvierten. Im Oktober erhielt XPENG die behördliche Genehmigung für einen Probebetrieb mit einem Sicherheitsfahrer am Steuer. Der Start folgt gut ein Jahr nach der Ankündigung der Robotaxi-Pläne im November 2025. Die Abdeckung soll schrittweise wachsen. Dabei prüft das Unternehmen, wie die Fahrzeuge eingesetzt werden, wie gut der Dienst arbeitet und wie die Flotte verwaltet wird."
+  },
+  {
+   "titel": "X Square Robot presenta il robot di servizio XCOCOBOT per hotel e assistenza",
+   "text": "X Square Robot ha presentato il suo robot di servizio XCOCOBOT, secondo quanto dichiarato dall'azienda. È pensato per hotel, appartamenti con servizi e strutture di assistenza. Si muove su quattro ruote orientabili, che gli consentono anche di spostarsi lateralmente. Secondo l'azienda misura 490 x 550 x 323 millimetri e passa attraverso una porta larga 60 centimetri. La sua mano raggiunge un'altezza di 1,8 metri. Un braccio solleva 3 chilogrammi, entrambi insieme 6 chilogrammi. Di serie ha un G-Greifer, in opzione una mano a tre dita con 9 movimenti possibili, di cui 8 motorizzati. Monta il modello base WALL-B, un'IA che apprende insieme visione, linguaggio e movimento. Secondo il produttore resta sotto i 50 decibel di rumore e la batteria dura oltre 4 ore.",
+   "art": "Humanoide",
+   "bild": "start",
+   "original": "终于等到真·通用服务机器人！自变量发布「椰仔」，复杂生活场景也能丝滑干活",
+   "quelle": "ifanr",
+   "link": "https://www.ifanr.com/1703310",
+   "datum": "2026-12-22T05:01:05+00:00",
+   "de": "X Square Robot hat nach eigenen Angaben seinen Serviceroboter XCOCOBOT vorgestellt. Er ist für Hotels, Serviceapartments und Pflegeeinrichtungen gedacht. Er fährt auf vier Rädern, die sich lenken lassen und seitlich fahren können. Laut Firma misst er 490 mal 550 mal 323 Millimeter und passt durch eine 60 Zentimeter breite Tür. Seine Hand erreicht bis 1,8 Meter Höhe. Ein Arm trägt 3 Kilogramm, beide zusammen 6 Kilogramm. Serienmäßig hat er einen G-Greifer, optional eine Dreifingerhand mit 9 Bewegungsmöglichkeiten, davon 8 angetrieben. Er trägt das Grundmodell WALL-B, eine KI, die Sehen, Sprache und Bewegung gemeinsam lernt. Laut Hersteller bleibt er unter 50 Dezibel leise, und der Akku hält über 4 Stunden."
+  },
   {
    "titel": "IM Motors LS9 ottiene l'autorizzazione per la guida autonoma in città",
    "text": "Secondo IT Home, l'auto IM Motors LS9 ha ottenuto un'autorizzazione di prova per la guida automatica di livello L4 sulle strade urbane. Al livello L4 il veicolo viaggia in un'area definita senza l'intervento del conducente. Il modello è arrivato sul mercato il 17 dicembre in quattro versioni. Tre sensori laser (lidar) rilevano l'ambiente circostante. Un chip di NVIDIA da 700 TOPS, un indice della potenza di calcolo, elabora i dati. Un prolungatore di autonomia, cioè un piccolo motore che produce elettricità per la batteria, integra la trazione. La versione con tre motori eroga, secondo le specifiche, 550 kilowatt e raggiunge i 100 km/h in 3,9 secondi. Al lancio, secondo la fonte, il prezzo va da 319.800 a 369.800 yuan, con vantaggi promozionali per i primi acquirenti.",

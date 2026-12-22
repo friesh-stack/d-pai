@@ -1,6 +1,61 @@
 {
- "aktualisiert": "2026-12-21T12:20:22.472346+00:00",
+ "aktualisiert": "2026-12-22T12:05:29.670166+00:00",
  "meldungen": [
+  {
+   "titel": "Horizon Robotics viser modeller til robotter, der kører lokalt i enheden",
+   "text": "Horizon Robotics har på sin teknologikonference præsenteret nye modeller til robotter, som kører direkte i enheden. Ifølge virksomheden består systemet af tre lag: planlægning af opgaver, bevægelsesforløb og hurtig styring af hele kroppen. HoloMotion-1 har 0,4 milliarder parametre og arbejder med 300 hertz. Kun dele af netværket er aktive ad gangen. Ved en bevægelsesmodel faldt ydelsen ifølge virksomheden kun lidt, fra 76,78 til 75,92 point, da antallet af styrepunkter faldt fra 14 til 5. Udførelsen i enheden tager 6,4 millisekunder. HWM forbinder forståelse, forudsigelse og handling. Ved at følge instruktioner til fremtidsforudsigelse nåede det 90,56 procent.",
+   "art": "KI und Chips",
+   "bild": "rechenzentrum",
+   "original": "地平线苏治中：如何做好端侧具身智能",
+   "quelle": "Leiphone",
+   "link": "https://www.leiphone.com/category/robot/HFTWw84IfNXUhSkg.html",
+   "datum": "2026-12-22T09:14:00+00:00",
+   "de": "Horizon Robotics hat auf seiner Technik-Konferenz neue Modelle für Roboter vorgestellt, die direkt im Gerät laufen. Laut Firma besteht das System aus drei Ebenen: Planung von Aufgaben, Bewegungsabläufe und schnelle Steuerung des ganzen Körpers. HoloMotion-1 hat 0,4 Milliarden Parameter und arbeitet mit 300 Hertz. Dabei sind immer nur Teile des Netzes aktiv. Bei einem Bewegungsmodell sank die Leistung laut Firma nur leicht, von 76,78 auf 75,92 Punkte, als die Zahl der Steuerpunkte von 14 auf 5 sank. Die Ausführung im Gerät dauert 6,4 Millisekunden. HWM verbindet Verstehen, Vorhersage und Handeln. Beim Befolgen von Anweisungen zur Zukunftsvorhersage erreichte es 90,56 Prozent."
+  },
+  {
+   "titel": "D-Robotics satser på udviklere og chips med op til 560 TOPS",
+   "text": "D-Robotics vil vinde udviklere til robotter. Ifølge virksomheden har produkterne, der bygger på dens teknologi, nået over 10 millioner enheder. Udviklernetværket når ifølge virksomheden over 42 lande. Ved en hackathon valgte virksomheden 124 deltagere ud af over 3.000 tilmeldinger, som på 48 timer udviklede KI-hardware og en robot. Syv af dem kom fra udlandet, og mere end tolv var under 18 år. Chipserien går ifølge virksomheden fra 5 til 560 TOPS, et mål for KI-regnekraft. Chippen S600 blev præsenteret i juni i år. Fra idé til markedslancering går der ifølge et oplæg ved det hurtigste projekt kun seks måneder i stedet for tidligere 18 måneder.",
+   "art": "KI und Chips",
+   "bild": "labor",
+   "original": "地瓜机器人胡春旭：构建机器人“母生态”，让开发更简单",
+   "quelle": "Leiphone",
+   "link": "https://www.leiphone.com/category/robot/ipJBS7ryYfl4LWXo.html",
+   "datum": "2026-12-22T09:12:00+00:00",
+   "de": "D-Robotics will Entwickler für Roboter gewinnen. Nach Angaben des Unternehmens haben die Produkte, die auf seiner Technik basieren, mehr als 10 Millionen Stück erreicht. Das Entwicklernetz erreicht laut Firma mehr als 42 Länder. Bei einem Hackathon wählte das Unternehmen aus über 3000 Anmeldungen 124 Teilnehmer aus, die in 48 Stunden KI-Hardware und einen Roboter entwickelten. Sieben davon kamen aus dem Ausland, mehr als zwölf waren jünger als 18 Jahre. Die Chip-Reihe reicht laut Firma von 5 bis 560 TOPS, einem Maß für KI-Rechenleistung. Der Chip S600 wurde im Juni dieses Jahres vorgestellt. Vom Einfall bis zur Markteinführung vergehen laut Vortrag beim schnellsten Projekt nur noch sechs statt früher 18 Monate."
+  },
+  {
+   "titel": "Horizon og Xiangxing Jiqiren udvikler platform til førerløse småkøretøjer",
+   "text": "Horizon Robotics og Xiangxing Jiqiren har på Horizons teknologikonference indgået et samarbejde. Målet er en platform til førerløse lavhastighedskøretøjer, som ifølge partnerne svarer til niveau L4, altså kører uden menneskelig indgriben inden for et afgrænset område. Løsningen bygger på én chip af typen Journey 6M, som ifølge virksomhederne erstatter flere styringscomputere, der hidtil har været nødvendige. Det skal ifølge virksomhederne mindske antallet af hardwarekomponenter, strømforbruget og pladsbehovet. Platformen skal kunne bære forskellige køretøjstyper, for eksempel shuttlekøretøjer, leveringskøretøjer eller patruljekøretøjer. Xiangxing Jiqiren oplyser, at virksomheden allerede har 5.000 foreløbige ordrer. Serieleverancen er planlagt til første kvartal 2027 (januar til marts).",
+   "art": "Selbstfahrend",
+   "bild": "robotaxi",
+   "original": "征程®生态版图再拓宽！地平线携手象形机器人打造通用型低速无人车平台",
+   "quelle": "Leiphone",
+   "link": "https://www.leiphone.com/category/transportation/ZJBwdrMhikG8GhUm.html",
+   "datum": "2026-12-22T08:34:00+00:00",
+   "de": "Horizon Robotics und Xiangxing Jiqiren haben auf der Technologiekonferenz von Horizon eine Zusammenarbeit vereinbart. Ziel ist eine Plattform für fahrerlose Kleinfahrzeuge mit niedriger Geschwindigkeit, die nach Angaben der Partner der Stufe L4 entspricht, also ohne Eingreifen eines Menschen in einem festgelegten Bereich fährt. Die Lösung setzt auf einen einzelnen Chip vom Typ Journey 6M, der laut den Unternehmen mehrere bisher nötige Steuerrechner ersetzt. Dadurch sollen sich laut den Unternehmen die Zahl der Hardware-Bauteile, der Stromverbrauch und der Platzbedarf verringern. Die Plattform soll unterschiedliche Fahrzeugtypen tragen, etwa Shuttles, Lieferfahrzeuge oder Patrouillenfahrzeuge. Xiangxing Jiqiren gibt an, bereits 5000 vorläufige Bestellungen zu haben. Die Auslieferung in Serie ist für das erste Quartal 2027 (Januar bis März) geplant."
+  },
+  {
+   "titel": "XPENG åbner robotaxi-tjeneste i Guangzhou for offentligheden",
+   "text": "XPENG har åbnet sin robotaxi-tjeneste på niveau L4 (stort set selvkørende kørsel) i Guangzhou for offentligheden. Foreløbig gælder tilbuddet i dele af bydelene Tianhe og Huangpu. Passagerer bestiller via en lille app inde i WeChat, en populær chattjeneste i Kina. Ifølge virksomheden har der siden juli været interne tests med over 5.000 deltagere, som har kørt mere end 10.000 ture. I oktober fik XPENG en myndighedsgodkendelse til prøvedrift med en sikkerhedsfører bag rattet. Starten kommer lidt over et år efter annonceringen af robotaxi-planerne i november 2025. Dækningen skal gradvist vokses. Virksomheden undersøger samtidig, hvordan køretøjerne bruges, hvor godt tjenesten fungerer, og hvordan flåden administreres.",
+   "art": "Selbstfahrend",
+   "bild": "lkw",
+   "original": "Xpeng opens L4 robotaxi service to the public in Guangzhou",
+   "quelle": "TechNode",
+   "link": "https://technode.com/2026/12/22/xpeng-opens-l4-robotaxi-service-to-the-public-in-guangzhou/",
+   "datum": "2026-12-22T06:51:20+00:00",
+   "de": "XPENG hat seinen Robotaxi-Dienst der Stufe L4 (weitgehend autonomes Fahren) in Guangzhou für die Öffentlichkeit geöffnet. Zunächst gilt das Angebot in Teilen der Stadtbezirke Tianhe und Huangpu. Fahrgäste buchen über eine kleine App innerhalb von WeChat, einem beliebten Chat-Dienst in China. Nach Angaben des Unternehmens gab es seit Juli interne Tests mit mehr als 5000 Teilnehmern, die über 10.000 Fahrten absolvierten. Im Oktober erhielt XPENG die behördliche Genehmigung für einen Probebetrieb mit einem Sicherheitsfahrer am Steuer. Der Start folgt gut ein Jahr nach der Ankündigung der Robotaxi-Pläne im November 2025. Die Abdeckung soll schrittweise wachsen. Dabei prüft das Unternehmen, wie die Fahrzeuge eingesetzt werden, wie gut der Dienst arbeitet und wie die Flotte verwaltet wird."
+  },
+  {
+   "titel": "X Square Robot præsenterer servicerobotten XCOCOBOT til hoteller og plejecentre",
+   "text": "X Square Robot har ifølge egne oplysninger præsenteret servicerobotten XCOCOBOT. Den er beregnet til hoteller, servicelejligheder og plejeinstitutioner. Den kører på fire hjul, som kan styres og kan køre sidelæns. Ifølge virksomheden måler den 490 x 550 x 323 millimeter og kan passere en dør på 60 centimeter i bredden. Hånden kan nå op i en højde på 1,8 meter. Én arm kan bære 3 kilo, og begge arme sammen kan bære 6 kilo. Som standard har den en G-griber. Som ekstraudstyr fås en tre-fingret hånd med 9 bevægelsesmuligheder, hvoraf 8 er motoriserede. Grundmodellen hedder WALL-B og kører på en kunstig intelligens, der lærer syn, sprog og bevægelse samtidig. Ifølge producenten er den under 50 decibel lydsvag, og batteriet holder over 4 timer.",
+   "art": "Humanoide",
+   "bild": "start",
+   "original": "终于等到真·通用服务机器人！自变量发布「椰仔」，复杂生活场景也能丝滑干活",
+   "quelle": "ifanr",
+   "link": "https://www.ifanr.com/1703310",
+   "datum": "2026-12-22T05:01:05+00:00",
+   "de": "X Square Robot hat nach eigenen Angaben seinen Serviceroboter XCOCOBOT vorgestellt. Er ist für Hotels, Serviceapartments und Pflegeeinrichtungen gedacht. Er fährt auf vier Rädern, die sich lenken lassen und seitlich fahren können. Laut Firma misst er 490 mal 550 mal 323 Millimeter und passt durch eine 60 Zentimeter breite Tür. Seine Hand erreicht bis 1,8 Meter Höhe. Ein Arm trägt 3 Kilogramm, beide zusammen 6 Kilogramm. Serienmäßig hat er einen G-Greifer, optional eine Dreifingerhand mit 9 Bewegungsmöglichkeiten, davon 8 angetrieben. Er trägt das Grundmodell WALL-B, eine KI, die Sehen, Sprache und Bewegung gemeinsam lernt. Laut Hersteller bleibt er unter 50 Dezibel leise, und der Akku hält über 4 Stunden."
+  },
   {
    "titel": "IM Motors LS9 får testtilladelse til selvkørende kørsel i byen",
    "text": "Bilen IM Motors LS9 har ifølge IT Home fået en testtilladelse til automatisk kørsel på niveau L4 på bygader. Ved niveau L4 kører bilen i et afgrænset område uden at føreren griber ind. Modellen kom på markedet 17. december i fire varianter. Tre laser-sensorer (lidar) registrerer omgivelserne. En chip fra NVIDIA med 700 TOPS, en nøgletal for regnekraft, behandler dataene. En rækkeviddeforlænger, altså en lille motor, der producerer strøm til batteriet, supplerer drivlinjen. Versionen med tre motorer yder ifølge angivelsen 550 kilowatt og accelererer til 100 km/t på 3,9 sekunder. Prisen ved markedslancering ligger ifølge kilden på 319.800 til 369.800 yuan, med lanceringsfordele.",
