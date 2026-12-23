@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-23T11:50:11.614944+00:00",
+ "aktualisiert": "2026-12-23T11:54:34.409331+00:00",
  "meldungen": [
   {
    "titel": "Unitree-Roboter G1-D hilft beim Be- und Entladen in einer Autozulieferfabrik",
@@ -120,6 +120,16 @@
    "quelle": "Leiphone",
    "link": "https://www.leiphone.com/category/transportation/ZJBwdrMhikG8GhUm.html",
    "datum": "2026-12-22T08:34:00+00:00"
+  },
+  {
+   "titel": "Runder Tisch: Große Sprachmodell-Konzerne steigen in verkörperte KI ein",
+   "text": "Auf einem Podium diskutierten Vertreter mehrerer Robotik- und KI-Firmen, wie große Sprachmodell-Anbieter in verkörperte KI einsteigen (KI, die in einem Roboterkörper arbeitet). Laut den Teilnehmern bringen diese vor allem Sprachverständnis, Aufgabenplanung und Wissen ein, bauen aber keine Roboterkörper. Genannt werden die Modelle Astra, Faber und Skydive, die Bewegungen direkt aus einem Modell erzeugen sollen. Ein Vertreter von X Square Robot berichtet, dass sein Unternehmen Sortieraufgaben in der Logistik bereits im großen Maßstab einsetzt. Ein weiterer Teilnehmer schätzt, dass es noch zwei bis drei Jahre dauern kann, bis physische Aufgaben zuverlässig gelöst werden. Die Meinungen zum Wettbewerb gehen auseinander.",
+   "art": "KI und Chips",
+   "bild": "rechenzentrum",
+   "original": "专题圆桌：大模型巨头躬身入局，具身基模的挑战与机遇",
+   "quelle": "Leiphone",
+   "link": "https://www.leiphone.com/category/industrynews/dulffahLWHrqpBJp.html",
+   "datum": "2026-12-22T08:14:00+00:00"
   },
   {
    "titel": "XPENG öffnet Robotaxi-Dienst in Guangzhou für die Öffentlichkeit",

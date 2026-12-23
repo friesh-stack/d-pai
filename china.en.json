@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-23T11:50:11.614944+00:00",
+ "aktualisiert": "2026-12-23T11:54:34.409331+00:00",
  "meldungen": [
   {
    "titel": "Unitree G1-D robot helps load and unload parts at an auto supplier plant",
@@ -132,6 +132,17 @@
    "link": "https://www.leiphone.com/category/transportation/ZJBwdrMhikG8GhUm.html",
    "datum": "2026-12-22T08:34:00+00:00",
    "de": "Horizon Robotics und Xiangxing Jiqiren haben auf der Technologiekonferenz von Horizon eine Zusammenarbeit vereinbart. Ziel ist eine Plattform für fahrerlose Kleinfahrzeuge mit niedriger Geschwindigkeit, die nach Angaben der Partner der Stufe L4 entspricht, also ohne Eingreifen eines Menschen in einem festgelegten Bereich fährt. Die Lösung setzt auf einen einzelnen Chip vom Typ Journey 6M, der laut den Unternehmen mehrere bisher nötige Steuerrechner ersetzt. Dadurch sollen sich laut den Unternehmen die Zahl der Hardware-Bauteile, der Stromverbrauch und der Platzbedarf verringern. Die Plattform soll unterschiedliche Fahrzeugtypen tragen, etwa Shuttles, Lieferfahrzeuge oder Patrouillenfahrzeuge. Xiangxing Jiqiren gibt an, bereits 5000 vorläufige Bestellungen zu haben. Die Auslieferung in Serie ist für das erste Quartal 2027 (Januar bis März) geplant."
+  },
+  {
+   "titel": "Roundtable: Big language model companies move into embodied AI",
+   "text": "A panel of representatives from several robotics and AI companies discussed how large language model providers are entering embodied AI, meaning AI that works inside a robot body. According to the participants, these companies mainly contribute language understanding, task planning and knowledge, but they do not build robot bodies. The models Astra, Faber and Skydive were named, which are supposed to generate movements directly from a model. A representative of X Square Robot says the company already uses sorting tasks in logistics on a large scale. Another participant estimates it could still take two to three years before physical tasks are reliably solved. Opinions on the competition are split.",
+   "art": "KI und Chips",
+   "bild": "rechenzentrum",
+   "original": "专题圆桌：大模型巨头躬身入局，具身基模的挑战与机遇",
+   "quelle": "Leiphone",
+   "link": "https://www.leiphone.com/category/industrynews/dulffahLWHrqpBJp.html",
+   "datum": "2026-12-22T08:14:00+00:00",
+   "de": "Auf einem Podium diskutierten Vertreter mehrerer Robotik- und KI-Firmen, wie große Sprachmodell-Anbieter in verkörperte KI einsteigen (KI, die in einem Roboterkörper arbeitet). Laut den Teilnehmern bringen diese vor allem Sprachverständnis, Aufgabenplanung und Wissen ein, bauen aber keine Roboterkörper. Genannt werden die Modelle Astra, Faber und Skydive, die Bewegungen direkt aus einem Modell erzeugen sollen. Ein Vertreter von X Square Robot berichtet, dass sein Unternehmen Sortieraufgaben in der Logistik bereits im großen Maßstab einsetzt. Ein weiterer Teilnehmer schätzt, dass es noch zwei bis drei Jahre dauern kann, bis physische Aufgaben zuverlässig gelöst werden. Die Meinungen zum Wettbewerb gehen auseinander."
   },
   {
    "titel": "XPENG opens robotaxi service in Guangzhou to the public",

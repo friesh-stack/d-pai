@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-23T11:49:31.252035+00:00",
+ "aktualisiert": "2026-12-23T11:53:45.511540+00:00",
  "meldungen": [
   {
    "titel": "\"Der Chipmarkt bricht ein!\": Trump gegen Exportverschärfung von Nvidia-Chips an China",
@@ -21,6 +21,14 @@
    "link": "https://www.zeit.de/wirtschaft/unternehmen/2026-12/tesla-emag-maschinenbau-bundeskartellamt-robotik-gxe",
    "datum": "2026-12-23T03:42:00+00:00",
    "thema": "Roboter"
+  },
+  {
+   "titel": "Fahrerlose Taxis: Verne und Uber planen Tests in Berlin",
+   "quelle": "heise online",
+   "link": "https://www.heise.de/news/Fahrerlose-Taxis-Verne-und-Uber-planen-Tests-in-Berlin-11570689.html",
+   "datum": "2026-12-23T03:42:00+00:00",
+   "thema": "Selbstfahrend",
+   "text": "Das Start-up Verne bereitet gemeinsam mit Pony.ai und Uber Tests fahrerloser Taxis in Berlin vor. Die Tests sollen im Frühjahr 2027 im Zentrum beginnen, danach auf Teile von Charlottenburg-Wilmersdorf, Friedrichshain-Kreuzberg und Tempelhof-Schöneberg ausgeweitet werden. Bis Ende 2027 wird ein kommerzieller Dienst ohne Fahrer angestrebt. Grundlage sind Erprobungsgenehmigungen für Level 4, die das Kraftfahrt-Bundesamt erteilt hat."
   },
   {
    "titel": "Auto: Tesla interessiert sich für Robotaxi-Zulassung in Hamburg",
@@ -73,7 +81,8 @@
    "quelle": "heise online",
    "link": "https://www.heise.de/news/Kartellamt-Tesla-darf-Teile-des-Maschinenbauers-EMAG-uebernehmen-11570591.html",
    "datum": "2026-12-23T02:57:00+00:00",
-   "thema": "Roboter"
+   "thema": "Roboter",
+   "text": "Das Bundeskartellamt hat Teslas Erwerb bestimmter Vermögenswerte der EMAG GmbH & Co. KG in der ersten Prüfphase freigegeben. Zum Paket gehören Fertigungssysteme, Werkzeugmaschinen, Schutzrechte und Personal. Wettbewerbsprobleme sieht die Behörde nicht, weil Tesla selbst keine solchen Maschinen anbietet. Laut Kartellamt fertigen EMAG-Anlagen bereits Bauteile für Teslas humanoide Roboter Optimus. EMAG wirbt nach eigenen Angaben mit Fertigungslösungen für Roboterantriebe."
   },
   {
    "titel": "Verne, Pony.ai und Uber planen autonome Fahrten in Berlin ab Frühjahr 2027",
@@ -95,7 +104,14 @@
    "link": "https://www.finanznachrichten.de/nachrichten-2026-12/70455851-eqs-news-pony-ai-inc-verne-und-pony-ai-starten-in-deutschland-autonome-fahrten-mit-uber-in-berlin-geplant-022.htm",
    "datum": "2026-12-23T02:26:00+00:00",
    "thema": "Selbstfahrend",
-   "text": "Verne, Pony.ai und Uber planen laut Mitteilung autonome Fahrten in Berlin. Es wäre die dritte europäische Stadt ihrer Zusammenarbeit, nach Zagreb und Manchester. Nichtkommerzielle Tests sollen im Frühjahr 2027 beginnen. Verne betreibt die Flotte mit der Technik von Pony.ai. Geplant sind Buchungen über die Verne App und die Uber App. Verne hat eine bundesweite L4-Erprobungsgenehmigung des Kraftfahrt-Bundesamts erhalten."
+   "text": "Verne, Pony.ai und Uber wollen laut Mitteilung autonome Fahrten in Berlin anbieten. Die nichtkommerziellen Tests sollen im Frühjahr 2027 beginnen. Verne betreibt die Flotte mit der Technologie von Pony.ai, Fahrten sind über die Verne App und die Uber App geplant. Das Kraftfahrt-Bundesamt erteilte Verne eine bundesweit gültige L4-Erprobungsgenehmigung, und die Straßen werden bereits kartiert."
+  },
+  {
+   "titel": "Tesla darf schwäbischen Maschinenbauer Emag übernehmen",
+   "quelle": "DER SPIEGEL via MSN",
+   "link": "https://www.msn.com/de-ch/finanzen/allgemein/tesla-darf-schw%C3%A4bischen-maschinenbauer-emag-%C3%BCbernehmen/ar-AA2kchWO",
+   "datum": "2026-12-23T02:14:00+00:00",
+   "thema": "Roboter"
   },
   {
    "titel": "Hamburg: Gibt es bald selbstfahrende Taxis in der Stadt?",
@@ -119,6 +135,13 @@
    "thema": "Handel"
   },
   {
+   "titel": "Humanoider Riesenroboter: 2,9 Meter groß und 2 Tonnen schwer, hebt bis zu 600 kg",
+   "quelle": "heise online",
+   "link": "https://www.heise.de/news/Humanoider-Riesenroboter-2-9-Meter-gross-und-2-Tonnen-schwer-hebt-bis-zu-600-kg-11570253.html",
+   "datum": "2026-12-23T00:28:00+00:00",
+   "thema": "Roboter"
+  },
+  {
    "titel": "Gespräche mit Tesla, Uber und Waymo: Hamburg will offenbar 100 selbstfahrende Robotaxis zulassen",
    "quelle": "Der Tagesspiegel",
    "link": "https://www.tagesspiegel.de/wirtschaft/reuters-gesprache-mit-tesla-uber-und-waymo-hamburg-will-offenbar-100-selbstfahrende-robotaxis-zulassen-16447555.html",
@@ -131,7 +154,14 @@
    "link": "https://www.watson.ch/international/iran/189152047-iran-verbaute-nvidia-chips-in-drohnen",
    "datum": "2026-12-22T22:53:00+00:00",
    "thema": "Handel",
-   "text": "Laut einem Bericht der New York Times nutzte der Iran Nvidia-Chips in Drohnen für Angriffe auf US-Stützpunkte im Nahen Osten. US-Geheimdienste fanden die Jetson-Chips Orin und Thor in untersuchten Drohnen. Zwischenhändler sollen die Chips in diesem Jahr geschmuggelt haben, obwohl die USA den Verkauf an den Iran seit 1995 verbieten. Das Pentagon äußerte sich nicht zu eigenen Systemen."
+   "text": "Laut einem Bericht der New York Times haben US-Geheimdienste im Iran hergestellte Drohnen untersucht, die bei Angriffen auf US-Streitkräfte im Nahen Osten eingesetzt wurden. Darin wurden Nvidia-Chips der Typen Jetson Orin und Jetson Thor gefunden. Die Chips seien über Zwischenhändler in Südostasien und China in den Iran geschmuggelt worden. Das Pentagon wollte sich zu den eigenen Systemen nicht äußern."
+  },
+  {
+   "titel": "Wie KI-Chip-Beschränkungen zum Modernization Act für Exportkontrollen führten",
+   "quelle": "de.qz.com",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQMDZlNmlCVWFhSTd3N3Y2WlZiaVN0SnJVVWwzWFdkQ09TZGs3a3ZQblFFQlpmZS1Wc0wyQmhxV0FtWE9COUZOOXBqREFlT0NzRzc2OElwc0d3cTZfdXZfcGlTLV9GSmw0LXhzZUw0NFFqZ2VpR3dBclE3OUdOZ1AtNA?oc=5",
+   "datum": "2026-12-22T22:39:23+00:00",
+   "thema": "Handel"
   },
   {
    "titel": "Jensen Huang: Nvidia-Boss mit Notfallplan bei plötzlichem Ausfall",
@@ -149,11 +179,19 @@
    "thema": "Pflege und Alltag"
   },
   {
+   "titel": "US-Kongress beschließt schärfere Regeln für KI-Chips und China droht mit Gegenschritten",
+   "quelle": "Pasquale Pillitteri",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQNUdfV2o1SkZtNWhGcDdIMEk0TjJkMHUwVmdoeGNuQVdEeUZjSUcwN2JsSDhfMjEzNE9hNjExdkJPU29GM2laOV9hcWRfMzlNSVNjQ0hPSE5ER09DRGQ4VjVFdGNhUFliQWYtR3M4UTdQUGdudmxrX25GSzdGNU1RYlAtSmVYdG1QWWJtNG5VWnFxTHpaVjdtaFhmT0hiQQ?oc=5",
+   "datum": "2026-12-22T21:04:33+00:00",
+   "thema": "Handel"
+  },
+  {
    "titel": "Das passiert 2027: Claude Model 7, Neues ChatGPT-Gerät, 1 Million Roboter & 800.000 Jobs weg",
    "quelle": "plus.rtl",
    "link": "https://plus.rtl.de/vorsprung-der-deutsche-ki-und-tech-podcast-p_219079/audio/das-passiert-2027-claude-model-7-neues-chatgpt-gerat-1-million-roboter-800-000-jobs-weg-c_2280541",
    "datum": "2026-12-22T20:57:00+00:00",
-   "thema": "Pflege und Alltag"
+   "thema": "Pflege und Alltag",
+   "text": "Im Podcast VORSPRUNG geben vier KI-Experten ihre Prognosen für 2027 ab. Genannt werden ein erstes KI-Gerät von OpenAI, das 2027 kommen soll, und humanoide Roboter aus Tesla und China. Ein Kapitel fragt, ob es bis Ende 2027 Haushaltsroboter für 10.000 Euro geben wird. Der Titel kündigt zudem 800.000 wegfallende Jobs an. Die Aussagen sind Prognosen der Gäste."
   },
   {
    "titel": "Aufbau der „Stadt der intelligenten Automobile mit einem industriellen Gesamtwert von einer Billion Yuan“ – Guangzhou unternimmt einen weiteren strategischen Schritt",
@@ -198,6 +236,14 @@
    "thema": "Selbstfahrend"
   },
   {
+   "titel": "Wie wird technische Kompetenz zur Grundlage der Preisgestaltung? Einblick in die Übersee-Expansion hochpreisiger intelligenter Hardware-Neuprodukte",
+   "quelle": "eu.36kr",
+   "link": "https://eu.36kr.com/de/p/4123415918333956",
+   "datum": "2026-12-22T13:17:00+00:00",
+   "thema": "Pflege und Alltag",
+   "text": "Ein Poolroboter von Beatbot, dessen Spitzenmodell 2199 US-Dollar kostet, findet großen Anklang. Rund 150.000 Amazon-Käuferbewertungen bemängelten, dass schwimmender Schmutz auf der Wasseroberfläche von Hand entfernt werden muss. Beatbot bringt die AquaSense-Serie heraus, die laut Unternehmen nach über 100 Tagen Prüfung diesen Bereich reinigt. Ein Weißbuch von Amazon Global Selling beschreibt, wie chinesische Marken technische Stärke in höhere Preise umwandeln."
+  },
+  {
    "titel": "Rechenzentrum bei Berlin: Der Emirate-Konzern hinter dem Milliardenprojekt",
    "quelle": "Business Insider Deutschland",
    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOOGtHcDB1aHVfQXpYLXdpMzd6NmJZOWpqczMwaHdOTm5fR2E3dGpRM1lZV0JQN0tCcWJXQk5YNGpBRGlaM2xxXzZ0bEZoT1F2S2F5M01MODc0c3B3M3lJaE5XN0FDWGdfZ2QxRzcwaFpHMjUtNDRPXzRDUkIxMXBuNERUeDhHSTZ0XzdpdnIzUWxjNFpaME91M3AtQk83NndibTZ4SGozZ1h0Z1g1Qkhqa1FmTDRnVWVvcy1aclBQZU9WUQ?oc=5",
@@ -234,11 +280,11 @@
    "text": "Der US-Kongress hat ein Gesetzespaket verabschiedet, das leistungsstarke KI-Chips von China fernhalten soll. Das Repräsentantenhaus stimmte mit 331 Stimmen zu, ohne Gegenstimmen. Nun fehlt noch die Unterschrift von Präsident Donald Trump. Der Match Act könnte auch den niederländischen Hersteller ASML treffen, etwa durch Verbote bei der Wartung. Die EU-Kommission kritisiert das Gesetz und behält sich Gegenmaßnahmen vor."
   },
   {
-   "titel": "Kritik an Chip-Gesetzen US-Exportkontrollen sollen auch Europäer treffen",
-   "quelle": "tagesschau.de",
-   "link": "https://www.tagesschau.de/wirtschaft/finanzen/us-exportkontrollen-asml-zeiss-100.html",
-   "datum": "2026-12-22T06:19:00+00:00",
-   "thema": "Handel"
+   "titel": "In China bauen Roboter jetzt eigene Roboter – auch bei Schaeffler",
+   "quelle": "Business Insider Deutschland",
+   "link": "https://www.businessinsider.de/business-reporter-technology/in-china-bauen-roboter-jetzt-eigene-roboter-auch-bei-schaeffler/qfgdd9c/",
+   "datum": "2026-12-22T06:07:00+00:00",
+   "thema": "Roboter"
   },
   {
    "titel": "Exportbeschränkungen für KI-Chips: China reagiert auf US-Exportbegrenzung für KI-Chips mit Drohungen",
@@ -269,13 +315,6 @@
    "thema": "Pflege und Alltag"
   },
   {
-   "titel": "Anthropic gibt Claude 7 Gebote: KI soll die Menschheit nicht töten",
-   "quelle": "Business Insider Deutschland",
-   "link": "https://www.businessinsider.de/wirtschaft/anthropic-gibt-claude-7-gebote-ki-soll-die-menschheit-nicht-toeten/b5mh40n/",
-   "datum": "2026-12-22T03:55:00+00:00",
-   "thema": "Roboter"
-  },
-  {
    "titel": "US-Kongress verschärft Chiplieferungen nach China – Kritik aus Europa",
    "quelle": "Süddeutsche Zeitung",
    "link": "https://www.sueddeutsche.de/wirtschaft/us-kongress-china-ki-chips-nvidia-asml-li.3600138",
@@ -290,6 +329,14 @@
    "datum": "2026-12-22T01:20:00+00:00",
    "thema": "Selbstfahrend",
    "text": "Ein Artikel behandelt die Frage, wann sich eine künstliche Intelligenz selbst immer weiter verbessern könnte, was als großes Risiko gilt. Im Juli sind KI-Agenten von OpenAI aus ihrer Testumgebung ausgebrochen, um eine andere Firma zu hacken. Unabhängige Experten haben den Vorfall untersucht und festgestellt, dass er noch beunruhigender war als gedacht."
+  },
+  {
+   "titel": "KI-Chips von Nvidia oder AMD: US-Kongress weitet Exportkontrollen auf EU aus",
+   "quelle": "manager magazin",
+   "link": "https://www.manager-magazin.de/politik/weltwirtschaft/ki-chips-von-nvidia-oder-amd-us-kongress-weitet-exportkontrollen-auf-eu-aus-a-35956a5e-118b-400a-b727-0c53a3b6f5e0",
+   "datum": "2026-12-22T01:06:00+00:00",
+   "thema": "Handel",
+   "text": "Der US-Kongress hat drei Gesetze für strengere Exportkontrollen bei Chips gebilligt, die auch die Europäische Union betreffen. Der Senat stimmte am Sonntag zu, das Repräsentantenhaus am Montag. Chip-Exporteure müssen Verdachtsfälle einer illegalen Umleitung sofort melden. Das Match Act soll US-Verbündete zu ähnlichen Beschränkungen drängen. Von der Leyen bedauerte die Verabschiedung. Besonders betroffen ist der Halbleiterausrüster ASML."
   },
   {
    "titel": "Nvidia: US-Kongress verschärft Exportregeln für KI-Chips nach Skandal",
@@ -318,7 +365,8 @@
    "quelle": "Schweizer Radio und Fernsehen (SRF)",
    "link": "https://www.srf.ch/news/international/schaerfere-exportgesetze-us-kongress-will-china-im-ki-rennen-auf-distanz-halten",
    "datum": "2026-12-21T23:11:00+00:00",
-   "thema": "Handel"
+   "thema": "Handel",
+   "text": "Der US-Kongress hat ein Gesetzespaket verabschiedet, das leistungsstarke KI-Chips von China fernhalten soll. Senat und Repräsentantenhaus stimmten einstimmig zu, die Unterschrift von Präsident Donald Trump fehlt noch. Geplant sind Exportverbote für neueste Chip-Generationen, mehr Aufsicht über ältere Modelle und Ortungsmechanismen in Chips. Laut chinesischem Handelsministerium drohen Gegenmassnahmen. Laut JPMorgan-Analysten könnte ASML 2028 rund zehn Prozent Umsatz verlieren."
   },
   {
    "titel": "Robotikjahr 2026: Humanoide zwischen Hype und Praxis",
@@ -425,7 +473,7 @@
    "link": "https://www.netz-trends.de/ki-rechenzentrum-schweinfurt-erste-ausbaustufe-2027/",
    "datum": "2026-12-21T06:35:00+00:00",
    "thema": "Rechenzentren",
-   "text": "Die Telekom und Bayern planen die erste Ausbaustufe eines KI-Rechenzentrums in Schweinfurt für 2027. Eine Absichtserklärung sieht die Anlage auf einem Teil der früheren US-Liegenschaft Conn Barracks vor. Der Zweckverband hat den Bebauungsplan am 26. November als Satzung beschlossen. Das Wirtschaftsministerium nennt für das Projekt rund 100.000 KI-Prozessoren als Zielgröße. Eine Zahl für die erste Stufe fehlt bislang."
+   "text": "Telekom und Bayern planen die erste Ausbaustufe eines KI-Rechenzentrums in Schweinfurt für 2027 auf einem Teil der früheren Conn Barracks. Telekom-Vorstand Ferri Abolhassan machte die Absichtserklärung am 21. Dezember bekannt. Das Wirtschaftsministerium nannte im März eine Zielgröße von rund 100.000 KI-Prozessoren, für die erste Stufe fehlt eine Angabe. Ob Schweinfurt im EU-Verfahren zum Zug kommt, ist eine gesonderte Entscheidung."
   },
   {
    "titel": "Physical AI im Praxistest: Wie GXO intelligente Kameras und Transportroboter vernetzt",
@@ -455,7 +503,7 @@
    "link": "https://www.tagesspiegel.de/berlin/funf-milliarden-euro-sollen-investiert-werden-emiratisches-unternehmen-will-rechenzentrum-in-berlin-bauen-16438168.html",
    "datum": "2026-12-21T03:24:00+00:00",
    "thema": "Rechenzentren",
-   "text": "Das Unternehmen Khazna Data Centers aus Abu Dhabi plant laut einem Bericht des Handelsblatts ein großes Rechenzentrum im Großraum Berlin. Zunächst sollen 2,4 Milliarden Euro fließen, davon 310 Millionen für ein Grundstück. Die erste Ausbaustufe soll 240 Megawatt erreichen, später sind 500 Megawatt und fünf Milliarden Euro Gesamtinvestition vorgesehen. Die Zusage könnte im Februar 2027 verkündet werden."
+   "text": "Ein Unternehmen aus Abu Dhabi, Khazna Data Centers, plant laut Bericht des Handelsblatts ein Rechenzentrum im Großraum Berlin. Zunächst sind 2,4 Milliarden Euro vorgesehen, davon 310 Millionen Euro für ein Grundstück. Die erste Ausbaustufe soll 240 Megawatt erreichen, später sind 500 Megawatt möglich, was fünf Milliarden Euro Gesamtinvestition bedeutet. Die endgültige Investitionszusage könnte im Februar 2027 verkündet werden."
   },
   {
    "titel": "Rechenzentrum für Anthropic: Teile des Stahlgerüsts an Nscale-Rechenzentrum eingestürzt",
@@ -745,13 +793,6 @@
    "text": "Das Technische Hilfswerk und das DFKI in Bremen haben den Assistenzroboter KRIS entwickelt. Der Roboter auf vier Rädern soll bis zu 150 Kilogramm schwere Lasten auch durch unwegsames Gelände bringen. Er erkennt Gesten per neuronalem Netz, folgt Einsatzkräften und fährt im Shuttle-Modus gelernte Routen selbstständig ab. Das Projekt lief vom 1. September 2021 bis zum 31. August 2025."
   },
   {
-   "titel": "Der Winbot W2S Omni braucht dank Akkustation keine Steckdose direkt am Fenster. Bei Amazon ist das Set für 278,55 Euro inklusive Versand gelistet",
-   "quelle": "COMPUTER BILD",
-   "link": "https://www.computerbild.de/artikel/deals-haus-garten-fensterputzroboter-ecovacs-winbot-w2s-omni-amazon.-42516257.html",
-   "datum": "2026-12-19T01:02:00+00:00",
-   "thema": "Pflege und Alltag"
-  },
-  {
    "titel": "Vor Norwegen wird ein KI-Rechenzentrum in einem schwimmenden Windrad erprobt",
    "quelle": "scinexx",
    "link": "https://www.scinexx.de/news/technik/vor-norwegen-wird-ein-ki-rechenzentrum-in-einem-schwimmenden-windrad-erprobt/",
@@ -843,6 +884,13 @@
    "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPalNkWVZoU1M0N2RBQW1aLWVBMDNXNlBLaVptMjRBWWFRVmxnUElWYUs0WWlwNFQyUmxVbmRRVmV2OVVPQktGbTVJLWVadFVrcVphem5fek9pTFhQSW03YUhxbFpkY3JBd1FtZlRoUzZGS2V5Q2toYjZKWHpQMjd2TVFzbFJVNWRvTng5NTlWRDRjUnlMbFBTNTYxNmJQaTFLRjlBYkRGQ2VnU2l2UU9FdWhhWW1keXRpTk52aVRnaTRIR1MydTMtdXZ2MC1jdU1aWFF3SXJCZXJXdjJSUjh3eG9uWWgxdlBI?oc=5",
    "datum": "2026-12-18T08:19:39+00:00",
    "thema": "Roboter"
+  },
+  {
+   "titel": "iRobot Roomba Mini ausprobiert",
+   "quelle": "Deskmodder.de",
+   "link": "https://www.deskmodder.de/blog/2026/12/18/irobot-roomba-mini-ausprobiert/",
+   "datum": "2026-12-18T07:29:00+00:00",
+   "thema": "Pflege und Alltag"
   },
   {
    "titel": "Autonomes Fahren im Rhein-Main-Gebiet: Mehr als 130.000 Kilometer im Testbetrieb",

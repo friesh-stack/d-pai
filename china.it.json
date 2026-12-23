@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-23T11:50:11.614944+00:00",
+ "aktualisiert": "2026-12-23T11:54:34.409331+00:00",
  "meldungen": [
   {
    "titel": "Il robot Unitree G1-D carica e scarica pezzi in una fabbrica di componenti auto",
@@ -132,6 +132,17 @@
    "link": "https://www.leiphone.com/category/transportation/ZJBwdrMhikG8GhUm.html",
    "datum": "2026-12-22T08:34:00+00:00",
    "de": "Horizon Robotics und Xiangxing Jiqiren haben auf der Technologiekonferenz von Horizon eine Zusammenarbeit vereinbart. Ziel ist eine Plattform für fahrerlose Kleinfahrzeuge mit niedriger Geschwindigkeit, die nach Angaben der Partner der Stufe L4 entspricht, also ohne Eingreifen eines Menschen in einem festgelegten Bereich fährt. Die Lösung setzt auf einen einzelnen Chip vom Typ Journey 6M, der laut den Unternehmen mehrere bisher nötige Steuerrechner ersetzt. Dadurch sollen sich laut den Unternehmen die Zahl der Hardware-Bauteile, der Stromverbrauch und der Platzbedarf verringern. Die Plattform soll unterschiedliche Fahrzeugtypen tragen, etwa Shuttles, Lieferfahrzeuge oder Patrouillenfahrzeuge. Xiangxing Jiqiren gibt an, bereits 5000 vorläufige Bestellungen zu haben. Die Auslieferung in Serie ist für das erste Quartal 2027 (Januar bis März) geplant."
+  },
+  {
+   "titel": "Tavola rotonda: i grandi produttori di modelli linguistici entrano nell'IA incarnata",
+   "text": "Durante una tavola rotonda, rappresentanti di diverse aziende di robotica e IA hanno discusso di come i grandi fornitori di modelli linguistici stiano entrando nell'IA incarnata (l'IA che opera in un corpo robotico). Secondo i partecipanti, questi operatori apportano soprattutto la comprensione del linguaggio, la pianificazione dei compiti e le conoscenze, ma non costruiscono corpi robotici. Vengono citati i modelli Astra, Faber e Skydive, che dovrebbero generare direttamente i movimenti da un modello. Un rappresentante di X Square Robot riferisce che la sua azienda utilizza già su larga scala compiti di smistamento nella logistica. Un altro partecipante stima che possano servire ancora due o tre anni prima che i compiti fisici vengano risolti in modo affidabile. Le opinioni sulla concorrenza divergono.",
+   "art": "KI und Chips",
+   "bild": "rechenzentrum",
+   "original": "专题圆桌：大模型巨头躬身入局，具身基模的挑战与机遇",
+   "quelle": "Leiphone",
+   "link": "https://www.leiphone.com/category/industrynews/dulffahLWHrqpBJp.html",
+   "datum": "2026-12-22T08:14:00+00:00",
+   "de": "Auf einem Podium diskutierten Vertreter mehrerer Robotik- und KI-Firmen, wie große Sprachmodell-Anbieter in verkörperte KI einsteigen (KI, die in einem Roboterkörper arbeitet). Laut den Teilnehmern bringen diese vor allem Sprachverständnis, Aufgabenplanung und Wissen ein, bauen aber keine Roboterkörper. Genannt werden die Modelle Astra, Faber und Skydive, die Bewegungen direkt aus einem Modell erzeugen sollen. Ein Vertreter von X Square Robot berichtet, dass sein Unternehmen Sortieraufgaben in der Logistik bereits im großen Maßstab einsetzt. Ein weiterer Teilnehmer schätzt, dass es noch zwei bis drei Jahre dauern kann, bis physische Aufgaben zuverlässig gelöst werden. Die Meinungen zum Wettbewerb gehen auseinander."
   },
   {
    "titel": "XPENG apre al pubblico il suo servizio di robotaxi a Guangzhou",
