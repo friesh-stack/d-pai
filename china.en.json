@@ -1,6 +1,105 @@
 {
- "aktualisiert": "2026-12-22T12:05:29.670166+00:00",
+ "aktualisiert": "2026-12-23T11:50:11.614944+00:00",
  "meldungen": [
+  {
+   "titel": "Unitree G1-D robot helps load and unload parts at an auto supplier plant",
+   "text": "The manufacturer Unitree has deployed its G1-D dual-arm robot at an auto parts supplier factory, where it helps load and unload various workpieces. A program sets the work steps, while the robot's own AI model handles gripping and alignment. A gripper checks measurements to see whether a part is held securely, and if not, the robot tries again. Switching to new workpieces should require only a small amount of additional data. Each arm has seven joint axes. The column and waist allow a vertical working range of 0 to 2 meters. Depending on the component, the robot uses either a two-finger gripper or a dexterous hand. According to the company, accuracy, speed and service life largely meet requirements in pilot tests.",
+   "art": "Humanoide",
+   "bild": "apollo",
+   "original": "宇树 G1-D 双臂人形机器人在汽配产线落地，承担多个工件上料与下料作业",
+   "quelle": "IT之家",
+   "link": "https://www.ithome.com/1/046/462.htm",
+   "datum": "2026-12-23T10:36:26+00:00",
+   "de": "Der Hersteller Unitree hat seinen Zweiarm-Roboter G1-D in einer Autozulieferfabrik eingesetzt. Dort hilft er beim Auf- und Abladen verschiedener Werkstücke. Ein Programm legt die Arbeitsschritte fest, ein eigenes KI-Modell übernimmt Greifen und Ausrichten. Ein Greifer prüft über Messwerte, ob ein Teil sicher hält, sonst greift der Roboter neu. Beim Wechsel auf neue Werkstücke sollen nur wenige zusätzliche Daten nötig sein. Jeder Arm hat sieben Gelenkachsen. Säule und Taille ermöglichen senkrecht einen Arbeitsbereich von 0 bis 2 Metern. Je nach Bauteil gibt es Zweifingergreifer oder eine geschickte Hand. Laut Firma erfüllen Genauigkeit, Tempo und Lebensdauer die Anforderungen in den Pilottests weitgehend."
+  },
+  {
+   "titel": "Eight agencies set rules for greater private sector role in major state projects",
+   "text": "According to IT Home, China's National Development and Reform Commission published a notice on December 22. Under it, eight agencies jointly adopted an implementation plan meant to permanently govern private companies' participation in major state projects. The plan calls for equal treatment, fair competition and equal protection, and unlawful barriers are prohibited. Companies will also be allowed to propose major projects themselves. The named areas include artificial intelligence, integrated circuits, embodied intelligence, meaning AI in physical machines such as robots, and biological manufacturing. Private firms should also take part in railways, roads, airports, water supply and energy facilities. The text names six networks for the five-year plan, including power grids and computing networks.",
+   "art": "Regeln",
+   "bild": "netz",
+   "original": "八部门：支持民营企业主动谋划发起人工智能、集成电路、具身智能、生物制造等领域重大项目",
+   "quelle": "IT之家",
+   "link": "https://www.ithome.com/1/046/362.htm",
+   "datum": "2026-12-23T08:30:08+00:00",
+   "de": "Laut IT Home hat die Nationale Entwicklungs- und Reformkommission am 22. Dezember eine Bekanntmachung veröffentlicht. Demnach haben acht Behörden gemeinsam einen Umsetzungsplan beschlossen, der die Beteiligung privater Unternehmen an großen staatlichen Projekten dauerhaft regeln soll. Vorgesehen sind gleiche Behandlung, fairer Wettbewerb und gleicher Schutz, unzulässige Hürden sind verboten. Firmen dürfen künftig auch selbst große Projekte vorschlagen. Genannt werden Künstliche Intelligenz, integrierte Schaltkreise, verkörperte Intelligenz, also KI in physischen Maschinen wie Robotern, und biologische Fertigung. Außerdem sollen private Betriebe bei Eisenbahnen, Straßen, Flughäfen, Wasserversorgung und Energieanlagen mitwirken. Im Fünfjahresplan nennt der Text sechs Netze, darunter Stromnetze und Rechennetze."
+  },
+  {
+   "titel": "Second generation of Honor Robot Phone reportedly in development",
+   "text": "A blogger told IT Home that a second generation of the Honor Robot Phone is also being worked on. The launch is tentatively set for the second quarter of next year. The information comes from the blogger. The first generation was unveiled on August 12. It was developed with ARRI, a maker of film cameras, and uses Qualcomm's Snapdragon 8 Elite Gen5 chip. According to the report, the battery has 7,060 mAh, and pricing starts at 9,999 yuan. In June, Honor said the first generation can withstand falls at flagship levels, and there is still room to improve water resistance. The company plans to keep improving protection against water, dust and drops.",
+   "art": "KI und Chips",
+   "bild": "werkbank",
+   "original": "消息称荣耀 Robot Phone 手机二代也在做，暂定明年 Q2 登场",
+   "quelle": "IT之家",
+   "link": "https://www.ithome.com/1/046/353.htm",
+   "datum": "2026-12-23T08:16:10+00:00",
+   "de": "Ein Blogger hat laut IT Home angegeben, dass auch an einer zweiten Generation des Honor Robot Phone gearbeitet wird. Der Termin sei vorläufig für das zweite Quartal des kommenden Jahres angesetzt. Die Angabe stammt vom Blogger. Die erste Generation wurde am 12. August vorgestellt. Sie entstand in Zusammenarbeit mit ARRI, einem Hersteller von Filmkameras, und nutzt den Chip Snapdragon 8 Elite Gen5 von Qualcomm. Der Akku hat laut Bericht 7060 mAh, der Preis beginnt bei 9.999 Yuan. Honor erklärte im Juni, die erste Generation halte Stürze auf Flaggschiff-Niveau aus, beim Schutz gegen Wasser gebe es noch Spielraum. Der Hersteller will den Schutz gegen Wasser, Staub und Stürze laufend verbessern."
+  },
+  {
+   "titel": "Coal trucks in Ordos run in convoy: one driver up front, none in the rest",
+   "text": "Kaer Dongli runs convoys of coal trucks in Ordos, China. A driver sits in the lead truck, and the trucks behind it have no one in the cab. They use a Level 4 driving system, which drives within a defined area without human intervention. According to the company, one person oversees two vehicles. Between the mine and the power plant, there is demand for about 400 truck trips per day. According to the company, operations have been running continuously and on a paid basis since May 2025. The fleet has grown from a few trucks to several hundred across six regions. In total, the company says the trucks have driven about 10 million kilometers using automated driving. The company also says profit margins could rise by 10 to 18 percentage points compared with trips driven by humans.",
+   "art": "Selbstfahrend",
+   "bild": "lkw",
+   "original": "卡尔动力韦峻青：日均“真无人”里程过万公里，才是Robotruck商业化的起点",
+   "quelle": "TMTPost",
+   "link": "https://www.tmtpost.com/8250515.html",
+   "datum": "2026-12-23T07:34:46+00:00",
+   "de": "Das Unternehmen Kaer Dongli fährt in Ordos in China Kohle-Lkw im Konvoi. Vorne sitzt ein Fahrer, hinter ihm fahren Lkw ohne Personen im Führerhaus. Sie nutzen ein Fahrsystem der Stufe L4, das in einem festgelegten Gebiet ohne Eingriff eines Menschen fährt. Nach Firmenangaben kommt ein Mensch auf zwei Fahrzeuge. Zwischen Mine und Kraftwerk gibt es einen Bedarf von rund 400 Lkw-Fahrten pro Tag. Seit Mai 2025 läuft der Betrieb laut Unternehmen dauerhaft und gegen Bezahlung. Die Flotte wuchs von wenigen auf mehrere hundert Lkw in sechs Regionen. Insgesamt sind laut Firma rund zehn Millionen Kilometer mit automatischem Fahren gefahren. Das Unternehmen sagt außerdem, die Gewinnspanne könne gegenüber Fahrten mit Menschen um zehn bis 18 Prozentpunkte steigen."
+  },
+  {
+   "titel": "Booster Robotics opens presales for BOOSTER 1 home robot",
+   "text": "Booster Robotics has opened presales for the BOOSTER 1, according to the company. The humanlike robot is designed as a companion for everyday life at home. A deposit of 99 yuan will later be credited toward the purchase price of 4,099 yuan. The company has not yet announced a sales price. According to the company, the robot is 95 centimeters tall and weighs 15 kilograms. It has 23 degrees of freedom, meaning individual movable joints in its body. A screen serves as its face to show expressions, and two cameras help it perceive its surroundings. According to the company, it stores memories of individual family members, follows people and steps around obstacles on its own. In a demonstration video, it charges itself at a chair-shaped station. Compared with the K1 Explorer Edition, it is lighter and has one more degree of freedom.",
+   "art": "Humanoide",
+   "bild": "vorstadt",
+   "original": "Booster Robotics Opens Presale for BOOSTER 1 Home Companion Humanoid Robot",
+   "quelle": "Pandaily",
+   "link": "https://pandaily.com/booster-robotics-booster-1-home-companion-humanoid-robot-presale",
+   "datum": "2026-12-23T06:58:04+00:00",
+   "de": "Booster Robotics hat nach eigenen Angaben den Vorverkauf für BOOSTER 1 gestartet, einen menschenähnlichen Roboter für Gesellschaft und Alltag zu Hause. Eine Anzahlung von 99 Yuan wird später auf den Kaufpreis von 4.099 Yuan angerechnet. Einen Verkaufspreis nennt das Unternehmen bisher nicht. Laut Firma ist der Roboter 95 Zentimeter groß, wiegt 15 Kilogramm und hat 23 Freiheitsgrade, also einzelne bewegliche Achsen im Körper. Ein Bildschirm als Gesicht zeigt Mimik, zwei Kameras helfen bei der Wahrnehmung. Er speichert laut Firma Erinnerungen an einzelne Familienmitglieder, folgt Personen und weicht Hindernissen selbstständig aus. In einem Demonstrationsvideo lädt er sich selbst an einer sitzförmigen Station auf. Gegenüber der K1-Explorer-Edition ist er leichter und hat einen Freiheitsgrad mehr."
+  },
+  {
+   "titel": "Style3D adds fabric and rigid body simulation to Newton",
+   "text": "Style3D has expanded its physics simulator SolverStyle3D for Newton, according to the company. Newton is software for simulating robots. The new feature lets fabrics and rigid bodies transfer forces to each other. Developers can use it to build training scenes, such as a robot arm lifting a bag holding five apples. The simulation calculates how the bag deforms and how the apples roll. Newton was launched by NVIDIA, Google DeepMind and Disney Research and combines several computing methods, known as solvers. Style3D developed the fabric component. The extension also calculates rigid bodies, bulk materials and robot joints, including in multiple scenes at the same time. According to the company, part of the technology behind Galbot's robot, which folds clothes, comes from Style3D.",
+   "art": "KI und Chips",
+   "bild": "netz",
+   "original": "凌迪科技升级Newton仿真求解器，让机器人在仿真中学会对付柔软物体",
+   "quelle": "Leiphone",
+   "link": "https://www.leiphone.com/category/industrynews/J1mJ1VcyYEcJftVh.html",
+   "datum": "2026-12-23T06:37:00+00:00",
+   "de": "Style3D hat nach eigenen Angaben seinen Physiksimulator SolverStyle3D für Newton erweitert, eine Software zur Simulation von Robotern. Neu ist, dass Stoffe und starre Körper sich gegenseitig Kräfte übertragen. Entwickler können damit Trainingsszenen bauen, etwa einen Roboterarm, der einen Beutel mit fünf Äpfeln hebt. Berechnet werden die Verformung des Beutels und das Rollen der Äpfel. Newton wurde von NVIDIA, Google DeepMind und Disney Research angestoßen und bündelt mehrere Rechenverfahren, sogenannte Solver. Style3D entwickelte dort den Teil für Stoffe. Zusätzlich berechnet die Erweiterung starre Körper, Schüttgut und Robotergelenke, auch parallel in mehreren Szenen. Laut Firma stammt ein Teil der Technik des Galbot-Roboters, der Kleidung faltet, von Style3D."
+  },
+  {
+   "titel": "Zeroth sells Wali companion robot with Disney license for 12,888 yuan",
+   "text": "The company Zeroth, a brand of Lexiang Keji, is launching the Wali companion robot with an official license from the Disney film Wall-E. It costs 12,888 yuan and is available now. According to the manufacturer, Wali is 383 mm wide, 328 mm long and 419 mm tall, and weighs 9.5 kg. It has a 2D laser scanner, a wide-angle camera, a distance sensor and 13 individually movable joints. Wali does not speak human language. It only makes sounds from the film's original language, which an app translates. The maker says it can detect obstacles and recharge itself, and that it is meant to help keep children and pets from getting hurt. It is intended as a collectible and companion, not a household helper.",
+   "art": "Humanoide",
+   "bild": "p_t1",
+   "original": "定价 12888 元，元点把迪士尼「瓦力」搬进现实，这次机器人不急着帮你干活",
+   "quelle": "ifanr",
+   "link": "https://www.ifanr.com/1703809",
+   "datum": "2026-12-23T01:13:19+00:00",
+   "de": "Das Unternehmen Zeroth, eine Marke von Lexiang Keji, bringt den Begleitroboter Wali mit offizieller Lizenz zum Disney-Film Wall-E auf den Markt. Er kostet 12.888 Yuan und ist ab sofort erhältlich. Laut Hersteller ist Wali 383 mm breit, 328 mm lang, 419 mm hoch und wiegt 9,5 kg. Er hat einen 2D-Laserscanner, eine Weitwinkelkamera, einen Abstandssensor und 13 einzeln bewegliche Gelenke. Wali spricht keine menschliche Sprache, sondern gibt nur Laute aus der Originalsprache des Films aus, die eine App übersetzt. Laut Herstellerangaben erkennt er Hindernisse, lädt sich selbst auf und soll helfen, dass Kinder und Haustiere nicht verletzt werden. Er ist als Sammlerstück und Begleiter gedacht, nicht als Haushaltshelfer."
+  },
+  {
+   "titel": "Chinese party journal calls for legal framework for robots and AI",
+   "text": "The Communist Party journal Study Times, published by the Central Party School of the Communist Party of China, calls in a commentary for stricter safety rules and clear liability rules for robots and AI systems. The piece was written by a vice president of Fudan University and ran last week. The author says key safety technology and testing methods for embodied AI are lagging behind progress in AI models, in robot performance and in real-world use. Embodied AI refers to systems that connect AI software to a physical body, such as robots. The author cites collisions, falls and operating errors as possible damage that is hard to reverse. Background: Beijing is moving toward its first comprehensive AI law.",
+   "art": "Regeln",
+   "bild": "halle",
+   "original": "China needs legal framework for robots, embodied AI, party journal says",
+   "quelle": "South China Morning Post",
+   "link": "https://www.scmp.com/tech/tech-trends/article/3379002/china-needs-legal-framework-robots-embodied-ai-party-journal-says",
+   "datum": "2026-12-22T13:00:13+00:00",
+   "de": "Die Parteizeitschrift Study Times, herausgegeben von der Zentralen Parteischule der Kommunistischen Partei Chinas, fordert in einem Kommentar strengere Sicherheitsregeln und klare Regeln dafür, wer bei Schäden haftet, für Roboter und KI-Systeme. Der Beitrag stammt von einem Vizepräsidenten der Fudan University und erschien vergangene Woche. Laut dem Autor hinken wichtige Sicherheitstechnik und Prüfverfahren für KI mit physischem Körper dem Fortschritt hinterher: bei den KI-Modellen, bei der Leistung der Roboter und beim realen Einsatz. Gemeint sind Systeme, die KI-Software mit einem physischen Körper verbinden, etwa Roboter. Der Autor nennt Zusammenstöße, Stürze und Bedienfehler als mögliche Schäden, die sich kaum rückgängig machen lassen. Hintergrund: Peking steuert auf ein erstes umfassendes KI-Gesetz zu."
+  },
+  {
+   "titel": "DeepRoute.ai starts robotaxi trial run in Shenzhen with production cars",
+   "text": "DeepRoute.ai has launched a trial run in Shenzhen with a new generation of self-driving taxis, known as robotaxis. The vehicles are based on production cars rather than modified cars that rely on highly precise maps. According to the company, its driver assistance system is already installed in more than 650,000 cars across more than 25 models. The company names partnerships with Great Wall Motor, Leapmotor and Geely. According to the company, the robotaxi and the driver assistance system use the same technology, and simpler maps are meant to lower costs. A forecast by Frost & Sullivan expects the global robotaxi market to reach $66.6 billion US by 2030, with $39 billion of that in China. The company is also pushing ahead with plans in Europe, Japan, Korea, Vietnam, the United Arab Emirates, Saudi Arabia, Kazakhstan and Australia.",
+   "art": "Selbstfahrend",
+   "bild": "robotaxi",
+   "original": "元戎新一代Robotaxi启动示范运营，规模化量产优势加速拓展全球市场",
+   "quelle": "Leiphone",
+   "link": "https://www.leiphone.com/category/transportation/i5QMeo7hWn3XDLOF.html",
+   "datum": "2026-12-22T10:55:00+00:00",
+   "de": "DeepRoute.ai hat in Shenzhen einen Probebetrieb mit einer neuen Generation selbstfahrender Taxis gestartet, sogenannten Robotaxis. Die Fahrzeuge basieren auf Serienautos und nicht auf umgebauten Wagen mit hochgenauen Karten. Nach Firmenangaben steckt die Fahrhilfe des Unternehmens bereits in über 650.000 Autos, in mehr als 25 Modellen. Genannt werden Partnerschaften mit Great Wall Motor, Leapmotor und Geely. Robotaxi und Fahrhilfe nutzen laut Unternehmen eine gemeinsame Technik, und einfachere Karten sollen die Kosten senken. Eine Prognose von Frost & Sullivan erwartet bis 2030 einen weltweiten Robotaxi-Markt von 66,6 Milliarden US-Dollar, davon 39 Milliarden in China. Außerdem treibt das Unternehmen Pläne in Europa, Japan, Korea, Vietnam, den Vereinigten Arabischen Emiraten, Saudi-Arabien, Kasachstan und Australien voran."
+  },
   {
    "titel": "Horizon Robotics unveils models for robots that run on the device",
    "text": "Horizon Robotics unveiled new models for robots that run directly on the device at its technology conference. According to the company, the system has three layers: task planning, motion sequences, and fast control of the whole body. HoloMotion-1 has 0.4 billion parameters and runs at 300 Hertz. Only parts of the network are active at any given time. For one motion model, performance dropped only slightly, from 76.78 to 75.92 points, when the number of control points fell from 14 to 5, the company said. Running on the device takes 6.4 milliseconds. HWM combines understanding, prediction and action. When following instructions for future prediction, it reached 90.56 percent.",
