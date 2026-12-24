@@ -1,6 +1,39 @@
 {
- "aktualisiert": "2026-12-23T11:54:34.409331+00:00",
+ "aktualisiert": "2026-12-24T11:56:59.521525+00:00",
  "meldungen": [
+  {
+   "titel": "Moonshot AI opbygger team for fysisk KI og tester robotarme",
+   "text": "Den kinesiske KI-udvikler Moonshot AI, bag chatbotten Kimi, har ifølge LatePost opbygget et forskningsteam for fysisk KI. Der er tale om KI-systemer, som arbejder i en robotkrop. Kerneteamet tæller omkring 10 personer, og mange af dem kommer fra et team, der arbejder med tekst-, billed- og lydmodeller. Virksomheden har anskaffet robotarme, en 3D-printer og et eget testlokale. Her undersøger den, om en generel sprogmodel kan styre robotarme, for eksempel når de skriver eller flytter genstande. Træningsdata skal komme fra computersimuleringer og fra optagelser af rigtige robotter. En ny forsker har tidligere arbejdet med styringsprogrammer til avancerede robothænder. Ifølge en tidligere rapport fra magasinet Caijing søger virksomheden i det stille målrettet efter fagfolk med erfaring fra rigtige robotter.",
+   "art": "KI und Chips",
+   "bild": "labor",
+   "original": "消息称月之暗面 Kimi 组建团队探索具身智能，舞肌前算法研究员加盟",
+   "quelle": "IT之家",
+   "link": "https://www.ithome.com/1/047/100.htm",
+   "datum": "2026-12-24T10:25:42+00:00",
+   "de": "Der chinesische KI-Entwickler Moonshot AI, hinter dem Chatbot Kimi, hat laut LatePost ein Forschungsteam für verkörperte KI aufgebaut. Gemeint sind KI-Systeme, die in einem Roboterkörper arbeiten. Das Kernteam zählt rund 10 Personen, viele davon kamen aus einem Team für Text-, Bild- und Tonmodelle. Das Unternehmen hat Roboterarme, einen 3D-Drucker und einen eigenen Versuchsraum angeschafft. Dort testet es, ob ein allgemeines Sprachmodell Roboterarme steuern kann, etwa beim Schreiben oder Verschieben von Gegenständen. Trainingsdaten sollen aus Computersimulationen und aus Aufnahmen echter Roboter kommen. Ein neuer Forscher hat zuvor an Steuerungsprogrammen für geschickte Roboterhände gearbeitet. Laut einem früheren Bericht des Magazins Caijing sucht das Unternehmen im Stillen gezielt Fachleute mit Erfahrung an echten Robotern."
+  },
+  {
+   "titel": "GAIR 2026: Panel diskuterer verdensmodeller for robotter, data og regneomkostninger",
+   "text": "Ved den niende GAIR-konference den 19. december 2026 handlede det om verdensmodeller for fysisk KI, altså robotter med krop. En verdensmodel forudsiger, hvordan et miljø ændrer sig. Debatten blev ledet af en underviser fra Tsinghua-universitetet, og fem gæster kom fra universiteter i Hongkong, Shenzhen, Guangzhou og Nanjing. Det var omstridt, om en Robot Use Agent, som styrer robotter, har brug for egne modeller. En deltager sammenligner tokens, sprogmodellernes regneenheder, med strøm, man bør spare på. Han anbefaler at komprimere opgaver til små modeller på nogle hundrede megabyte. En anden mener, at simuleringer er vigtige for at skabe data til robotter. Selvkørende biler har i over ti år ikke overvundet en hindring, og det gælder sandsynligvis også for sprogmodeller.",
+   "art": "KI und Chips",
+   "bild": "netz",
+   "original": "世界模型走进具身：训模型、造数据，还是省 Token？ | GAIR 2026",
+   "quelle": "Leiphone",
+   "link": "https://www.leiphone.com/category/ai/QwqyD3b0eQaX2ugO.html",
+   "datum": "2026-12-24T06:15:00+00:00",
+   "de": "Auf der neunten GAIR-Konferenz am 19. Dezember 2026 ging es um Weltmodelle für verkörperte KI, also Roboter mit Körper. Ein Weltmodell sagt voraus, wie sich eine Umgebung verändert. Die Runde moderierte ein Hochschullehrer der Tsinghua-Universität, fünf Gäste kamen von Hochschulen in Hongkong, Shenzhen, Guangzhou und Nanjing. Strittig war, ob ein Robot Use Agent, der Roboter steuert, eigene Modelle braucht. Ein Teilnehmer vergleicht Token, die Recheneinheiten von Sprachmodellen, mit Strom, den man sparen sollte. Er rät, Aufgaben in kleine Modelle mit einigen Hundert Megabyte zu verdichten. Ein anderer hält Simulationen für wichtig, um Daten für Roboter zu erzeugen. Autonomes Fahren habe seit über zehn Jahren eine Hürde nicht überwunden, das gelte wahrscheinlich auch für Sprachmodelle."
+  },
+  {
+   "titel": "Motion Brain udgiver KI-modellen MotionBrain 1.0 til robotter",
+   "text": "Virksomheden Motion Brain fra Shanghai udgav den 23. december MotionBrain 1.0. Der er tale om en kunstig intelligens til robotter med krop. Ifølge virksomheden har den en samlet opbygning i stedet for flere lag. Der findes to versioner. Hybridversionen styrer bevægelser direkte på enheden og henter ved behov vejledning fra en stor model i skyen. Edge-versionen kører helt på robotten og fungerer uden netforbindelse. I en test med ni opgaver brugte hybridversionen ifølge virksomheden i gennemsnit 223 tokens pr. kørsel. En direkte tilsluttet stor model havde brug for 24.726. Ifølge en rapport lå reaktionstiden for den lokale styring på 4,0 til 6,5 millisekunder. Ifølge rapporter lå succesraten på 100 procent.",
+   "art": "KI und Chips",
+   "bild": "rechenzentrum",
+   "original": "Motion Brain Releases MotionBrain 1.0 Embodied Model With Unified Architecture",
+   "quelle": "Pandaily",
+   "link": "https://pandaily.com/motion-brain-motionbrain-1-0-unified-architecture-embodied-model",
+   "datum": "2026-12-24T02:30:09+00:00",
+   "de": "Das Unternehmen Motion Brain aus Shanghai hat am 23. Dezember MotionBrain 1.0 veröffentlicht. Es handelt sich um eine KI für Roboter mit Körper. Laut Firmenangaben ist sie einheitlich aufgebaut, statt in mehreren Schichten. Es gibt zwei Versionen: Die Hybrid-Version steuert Bewegungen direkt auf dem Gerät und holt bei Bedarf Hinweise von einem großen Online-Modell (Cloud) ein. Die Edge-Version läuft komplett auf dem Roboter und funktioniert ohne Netzverbindung. In einem Test mit neun Aufgaben nutzte die Hybrid-Version laut Unternehmen im Schnitt 223 Cloud-Bausteine (Token) pro Durchlauf. Ein direkt angebundenes großes Modell brauchte dafür 24.726. Laut einem Bericht lag die Reaktionszeit der lokalen Steuerung bei 4,0 bis 6,5 Millisekunden. Laut Berichten lag die Erfolgsquote bei 100 Prozent."
+  },
   {
    "titel": "Unitree-robotten G1-D hjælper med at laste og losse på en fabrik for bildele",
    "text": "Producenten Unitree har sat sin to-armede robot G1-D ind på en fabrik, der leverer dele til bilindustrien. Her hjælper den med at løfte forskellige emner op og ned. Et program fastlægger arbejdstrinene, mens en egen AI-model står for at gribe og justere emnerne. En griber kontrollerer via målinger, om en del sidder sikkert, og hvis ikke, prøver robotten igen. Ved skift til nye emner skal der kun bruges få ekstra data. Hver arm har syv led. Søjle og talje gør det muligt at arbejde lodret i et område fra 0 til 2 meter. Afhængigt af emnet bruges enten en tofingret griber eller en smidig hånd. Ifølge firmaet opfylder nøjagtighed, tempo og levetid kravene i pilottestene i vid udstrækning.",
