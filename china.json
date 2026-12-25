@@ -1,6 +1,26 @@
 {
- "aktualisiert": "2026-12-24T11:56:59.521525+00:00",
+ "aktualisiert": "2026-12-25T11:48:31.589067+00:00",
  "meldungen": [
+  {
+   "titel": "Light Origins stellt LightManip-0 vor: ein Modell für viele Roboterarten",
+   "text": "Das Unternehmen Light Origins hat LightManip-0 am 24. Dezember vorgestellt. Das Modell soll unterschiedlich gebaute Roboter steuern und laut Firma ohne eigenes Training für jede einzelne Aufgabe auskommen. Zudem können Entwickler und Forschende eine öffentliche Testversion der Programmierschnittstelle nutzen. Das Modell verarbeitet Anweisung, Kamerabild und Plan nacheinander, danach folgen im Wechsel neue Bilder und Bewegungsschritte. Ein Übersetzer-Baustein wandelt Bewegungen in Zahlen um und zurück in Roboterbefehle. Laut Unternehmen erreichte eine Version bei sechs Aufgaben in drei digitalen Abbildern von Robotern mit zwei Armen im Schnitt 43,8 Prozent Erfolg. Der beste Vergleichswert lag bei 19,9 Prozent. In einer firmeninternen Simulation stieg die Erfolgsquote durch Lernen über Ausprobieren und Belohnung von 50,9 Prozent beim bisher besten Verfahren auf 67,1 Prozent.",
+   "art": "KI und Chips",
+   "bild": "werkbank",
+   "original": "Light Origins Unveils LightManip-0, a Generalist Manipulation Model for Cross-Embodiment Robots",
+   "quelle": "Pandaily",
+   "link": "https://pandaily.com/light-origins-lightmanip-0-generalist-robot-manipulation-model",
+   "datum": "2026-12-25T06:54:11+00:00"
+  },
+  {
+   "titel": "Phancy gibt Planungsmodell Phai-E1 für Roboter als Open Source frei",
+   "text": "Phancy, früher 4Paradigm, hat das Planungsmodell Phai-E1 veröffentlicht und als Open-Source-Modell freigegeben. Es hat 4 Milliarden Parameter und soll lokal auf Geräten laufen, ohne Netzverbindung. Laut Modellkarte basiert es auf Qwen3.5-4B Instruct. Nach Firmenangaben wurde es mit über 100.000 echten Roboter-Bewegungsabläufen und Simulationsdaten trainiert. Das Modell plant Aufgaben, zerlegt sie in Teilschritte und gibt Befehle an andere Programme weiter, etwa Bewegungsplaner oder Modelle für Bild, Sprache und Handlung. Es steuert keine Motoren direkt. Meldet die Ausführung einen Fehler, passt es den Plan an. Zusammen mit dem offenen Modell Pi0.5 stieg die Erfolgsquote in vier Teiltests von LIBERO laut Unternehmen von 0,53 auf 0,75, ohne dass Pi0.5 nachtrainiert wurde. Phancy empfiehlt bei echten Robotern menschliche Kontrollen und Sicherheitsvorkehrungen.",
+   "art": "KI und Chips",
+   "bild": "netz",
+   "original": "Phancy Open-Sources Phai-E1, a 4B On-Device Planner for Robot Task Planning",
+   "quelle": "Pandaily",
+   "link": "https://pandaily.com/phancy-phai-e1-4b-on-device-robot-planner-open-source",
+   "datum": "2026-12-25T06:54:08+00:00"
+  },
   {
    "titel": "Moonshot AI baut Team für verkörperte KI auf und testet Roboterarme",
    "text": "Der chinesische KI-Entwickler Moonshot AI, hinter dem Chatbot Kimi, hat laut LatePost ein Forschungsteam für verkörperte KI aufgebaut. Gemeint sind KI-Systeme, die in einem Roboterkörper arbeiten. Das Kernteam zählt rund 10 Personen, viele davon kamen aus einem Team für Text-, Bild- und Tonmodelle. Das Unternehmen hat Roboterarme, einen 3D-Drucker und einen eigenen Versuchsraum angeschafft. Dort testet es, ob ein allgemeines Sprachmodell Roboterarme steuern kann, etwa beim Schreiben oder Verschieben von Gegenständen. Trainingsdaten sollen aus Computersimulationen und aus Aufnahmen echter Roboter kommen. Ein neuer Forscher hat zuvor an Steuerungsprogrammen für geschickte Roboterhände gearbeitet. Laut einem früheren Bericht des Magazins Caijing sucht das Unternehmen im Stillen gezielt Fachleute mit Erfahrung an echten Robotern.",

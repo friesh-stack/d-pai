@@ -1,6 +1,28 @@
 {
- "aktualisiert": "2026-12-24T11:56:59.521525+00:00",
+ "aktualisiert": "2026-12-25T11:48:31.589067+00:00",
  "meldungen": [
+  {
+   "titel": "Light Origins unveils LightManip-0, a model for many robot types",
+   "text": "Light Origins unveiled LightManip-0 on December 24. The model is designed to control robots with different designs and, according to the company, does not need separate training for each task. Developers and researchers can also use a public test version of its programming interface. The model processes the instruction, the camera image and the plan in sequence, then alternates between new images and movement steps. A translator component converts movements into numbers and back into robot commands. According to the company, one version achieved an average success rate of 43.8 percent across six tasks in three digital models of two-armed robots. The best comparison value was 19.9 percent. In an in-house simulation, the success rate rose from 50.9 percent for the previous best method to 67.1 percent through trial-and-error learning with rewards.",
+   "art": "KI und Chips",
+   "bild": "werkbank",
+   "original": "Light Origins Unveils LightManip-0, a Generalist Manipulation Model for Cross-Embodiment Robots",
+   "quelle": "Pandaily",
+   "link": "https://pandaily.com/light-origins-lightmanip-0-generalist-robot-manipulation-model",
+   "datum": "2026-12-25T06:54:11+00:00",
+   "de": "Das Unternehmen Light Origins hat LightManip-0 am 24. Dezember vorgestellt. Das Modell soll unterschiedlich gebaute Roboter steuern und laut Firma ohne eigenes Training für jede einzelne Aufgabe auskommen. Zudem können Entwickler und Forschende eine öffentliche Testversion der Programmierschnittstelle nutzen. Das Modell verarbeitet Anweisung, Kamerabild und Plan nacheinander, danach folgen im Wechsel neue Bilder und Bewegungsschritte. Ein Übersetzer-Baustein wandelt Bewegungen in Zahlen um und zurück in Roboterbefehle. Laut Unternehmen erreichte eine Version bei sechs Aufgaben in drei digitalen Abbildern von Robotern mit zwei Armen im Schnitt 43,8 Prozent Erfolg. Der beste Vergleichswert lag bei 19,9 Prozent. In einer firmeninternen Simulation stieg die Erfolgsquote durch Lernen über Ausprobieren und Belohnung von 50,9 Prozent beim bisher besten Verfahren auf 67,1 Prozent."
+  },
+  {
+   "titel": "Phancy releases open-source robot planning model Phai-E1",
+   "text": "Phancy, formerly known as 4Paradigm, has released its planning model Phai-E1 as an open-source model. It has 4 billion parameters and is meant to run locally on devices without an internet connection. According to the model card, it is based on Qwen3.5-4B Instruct. The company says it was trained on more than 100,000 real robot motion sequences and simulation data. The model plans tasks, breaks them into subtasks and passes commands to other programs, such as motion planners or vision, language and action models. It does not control motors directly. If execution reports an error, it adjusts the plan. Together with the open Pi0.5 model, the success rate in four subtests of LIBERO rose from 0.53 to 0.75, according to the company, without any retraining of Pi0.5. Phancy recommends human oversight and safety measures for real robots.",
+   "art": "KI und Chips",
+   "bild": "netz",
+   "original": "Phancy Open-Sources Phai-E1, a 4B On-Device Planner for Robot Task Planning",
+   "quelle": "Pandaily",
+   "link": "https://pandaily.com/phancy-phai-e1-4b-on-device-robot-planner-open-source",
+   "datum": "2026-12-25T06:54:08+00:00",
+   "de": "Phancy, früher 4Paradigm, hat das Planungsmodell Phai-E1 veröffentlicht und als Open-Source-Modell freigegeben. Es hat 4 Milliarden Parameter und soll lokal auf Geräten laufen, ohne Netzverbindung. Laut Modellkarte basiert es auf Qwen3.5-4B Instruct. Nach Firmenangaben wurde es mit über 100.000 echten Roboter-Bewegungsabläufen und Simulationsdaten trainiert. Das Modell plant Aufgaben, zerlegt sie in Teilschritte und gibt Befehle an andere Programme weiter, etwa Bewegungsplaner oder Modelle für Bild, Sprache und Handlung. Es steuert keine Motoren direkt. Meldet die Ausführung einen Fehler, passt es den Plan an. Zusammen mit dem offenen Modell Pi0.5 stieg die Erfolgsquote in vier Teiltests von LIBERO laut Unternehmen von 0,53 auf 0,75, ohne dass Pi0.5 nachtrainiert wurde. Phancy empfiehlt bei echten Robotern menschliche Kontrollen und Sicherheitsvorkehrungen."
+  },
   {
    "titel": "Moonshot AI builds embodied AI team and tests robot arms",
    "text": "Moonshot AI, the Chinese AI developer behind the chatbot Kimi, has built a research team for embodied AI, according to LatePost. The term refers to AI systems that work inside a robot body. The core team has about 10 people, many of whom came from a team working on text, image and audio models. The company has bought robot arms, a 3D printer and its own test lab. There it is testing whether a general-purpose language model can control robot arms, for example when writing or moving objects. Training data is to come from computer simulations and from recordings of real robots. A new researcher previously worked on control software for dexterous robot hands. According to an earlier report from the magazine Caijing, the company is quietly seeking specialists with experience on real robots.",
