@@ -1,6 +1,39 @@
 {
- "aktualisiert": "2026-12-25T11:48:31.589067+00:00",
+ "aktualisiert": "2026-12-26T11:16:24.712158+00:00",
  "meldungen": [
+  {
+   "titel": "ACE Robotics unveils three robots with two brains",
+   "text": "ACE Robotics, based in Shanghai, unveiled three robots on December 25: XiaoMan, XiaoXin and XiaoTu. All three use a two-layer control system. A general model understands tasks and plans them. A second model, called Kairos 3.2, perceives the surroundings and controls the movements directly on the device. According to China Youth Daily, the connection to Huawei Cloud is complete. XiaoMan is designed for small shops. According to C114, ACE Robotics is working with an operator to deploy several thousand robots. XiaoXin is meant to handle hotel laundry, since about 80 percent of that demand comes at night. XiaoTu is a four-legged robot for patrols and urban maintenance. According to C114, it has already been in use in Shanghai and Tianjin.",
+   "art": "KI und Chips",
+   "bild": "laden",
+   "original": "ACE Robotics Unveils XiaoMan, XiaoXin and XiaoTu Robots Built on Dual-Brain Architecture",
+   "quelle": "Pandaily",
+   "link": "https://pandaily.com/ace-robotics-xiaoman-xiaoxin-xiaotu-robots-dual-brain-architecture",
+   "datum": "2026-12-26T07:11:27+00:00",
+   "de": "ACE Robotics aus Shanghai hat am 25. Dezember drei Roboter vorgestellt: XiaoMan, XiaoXin und XiaoTu. Alle drei nutzen zwei Steuerungsebenen. Ein allgemeines Modell versteht Aufgaben und plant. Ein zweites Modell namens Kairos 3.2 erfasst die Umgebung und steuert die Bewegungen direkt am Gerät. Laut China Youth Daily ist die Anbindung an Huawei Cloud abgeschlossen. XiaoMan ist für kleine Läden gedacht. Laut C114 arbeitet ACE Robotics mit einem Betreiber am Einsatz mehrerer tausend Roboter. XiaoXin soll Hotelwäsche bearbeiten, denn etwa 80 Prozent des Bedarfs fällt nachts an. XiaoTu ist ein Vierbeiner für Patrouillen und Stadtpflege. Laut C114 war er schon in Shanghai und Tianjin im Einsatz."
+  },
+  {
+   "titel": "China accounts for over 90 percent of global humanoid robot shipments in 2026",
+   "text": "A report from a Chinese research institute says China reached a new record in humanoid robot production in 2026. Its share of global shipments is over 90 percent. In the first half of the year, more than 400 finished humanoid robot models were available, and output exceeded 40,000 units. Full-year production is expected to top 100,000 units. Key components such as servo motors, precision gears and sensors are increasingly made at home. In the first nine months, almost 17,000 intelligent robots were exported, worth 1.417 billion yuan. Experts expect mass production from 2027 onward to lower costs further. Industrial and warehouse logistics uses could be the first to become profitable. A boom in commercial use is expected after 2030.",
+   "art": "Humanoide",
+   "bild": "halle",
+   "original": "2026 年我国人形机器人出货量占全球九成以上，产量再创新高",
+   "quelle": "IT之家",
+   "link": "https://www.ithome.com/1/047/869.htm",
+   "datum": "2026-12-26T06:02:19+00:00",
+   "de": "Laut einem Bericht eines chinesischen Forschungsinstituts hat China 2026 bei der Produktion humanoider Roboter einen neuen Höchststand erreicht. Der Anteil an den weltweiten Auslieferungen liegt bei über 90 Prozent. In der ersten Jahreshälfte gab es über 400 Modelle fertiger humanoider Roboter, die Produktion lag bei mehr als 40.000 Stück. Für das Gesamtjahr wird eine Produktion von über 100.000 Einheiten erwartet. Schlüsselteile wie Servomotoren, Präzisionsgetriebe und Sensoren werden zunehmend im Inland gefertigt. In den ersten neun Monaten wurden fast 17.000 intelligente Roboter exportiert, im Wert von 1,417 Milliarden Yuan. Experten erwarten, dass die Massenfertigung ab 2027 die Kosten weiter senkt. Industrie und Lagerlogistik könnten zuerst Gewinne machen. Einen Boom der kommerziellen Nutzung erwartet man nach 2030."
+  },
+  {
+   "titel": "Geely shows robotic charging system and AI agents at CES 2027",
+   "text": "Chinese automaker Geely says it will show a robotic charging system at CES 2027 in Las Vegas. According to the company, Geely will also present its Super EVA platform, an AI agent (software that handles automated tasks) for the auto industry. The company also plans to show new electric drive systems and its Golden Brick battery technology. Vehicles from the Zeekr and Galaxy brands will be on display, including the Zeekr 9X and 8X SUVs, the Zeekr 009 electric minivan and the Galaxy Battleship 700. The January show marks Geely's fourth consecutive appearance at CES. The automaker is increasingly showing technology from its vehicle brands, from drivetrains and batteries to AI in cars. The information comes from Geely and describes a trade show presentation, not a sales launch.",
+   "art": "Industrie",
+   "bild": "autowerk",
+   "original": "Geely to showcase robotic EV charging and AI agents at CES 2027",
+   "quelle": "TechNode",
+   "link": "https://technode.com/2026/12/26/geely-to-showcase-robotic-ev-charging-and-ai-agents-at-ces-2027/",
+   "datum": "2026-12-25T16:05:53+00:00",
+   "de": "Der chinesische Autohersteller Geely kündigt an, auf der CES 2027 in Las Vegas ein robotisches Ladesystem zu zeigen. Nach Angaben des Unternehmens stellt Geely außerdem seine Plattform Super EVA vor, einen KI-Agenten (Software für automatisierte Aufgaben) für die Automobilbranche. Ergänzend sind neue elektrische Antriebssysteme und die Batterietechnik Golden Brick geplant. Ausgestellt werden Fahrzeuge der Marken Zeekr und Galaxy, darunter die SUVs Zeekr 9X und 8X, das Elektro-Großraumfahrzeug Zeekr 009 und das Modell Galaxy Battleship 700. Die Messe im Januar ist der vierte Auftritt in Folge für Geely auf der CES. Der Hersteller zeigt damit zunehmend Technik aus seinen Fahrzeugmarken, von Antrieb und Batterie bis zur KI im Auto. Die Angaben stammen von Geely und beschreiben eine Messepräsentation, keinen Verkaufsstart."
+  },
   {
    "titel": "Light Origins unveils LightManip-0, a model for many robot types",
    "text": "Light Origins unveiled LightManip-0 on December 24. The model is designed to control robots with different designs and, according to the company, does not need separate training for each task. Developers and researchers can also use a public test version of its programming interface. The model processes the instruction, the camera image and the plan in sequence, then alternates between new images and movement steps. A translator component converts movements into numbers and back into robot commands. According to the company, one version achieved an average success rate of 43.8 percent across six tasks in three digital models of two-armed robots. The best comparison value was 19.9 percent. In an in-house simulation, the success rate rose from 50.9 percent for the previous best method to 67.1 percent through trial-and-error learning with rewards.",

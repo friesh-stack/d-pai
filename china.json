@@ -1,6 +1,36 @@
 {
- "aktualisiert": "2026-12-25T11:48:31.589067+00:00",
+ "aktualisiert": "2026-12-26T11:16:24.712158+00:00",
  "meldungen": [
+  {
+   "titel": "ACE Robotics stellt drei Roboter mit zwei Gehirnen vor",
+   "text": "ACE Robotics aus Shanghai hat am 25. Dezember drei Roboter vorgestellt: XiaoMan, XiaoXin und XiaoTu. Alle drei nutzen zwei Steuerungsebenen. Ein allgemeines Modell versteht Aufgaben und plant. Ein zweites Modell namens Kairos 3.2 erfasst die Umgebung und steuert die Bewegungen direkt am Gerät. Laut China Youth Daily ist die Anbindung an Huawei Cloud abgeschlossen. XiaoMan ist für kleine Läden gedacht. Laut C114 arbeitet ACE Robotics mit einem Betreiber am Einsatz mehrerer tausend Roboter. XiaoXin soll Hotelwäsche bearbeiten, denn etwa 80 Prozent des Bedarfs fällt nachts an. XiaoTu ist ein Vierbeiner für Patrouillen und Stadtpflege. Laut C114 war er schon in Shanghai und Tianjin im Einsatz.",
+   "art": "KI und Chips",
+   "bild": "laden",
+   "original": "ACE Robotics Unveils XiaoMan, XiaoXin and XiaoTu Robots Built on Dual-Brain Architecture",
+   "quelle": "Pandaily",
+   "link": "https://pandaily.com/ace-robotics-xiaoman-xiaoxin-xiaotu-robots-dual-brain-architecture",
+   "datum": "2026-12-26T07:11:27+00:00"
+  },
+  {
+   "titel": "China: Über 90 Prozent der weltweiten Auslieferungen humanoider Roboter 2026",
+   "text": "Laut einem Bericht eines chinesischen Forschungsinstituts hat China 2026 bei der Produktion humanoider Roboter einen neuen Höchststand erreicht. Der Anteil an den weltweiten Auslieferungen liegt bei über 90 Prozent. In der ersten Jahreshälfte gab es über 400 Modelle fertiger humanoider Roboter, die Produktion lag bei mehr als 40.000 Stück. Für das Gesamtjahr wird eine Produktion von über 100.000 Einheiten erwartet. Schlüsselteile wie Servomotoren, Präzisionsgetriebe und Sensoren werden zunehmend im Inland gefertigt. In den ersten neun Monaten wurden fast 17.000 intelligente Roboter exportiert, im Wert von 1,417 Milliarden Yuan. Experten erwarten, dass die Massenfertigung ab 2027 die Kosten weiter senkt. Industrie und Lagerlogistik könnten zuerst Gewinne machen. Einen Boom der kommerziellen Nutzung erwartet man nach 2030.",
+   "art": "Humanoide",
+   "bild": "halle",
+   "original": "2026 年我国人形机器人出货量占全球九成以上，产量再创新高",
+   "quelle": "IT之家",
+   "link": "https://www.ithome.com/1/047/869.htm",
+   "datum": "2026-12-26T06:02:19+00:00"
+  },
+  {
+   "titel": "Geely zeigt Roboter-Ladesystem und KI-Agenten auf der CES 2027",
+   "text": "Der chinesische Autohersteller Geely kündigt an, auf der CES 2027 in Las Vegas ein robotisches Ladesystem zu zeigen. Nach Angaben des Unternehmens stellt Geely außerdem seine Plattform Super EVA vor, einen KI-Agenten (Software für automatisierte Aufgaben) für die Automobilbranche. Ergänzend sind neue elektrische Antriebssysteme und die Batterietechnik Golden Brick geplant. Ausgestellt werden Fahrzeuge der Marken Zeekr und Galaxy, darunter die SUVs Zeekr 9X und 8X, das Elektro-Großraumfahrzeug Zeekr 009 und das Modell Galaxy Battleship 700. Die Messe im Januar ist der vierte Auftritt in Folge für Geely auf der CES. Der Hersteller zeigt damit zunehmend Technik aus seinen Fahrzeugmarken, von Antrieb und Batterie bis zur KI im Auto. Die Angaben stammen von Geely und beschreiben eine Messepräsentation, keinen Verkaufsstart.",
+   "art": "Industrie",
+   "bild": "autowerk",
+   "original": "Geely to showcase robotic EV charging and AI agents at CES 2027",
+   "quelle": "TechNode",
+   "link": "https://technode.com/2026/12/26/geely-to-showcase-robotic-ev-charging-and-ai-agents-at-ces-2027/",
+   "datum": "2026-12-25T16:05:53+00:00"
+  },
   {
    "titel": "Light Origins stellt LightManip-0 vor: ein Modell für viele Roboterarten",
    "text": "Das Unternehmen Light Origins hat LightManip-0 am 24. Dezember vorgestellt. Das Modell soll unterschiedlich gebaute Roboter steuern und laut Firma ohne eigenes Training für jede einzelne Aufgabe auskommen. Zudem können Entwickler und Forschende eine öffentliche Testversion der Programmierschnittstelle nutzen. Das Modell verarbeitet Anweisung, Kamerabild und Plan nacheinander, danach folgen im Wechsel neue Bilder und Bewegungsschritte. Ein Übersetzer-Baustein wandelt Bewegungen in Zahlen um und zurück in Roboterbefehle. Laut Unternehmen erreichte eine Version bei sechs Aufgaben in drei digitalen Abbildern von Robotern mit zwei Armen im Schnitt 43,8 Prozent Erfolg. Der beste Vergleichswert lag bei 19,9 Prozent. In einer firmeninternen Simulation stieg die Erfolgsquote durch Lernen über Ausprobieren und Belohnung von 50,9 Prozent beim bisher besten Verfahren auf 67,1 Prozent.",

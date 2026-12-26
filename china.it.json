@@ -1,6 +1,39 @@
 {
- "aktualisiert": "2026-12-25T11:48:31.589067+00:00",
+ "aktualisiert": "2026-12-26T11:16:24.712158+00:00",
  "meldungen": [
+  {
+   "titel": "ACE Robotics presenta tre robot con due cervelli",
+   "text": "ACE Robotics, azienda di Shanghai, il 25 dicembre ha presentato tre robot: XiaoMan, XiaoXin e XiaoTu. Tutti e tre usano due livelli di controllo. Un modello generale interpreta i compiti e pianifica le azioni. Un secondo modello, chiamato Kairos 3.2, rileva l'ambiente e controlla direttamente i movimenti del dispositivo. Secondo China Youth Daily, il collegamento con Huawei Cloud è stato completato. XiaoMan è pensato per i piccoli negozi. Secondo C114, ACE Robotics sta lavorando con un operatore per impiegare diverse migliaia di robot. XiaoXin dovrebbe occuparsi della biancheria degli hotel, perché circa l'80 per cento della richiesta si concentra di notte. XiaoTu è un quadrupede pensato per le pattuglie e la cura delle città. Secondo C114, è già stato impiegato a Shanghai e a Tianjin.",
+   "art": "KI und Chips",
+   "bild": "laden",
+   "original": "ACE Robotics Unveils XiaoMan, XiaoXin and XiaoTu Robots Built on Dual-Brain Architecture",
+   "quelle": "Pandaily",
+   "link": "https://pandaily.com/ace-robotics-xiaoman-xiaoxin-xiaotu-robots-dual-brain-architecture",
+   "datum": "2026-12-26T07:11:27+00:00",
+   "de": "ACE Robotics aus Shanghai hat am 25. Dezember drei Roboter vorgestellt: XiaoMan, XiaoXin und XiaoTu. Alle drei nutzen zwei Steuerungsebenen. Ein allgemeines Modell versteht Aufgaben und plant. Ein zweites Modell namens Kairos 3.2 erfasst die Umgebung und steuert die Bewegungen direkt am Gerät. Laut China Youth Daily ist die Anbindung an Huawei Cloud abgeschlossen. XiaoMan ist für kleine Läden gedacht. Laut C114 arbeitet ACE Robotics mit einem Betreiber am Einsatz mehrerer tausend Roboter. XiaoXin soll Hotelwäsche bearbeiten, denn etwa 80 Prozent des Bedarfs fällt nachts an. XiaoTu ist ein Vierbeiner für Patrouillen und Stadtpflege. Laut C114 war er schon in Shanghai und Tianjin im Einsatz."
+  },
+  {
+   "titel": "Cina: oltre il 90 per cento delle spedizioni mondiali di robot umanoidi nel 2026",
+   "text": "Secondo un rapporto di un istituto di ricerca cinese, nel 2026 la Cina ha raggiunto un nuovo record nella produzione di robot umanoidi. La sua quota sulle spedizioni globali supera il 90 per cento. Nel primo semestre sono stati realizzati oltre 400 modelli di robot umanoidi completi, con una produzione superiore a 40.000 unità. Per l'intero anno si prevede una produzione di oltre 100.000 unità. Componenti chiave come servomotori, riduttori di precisione e sensori vengono sempre più prodotti all'interno del paese. Nei primi nove mesi sono stati esportati quasi 17.000 robot intelligenti, per un valore di 1,417 miliardi di yuan. Gli esperti prevedono che la produzione di massa abbasserà ulteriormente i costi a partire dal 2027. Industria e logistica di magazzino potrebbero essere i primi settori a generare profitti. Un boom dell'uso commerciale è atteso dopo il 2030.",
+   "art": "Humanoide",
+   "bild": "halle",
+   "original": "2026 年我国人形机器人出货量占全球九成以上，产量再创新高",
+   "quelle": "IT之家",
+   "link": "https://www.ithome.com/1/047/869.htm",
+   "datum": "2026-12-26T06:02:19+00:00",
+   "de": "Laut einem Bericht eines chinesischen Forschungsinstituts hat China 2026 bei der Produktion humanoider Roboter einen neuen Höchststand erreicht. Der Anteil an den weltweiten Auslieferungen liegt bei über 90 Prozent. In der ersten Jahreshälfte gab es über 400 Modelle fertiger humanoider Roboter, die Produktion lag bei mehr als 40.000 Stück. Für das Gesamtjahr wird eine Produktion von über 100.000 Einheiten erwartet. Schlüsselteile wie Servomotoren, Präzisionsgetriebe und Sensoren werden zunehmend im Inland gefertigt. In den ersten neun Monaten wurden fast 17.000 intelligente Roboter exportiert, im Wert von 1,417 Milliarden Yuan. Experten erwarten, dass die Massenfertigung ab 2027 die Kosten weiter senkt. Industrie und Lagerlogistik könnten zuerst Gewinne machen. Einen Boom der kommerziellen Nutzung erwartet man nach 2030."
+  },
+  {
+   "titel": "Geely mostra ricarica robotizzata e agenti IA alla CES 2027",
+   "text": "Il costruttore cinese di automobili Geely annuncia che alla CES 2027 di Las Vegas presenterà un sistema di ricarica robotizzato. Secondo l'azienda, Geely mostrerà inoltre la sua piattaforma Super EVA, un agente IA (software per attività automatizzate) destinato al settore automobilistico. Sono previsti anche nuovi sistemi di propulsione elettrica e la tecnologia delle batterie Golden Brick. In esposizione ci saranno veicoli dei marchi Zeekr e Galaxy, tra cui i SUV Zeekr 9X e 8X, il monovolume elettrico Zeekr 009 e il modello Galaxy Battleship 700. La fiera di gennaio segna la quarta partecipazione consecutiva di Geely alla CES. Il costruttore mette sempre più in mostra tecnologie dei propri marchi auto, dalla propulsione e dalla batteria fino all'IA a bordo. I dati provengono da Geely e descrivono una presentazione in fiera, non un lancio sul mercato.",
+   "art": "Industrie",
+   "bild": "autowerk",
+   "original": "Geely to showcase robotic EV charging and AI agents at CES 2027",
+   "quelle": "TechNode",
+   "link": "https://technode.com/2026/12/26/geely-to-showcase-robotic-ev-charging-and-ai-agents-at-ces-2027/",
+   "datum": "2026-12-25T16:05:53+00:00",
+   "de": "Der chinesische Autohersteller Geely kündigt an, auf der CES 2027 in Las Vegas ein robotisches Ladesystem zu zeigen. Nach Angaben des Unternehmens stellt Geely außerdem seine Plattform Super EVA vor, einen KI-Agenten (Software für automatisierte Aufgaben) für die Automobilbranche. Ergänzend sind neue elektrische Antriebssysteme und die Batterietechnik Golden Brick geplant. Ausgestellt werden Fahrzeuge der Marken Zeekr und Galaxy, darunter die SUVs Zeekr 9X und 8X, das Elektro-Großraumfahrzeug Zeekr 009 und das Modell Galaxy Battleship 700. Die Messe im Januar ist der vierte Auftritt in Folge für Geely auf der CES. Der Hersteller zeigt damit zunehmend Technik aus seinen Fahrzeugmarken, von Antrieb und Batterie bis zur KI im Auto. Die Angaben stammen von Geely und beschreiben eine Messepräsentation, keinen Verkaufsstart."
+  },
   {
    "titel": "Light Origins presenta LightManip-0: un modello per molti tipi di robot",
    "text": "L'azienda Light Origins ha presentato LightManip-0 il 24 dicembre. Il modello dovrebbe controllare robot costruiti in modi diversi e, secondo l'azienda, può fare a meno di un addestramento specifico per ogni singolo compito. Inoltre sviluppatori e ricercatori possono usare una versione di prova pubblica dell'interfaccia di programmazione. Il modello elabora in sequenza istruzione, immagine della telecamera e piano, poi si alternano nuove immagini e passi di movimento. Un modulo di traduzione converte i movimenti in numeri e di nuovo in comandi per il robot. Secondo l'azienda, una versione ha raggiunto in media il 43,8 per cento di successo in sei compiti, in tre modelli digitali di robot con due braccia. Il miglior valore di confronto era del 19,9 per cento. In una simulazione interna dell'azienda, il tasso di successo è salito dal 50,9 per cento del metodo migliore finora al 67,1 per cento, grazie all'apprendimento per tentativi e ricompensa.",
