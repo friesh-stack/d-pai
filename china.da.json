@@ -1,6 +1,17 @@
 {
- "aktualisiert": "2026-12-26T11:16:24.712158+00:00",
+ "aktualisiert": "2026-12-27T11:26:44.250736+00:00",
  "meldungen": [
+  {
+   "titel": "EngineAI melder selvstændig kørsel med rulletrapper for robotter med AWKN",
+   "text": "EngineAI oplyste den 25. december, at deres robotter selvstændigt kan gå ind på og ud af rulletrapper. Ifølge virksomheden er det muligt takket være modellen AWKN. Et rumligt hukommelsessystem holder styr på trinene, mens en forudsigelse viser, hvor foden sætter i, når trinet ikke er helt synligt. Det er indtil videre kun dokumenteret med en video fra virksomheden selv. Hvilken robot der ses i videoen, samt succesrater og teststeder, fremgår ikke af omtalerne. En tidligere fabriksdemonstration kørte via maskine og cloud, altså computere på internettet, og regnes ifølge virksomheden ikke for selvstændig. Tidligere har EngineAI præsenteret et navigationssystem til byer, som ifølge virksomheden kørte stabilt i over 200 timer. En tidsplan eller kommerciel anvendelse er ikke nævnt.",
+   "art": "Humanoide",
+   "bild": "start",
+   "original": "EngineAI Says Its Robots Can Ride Escalators Autonomously Using AWKN",
+   "quelle": "Pandaily",
+   "link": "https://pandaily.com/engineai-awkn-humanoid-autonomous-escalator-spatial-memory",
+   "datum": "2026-12-27T04:16:13+00:00",
+   "de": "EngineAI erklärte am 25. Dezember, seine Roboter könnten Rolltreppen selbstständig betreten und verlassen. Möglich macht das laut Firma das Modell AWKN. Ein räumliches Gedächtnis behält die Stufen im Blick, eine Vorhersage zeigt, wohin der Fuß tritt, wenn die Stufe nicht ganz sichtbar ist. Belegt ist das bisher nur durch ein firmeneigenes Video. Welcher Roboter zu sehen ist, sowie Erfolgsquoten und Testorte, fehlen in den Berichten. Eine frühere Fabrikvorführung lief über Maschine und Cloud, also Rechner im Internet, und gilt laut Firma nicht als selbstständig. Zuvor stellte EngineAI ein Navigationssystem für Städte vor, das laut Firma über 200 Stunden stabil lief. Ein Zeitplan oder kommerzielle Nutzung sind nicht genannt."
+  },
   {
    "titel": "ACE Robotics præsenterer tre robotter med to hjerner",
    "text": "ACE Robotics fra Shanghai præsenterede den 25. december tre robotter: XiaoMan, XiaoXin og XiaoTu. Alle tre bruger to styringsniveauer. En generel model forstår opgaver og planlægger dem. En anden model, Kairos 3.2, registrerer omgivelserne og styrer bevægelserne direkte i enheden. Ifølge China Youth Daily er tilslutningen til Huawei Cloud gennemført. XiaoMan er beregnet til små butikker. Ifølge C114 arbejder ACE Robotics sammen med en operatør om at sætte flere tusinde robotter i drift. XiaoXin skal håndtere hotellinned, da omkring 80 procent af behovet opstår om natten. XiaoTu er en firbenet robot til patruljering og bypleje. Ifølge C114 har den allerede været i brug i Shanghai og Tianjin.",

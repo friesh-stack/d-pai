@@ -1,6 +1,16 @@
 {
- "aktualisiert": "2026-12-26T11:16:24.712158+00:00",
+ "aktualisiert": "2026-12-27T11:26:44.250736+00:00",
  "meldungen": [
+  {
+   "titel": "EngineAI meldet selbstständige Rolltreppenfahrten für Roboter mit dem Modell AWKN",
+   "text": "EngineAI erklärte am 25. Dezember, seine Roboter könnten Rolltreppen selbstständig betreten und verlassen. Möglich macht das laut Firma das Modell AWKN. Ein räumliches Gedächtnis behält die Stufen im Blick, eine Vorhersage zeigt, wohin der Fuß tritt, wenn die Stufe nicht ganz sichtbar ist. Belegt ist das bisher nur durch ein firmeneigenes Video. Welcher Roboter zu sehen ist, sowie Erfolgsquoten und Testorte, fehlen in den Berichten. Eine frühere Fabrikvorführung lief über Maschine und Cloud, also Rechner im Internet, und gilt laut Firma nicht als selbstständig. Zuvor stellte EngineAI ein Navigationssystem für Städte vor, das laut Firma über 200 Stunden stabil lief. Ein Zeitplan oder kommerzielle Nutzung sind nicht genannt.",
+   "art": "Humanoide",
+   "bild": "start",
+   "original": "EngineAI Says Its Robots Can Ride Escalators Autonomously Using AWKN",
+   "quelle": "Pandaily",
+   "link": "https://pandaily.com/engineai-awkn-humanoid-autonomous-escalator-spatial-memory",
+   "datum": "2026-12-27T04:16:13+00:00"
+  },
   {
    "titel": "ACE Robotics stellt drei Roboter mit zwei Gehirnen vor",
    "text": "ACE Robotics aus Shanghai hat am 25. Dezember drei Roboter vorgestellt: XiaoMan, XiaoXin und XiaoTu. Alle drei nutzen zwei Steuerungsebenen. Ein allgemeines Modell versteht Aufgaben und plant. Ein zweites Modell namens Kairos 3.2 erfasst die Umgebung und steuert die Bewegungen direkt am Gerät. Laut China Youth Daily ist die Anbindung an Huawei Cloud abgeschlossen. XiaoMan ist für kleine Läden gedacht. Laut C114 arbeitet ACE Robotics mit einem Betreiber am Einsatz mehrerer tausend Roboter. XiaoXin soll Hotelwäsche bearbeiten, denn etwa 80 Prozent des Bedarfs fällt nachts an. XiaoTu ist ein Vierbeiner für Patrouillen und Stadtpflege. Laut C114 war er schon in Shanghai und Tianjin im Einsatz.",

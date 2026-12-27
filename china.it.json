@@ -1,6 +1,17 @@
 {
- "aktualisiert": "2026-12-26T11:16:24.712158+00:00",
+ "aktualisiert": "2026-12-27T11:26:44.250736+00:00",
  "meldungen": [
+  {
+   "titel": "EngineAI annuncia scale mobili percorse in autonomia dai robot con il modello AWKN",
+   "text": "EngineAI ha annunciato il 25 dicembre che i suoi robot possono salire e scendere dalle scale mobili in autonomia. Secondo l'azienda, a rendere possibile questo risultato è il modello AWKN. Una memoria spaziale tiene sotto controllo i gradini, mentre una previsione indica dove appoggerà il piede quando lo scalino non è completamente visibile. Finora la capacità è documentata solo da un video dell'azienda. Nei resoconti manca l'indicazione di quale robot si veda nel filmato, così come i tassi di successo e i luoghi dei test. Una precedente dimostrazione in fabbrica funzionava con macchina e cloud, cioè con computer collegati a internet, e secondo l'azienda non era da considerarsi autonoma. In precedenza EngineAI aveva presentato un sistema di navigazione per le città che, sempre secondo l'azienda, ha funzionato in modo stabile per oltre 200 ore. Non sono indicati né una tabella di marcia né un impiego commerciale.",
+   "art": "Humanoide",
+   "bild": "start",
+   "original": "EngineAI Says Its Robots Can Ride Escalators Autonomously Using AWKN",
+   "quelle": "Pandaily",
+   "link": "https://pandaily.com/engineai-awkn-humanoid-autonomous-escalator-spatial-memory",
+   "datum": "2026-12-27T04:16:13+00:00",
+   "de": "EngineAI erklärte am 25. Dezember, seine Roboter könnten Rolltreppen selbstständig betreten und verlassen. Möglich macht das laut Firma das Modell AWKN. Ein räumliches Gedächtnis behält die Stufen im Blick, eine Vorhersage zeigt, wohin der Fuß tritt, wenn die Stufe nicht ganz sichtbar ist. Belegt ist das bisher nur durch ein firmeneigenes Video. Welcher Roboter zu sehen ist, sowie Erfolgsquoten und Testorte, fehlen in den Berichten. Eine frühere Fabrikvorführung lief über Maschine und Cloud, also Rechner im Internet, und gilt laut Firma nicht als selbstständig. Zuvor stellte EngineAI ein Navigationssystem für Städte vor, das laut Firma über 200 Stunden stabil lief. Ein Zeitplan oder kommerzielle Nutzung sind nicht genannt."
+  },
   {
    "titel": "ACE Robotics presenta tre robot con due cervelli",
    "text": "ACE Robotics, azienda di Shanghai, il 25 dicembre ha presentato tre robot: XiaoMan, XiaoXin e XiaoTu. Tutti e tre usano due livelli di controllo. Un modello generale interpreta i compiti e pianifica le azioni. Un secondo modello, chiamato Kairos 3.2, rileva l'ambiente e controlla direttamente i movimenti del dispositivo. Secondo China Youth Daily, il collegamento con Huawei Cloud è stato completato. XiaoMan è pensato per i piccoli negozi. Secondo C114, ACE Robotics sta lavorando con un operatore per impiegare diverse migliaia di robot. XiaoXin dovrebbe occuparsi della biancheria degli hotel, perché circa l'80 per cento della richiesta si concentra di notte. XiaoTu è un quadrupede pensato per le pattuglie e la cura delle città. Secondo C114, è già stato impiegato a Shanghai e a Tianjin.",
