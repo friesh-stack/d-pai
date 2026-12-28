@@ -1,6 +1,39 @@
 {
- "aktualisiert": "2026-12-27T21:51:11.683600+00:00",
+ "aktualisiert": "2026-12-28T13:41:38.423713+00:00",
  "meldungen": [
+  {
+   "titel": "Unitree open-sources Dex5-S software for pen spinning and camera teleoperation",
+   "text": "According to Unitree's own announcement on December 28, the company has released two capabilities for its Dex5-S robotic hand as open source: spinning a pen and remote control through a camera. The pen-spinning skill was learned in a simulation, where a model helped predict movements and contact between the hand and the pen. Trial and error with rewards refined the control. On the real robot, a sensor recognizes the hand without markers. According to the company, the joints can rotate at up to 402 degrees per second (7.02 rad/s). Remote control works without gloves or special motion capture equipment. An ordinary camera captures hand posture at up to 30 frames per second and uses it to control the 22 movable axes, including fine finger movements.",
+   "art": "KI und Chips",
+   "bild": "greifer",
+   "original": "宇树全开源 Unitree Dex5-S 转笔与遥操新技能",
+   "quelle": "IT之家",
+   "link": "https://www.ithome.com/1/048/648.htm",
+   "datum": "2026-12-28T09:59:07+00:00",
+   "de": "Unitree hat laut eigener Ankündigung vom 28. Dezember zwei Fähigkeiten der Roboterhand Dex5-S als Open Source freigegeben: das Drehen eines Stifts und die Fernsteuerung per Kamera. Das Stiftdrehen wurde in einer Simulation gelernt. Dort half ein Modell, Bewegungen und Kontakt zwischen Hand und Stift vorherzusagen. Durch Ausprobieren mit Belohnungen wurde die Steuerung verbessert. Am echten Roboter erkennt ein Sensor die Hand ohne Markierungen. Laut Firma drehen sich die Gelenke mit bis zu 402 Grad pro Sekunde (7,02 rad/s). Die Fernsteuerung kommt ohne Handschuhe und ohne spezielle Bewegungserfassung aus. Eine gewöhnliche Kamera erfasst die Handhaltung mit bis zu 30 Bildern pro Sekunde und steuert damit die 22 beweglichen Achsen, auch feine Fingerbewegungen."
+  },
+  {
+   "titel": "Chery deploys robot traffic police in Wuhu to spot violations",
+   "text": "According to the auto magazine Auto Bild, robotic traffic police are already directing intersections in Wuhu, where Chery is headquartered. More than 20 of these machines are in use. The SP-R1 model stands 1.95 meters tall, weighs 112 kilograms, and rolls on four wheels instead of legs. It has a laser scanner, six cameras, and a posture sensor. The robots are connected to the traffic light network and use an arm to give hand signals like human officers. They identify electric two-wheeler riders who are not wearing helmets, photograph illegally parked cars, and answer questions from passersby. Starting in spring 2026, they are also meant to record red light violations. The developer AiMOGA stresses that the machines do not replace police officers but take over routine work. Local authorities decide where the robots are deployed.",
+   "art": "Regeln",
+   "bild": "robotaxi",
+   "original": "德媒探访奇瑞总部芜湖：惊叹机器人交警上街执勤，可识别未戴头盔、抓拍违停",
+   "quelle": "IT之家",
+   "link": "https://www.ithome.com/1/048/531.htm",
+   "datum": "2026-12-28T08:28:32+00:00",
+   "de": "Laut dem Automobilmagazin Auto Bild regeln robotische Verkehrspolizisten in Wuhu bereits Kreuzungen. Wuhu ist der Hauptsitz von Chery. Mehr als 20 solcher Geräte sind im Einsatz. Der Typ SP-R1 ist 1,95 Meter groß, wiegt 112 Kilogramm und rollt auf vier Rädern statt auf Beinen. Er hat einen Laserscanner, sechs Kameras und einen Sensor für die Lage. Die Roboter sind an das Ampelnetz angeschlossen und geben mit einem Arm Handzeichen wie echte Beamte. Sie erkennen Fahrer elektrischer Zweiräder ohne Helm, fotografieren falsch parkende Autos und beantworten Fragen von Passanten. Ab dem Frühjahr 2026 sollen sie auch Rotlichtverstöße erfassen. Der Entwickler AiMOGA betont, die Geräte ersetzen keine Polizisten, sondern übernehmen Routinearbeit. Die Standorte legen die örtlichen Behörden fest."
+  },
+  {
+   "titel": "Dexmal releases open-source base model DM1-Flash for robot tasks",
+   "text": "Dexmal has released its DM1-Flash base model and made it freely available as open-source software. The model has 5 billion parameters and is designed to learn images, voice commands, logical reasoning and movements together. According to the company, the model data and code are available for use on GitHub and Hugging Face. In a test with real robots, the model succeeded in 336 of 534 runs across 178 tasks. According to the company, that works out to a success rate of 62.92 percent. Its predecessor, DM0.5, reached 24.16 percent, according to Dexmal. For stacking objects, the success rate rose from 15.8 to 64.9 percent, and for two-handed handovers, from 9.5 to 57.1 percent. According to Dexmal, the model was pretrained on more than one million hours of robot data.",
+   "art": "KI und Chips",
+   "bild": "netz",
+   "original": "Dexmal Open-Sources DM1-Flash, a 5B Embodied Foundation Model for Robot Tasks",
+   "quelle": "Pandaily",
+   "link": "https://pandaily.com/dexmal-open-sources-dm1-flash-5b-embodied-foundation-model",
+   "datum": "2026-12-28T06:59:01+00:00",
+   "de": "Das Unternehmen Dexmal hat das Basismodell DM1-Flash veröffentlicht und als Open-Source-Software frei zugänglich gemacht. Das Modell hat 5 Milliarden Parameter und soll Bilder, Sprachbefehle, logisches Schlussfolgern und Bewegungen gemeinsam lernen. Laut Unternehmen sind die Modelldaten und der Code für den Einsatz auf GitHub und Hugging Face verfügbar. In einem Test mit echten Robotern gab es bei 178 Aufgaben in 534 Durchläufen 336 Erfolge. Nach Firmenangaben entspricht das einer Quote von 62,92 Prozent. Der Vorgänger DM0.5 kam laut Dexmal auf 24,16 Prozent. Beim Stapeln von Gegenständen stieg die Quote von 15,8 auf 64,9 Prozent, bei Übergaben mit beiden Händen von 9,5 auf 57,1 Prozent. Laut Dexmal wurde das Modell mit mehr als einer Million Stunden Roboterdaten vortrainiert."
+  },
   {
    "titel": "AgiBot to unveil humanoid robot NORA on December 29",
    "text": "AgiBot will unveil its NORA robot on December 29 at 2:30 p.m. According to the company, it is the world's first robot idol, meaning a humanoid robot made for entertainment. Technical specifications, capabilities, pricing and sales plans have not been disclosed yet. AgiBot has been using robots in entertainment for some time. At a show in February, more than 200 robots took part in twelve segments. Twenty-four Lingxi X2 robots opened the show with a dance that was controlled together. According to the manufacturer, a new youth version of the Lingxi X2 can see, understand speech and feel touch. It also displays more than 30 facial expression and movement effects and speaks more than 20 languages. The report comes from IT Home.",

@@ -1,6 +1,36 @@
 {
- "aktualisiert": "2026-12-27T21:51:11.683600+00:00",
+ "aktualisiert": "2026-12-28T13:41:38.423713+00:00",
  "meldungen": [
+  {
+   "titel": "Unitree veröffentlicht Software für Dex5-S: Stiftdrehen und Kamera-Fernsteuerung",
+   "text": "Unitree hat laut eigener Ankündigung vom 28. Dezember zwei Fähigkeiten der Roboterhand Dex5-S als Open Source freigegeben: das Drehen eines Stifts und die Fernsteuerung per Kamera. Das Stiftdrehen wurde in einer Simulation gelernt. Dort half ein Modell, Bewegungen und Kontakt zwischen Hand und Stift vorherzusagen. Durch Ausprobieren mit Belohnungen wurde die Steuerung verbessert. Am echten Roboter erkennt ein Sensor die Hand ohne Markierungen. Laut Firma drehen sich die Gelenke mit bis zu 402 Grad pro Sekunde (7,02 rad/s). Die Fernsteuerung kommt ohne Handschuhe und ohne spezielle Bewegungserfassung aus. Eine gewöhnliche Kamera erfasst die Handhaltung mit bis zu 30 Bildern pro Sekunde und steuert damit die 22 beweglichen Achsen, auch feine Fingerbewegungen.",
+   "art": "KI und Chips",
+   "bild": "greifer",
+   "original": "宇树全开源 Unitree Dex5-S 转笔与遥操新技能",
+   "quelle": "IT之家",
+   "link": "https://www.ithome.com/1/048/648.htm",
+   "datum": "2026-12-28T09:59:07+00:00"
+  },
+  {
+   "titel": "Chery setzt in Wuhu Roboter-Verkehrspolizisten ein, die Verstöße erkennen",
+   "text": "Laut dem Automobilmagazin Auto Bild regeln robotische Verkehrspolizisten in Wuhu bereits Kreuzungen. Wuhu ist der Hauptsitz von Chery. Mehr als 20 solcher Geräte sind im Einsatz. Der Typ SP-R1 ist 1,95 Meter groß, wiegt 112 Kilogramm und rollt auf vier Rädern statt auf Beinen. Er hat einen Laserscanner, sechs Kameras und einen Sensor für die Lage. Die Roboter sind an das Ampelnetz angeschlossen und geben mit einem Arm Handzeichen wie echte Beamte. Sie erkennen Fahrer elektrischer Zweiräder ohne Helm, fotografieren falsch parkende Autos und beantworten Fragen von Passanten. Ab dem Frühjahr 2026 sollen sie auch Rotlichtverstöße erfassen. Der Entwickler AiMOGA betont, die Geräte ersetzen keine Polizisten, sondern übernehmen Routinearbeit. Die Standorte legen die örtlichen Behörden fest.",
+   "art": "Regeln",
+   "bild": "robotaxi",
+   "original": "德媒探访奇瑞总部芜湖：惊叹机器人交警上街执勤，可识别未戴头盔、抓拍违停",
+   "quelle": "IT之家",
+   "link": "https://www.ithome.com/1/048/531.htm",
+   "datum": "2026-12-28T08:28:32+00:00"
+  },
+  {
+   "titel": "Dexmal veröffentlicht Open-Source-Basismodell DM1-Flash für Roboteraufgaben",
+   "text": "Das Unternehmen Dexmal hat das Basismodell DM1-Flash veröffentlicht und als Open-Source-Software frei zugänglich gemacht. Das Modell hat 5 Milliarden Parameter und soll Bilder, Sprachbefehle, logisches Schlussfolgern und Bewegungen gemeinsam lernen. Laut Unternehmen sind die Modelldaten und der Code für den Einsatz auf GitHub und Hugging Face verfügbar. In einem Test mit echten Robotern gab es bei 178 Aufgaben in 534 Durchläufen 336 Erfolge. Nach Firmenangaben entspricht das einer Quote von 62,92 Prozent. Der Vorgänger DM0.5 kam laut Dexmal auf 24,16 Prozent. Beim Stapeln von Gegenständen stieg die Quote von 15,8 auf 64,9 Prozent, bei Übergaben mit beiden Händen von 9,5 auf 57,1 Prozent. Laut Dexmal wurde das Modell mit mehr als einer Million Stunden Roboterdaten vortrainiert.",
+   "art": "KI und Chips",
+   "bild": "netz",
+   "original": "Dexmal Open-Sources DM1-Flash, a 5B Embodied Foundation Model for Robot Tasks",
+   "quelle": "Pandaily",
+   "link": "https://pandaily.com/dexmal-open-sources-dm1-flash-5b-embodied-foundation-model",
+   "datum": "2026-12-28T06:59:01+00:00"
+  },
   {
    "titel": "AgiBot will am 29. Dezember den humanoiden Roboter NORA vorstellen",
    "text": "AgiBot will den Roboter NORA am 29. Dezember um 14:30 Uhr vorstellen. Laut Unternehmen ist er ein weltweit erstes Roboter-Idol, also ein humanoider Roboter für Unterhaltung. Technische Daten, Fähigkeiten, Preis und Verkaufspläne sind noch nicht bekannt. AgiBot setzt Roboter schon länger in der Unterhaltung ein. Bei einer Show im Februar wirkten über 200 Roboter in zwölf Programmpunkten mit. 24 Roboter vom Typ Lingxi X2 eröffneten die Show mit einem Tanz, der gemeinsam gesteuert wurde. Laut Hersteller kann Lingxi X2 in einer neuen Jugendversion sehen, Sprache verstehen und Berührungen spüren. Zudem zeigt er über 30 Mimik- und Bewegungseffekte und spricht mehr als 20 Sprachen. Die Meldung stammt von IT Home.",

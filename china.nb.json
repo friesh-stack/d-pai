@@ -1,6 +1,39 @@
 {
- "aktualisiert": "2026-12-27T21:51:11.683600+00:00",
+ "aktualisiert": "2026-12-28T13:41:38.423713+00:00",
  "meldungen": [
+  {
+   "titel": "Unitree gir ut programvare for Dex5-S: Penndreiing og fjernstyring med kamera",
+   "text": "Unitree har ifølge egen kunngjøring fra 28. desember gjort to funksjoner for robothånden Dex5-S åpen kildekode: å dreie en penn og fjernstyring med kamera. Penndreiingen ble lært i en simulering. Der hjalp en modell til med å forutsi bevegelser og kontakten mellom hånd og penn. Ved å prøve seg fram med belønninger ble styringen forbedret. På den faktiske roboten gjenkjenner en sensor hånden uten markører. Ifølge selskapet kan leddene dreie seg med opptil 402 grader per sekund (7,02 rad/s). Fjernstyringen trenger ikke hansker eller spesielt utstyr for bevegelsesregistrering. Et vanlig kamera registrerer håndstillingen med opptil 30 bilder per sekund og styrer med det de 22 bevegelige aksene, også fine fingerbevegelser.",
+   "art": "KI und Chips",
+   "bild": "greifer",
+   "original": "宇树全开源 Unitree Dex5-S 转笔与遥操新技能",
+   "quelle": "IT之家",
+   "link": "https://www.ithome.com/1/048/648.htm",
+   "datum": "2026-12-28T09:59:07+00:00",
+   "de": "Unitree hat laut eigener Ankündigung vom 28. Dezember zwei Fähigkeiten der Roboterhand Dex5-S als Open Source freigegeben: das Drehen eines Stifts und die Fernsteuerung per Kamera. Das Stiftdrehen wurde in einer Simulation gelernt. Dort half ein Modell, Bewegungen und Kontakt zwischen Hand und Stift vorherzusagen. Durch Ausprobieren mit Belohnungen wurde die Steuerung verbessert. Am echten Roboter erkennt ein Sensor die Hand ohne Markierungen. Laut Firma drehen sich die Gelenke mit bis zu 402 Grad pro Sekunde (7,02 rad/s). Die Fernsteuerung kommt ohne Handschuhe und ohne spezielle Bewegungserfassung aus. Eine gewöhnliche Kamera erfasst die Handhaltung mit bis zu 30 Bildern pro Sekunde und steuert damit die 22 beweglichen Achsen, auch feine Fingerbewegungen."
+  },
+  {
+   "titel": "Chery tar i bruk robottrafikkbetjenter i Wuhu som avdekker lovbrudd",
+   "text": "Ifølge bilmagasinet Auto Bild regulerer robottrafikkbetjenter allerede kryss i Wuhu. Wuhu er hovedkontoret til Chery. Mer enn 20 slike enheter er i bruk. Modellen SP-R1 er 1,95 meter høy, veier 112 kilo og triller på fire hjul i stedet for å gå på bein. Den har en laserskanner, seks kameraer og en sensor for stillingen. Robotene er koblet til trafikklysnettet og gir håndtegn med en arm, slik ekte betjenter gjør. De registrerer førere av elektriske tohjulinger uten hjelm, fotograferer feilparkerte biler og svarer på spørsmål fra forbipasserende. Fra våren 2026 skal de også registrere rødlysbrudd. Utvikleren AiMOGA understreker at enhetene ikke erstatter politifolk, men tar seg av rutinearbeid. Plasseringen bestemmes av de lokale myndighetene.",
+   "art": "Regeln",
+   "bild": "robotaxi",
+   "original": "德媒探访奇瑞总部芜湖：惊叹机器人交警上街执勤，可识别未戴头盔、抓拍违停",
+   "quelle": "IT之家",
+   "link": "https://www.ithome.com/1/048/531.htm",
+   "datum": "2026-12-28T08:28:32+00:00",
+   "de": "Laut dem Automobilmagazin Auto Bild regeln robotische Verkehrspolizisten in Wuhu bereits Kreuzungen. Wuhu ist der Hauptsitz von Chery. Mehr als 20 solcher Geräte sind im Einsatz. Der Typ SP-R1 ist 1,95 Meter groß, wiegt 112 Kilogramm und rollt auf vier Rädern statt auf Beinen. Er hat einen Laserscanner, sechs Kameras und einen Sensor für die Lage. Die Roboter sind an das Ampelnetz angeschlossen und geben mit einem Arm Handzeichen wie echte Beamte. Sie erkennen Fahrer elektrischer Zweiräder ohne Helm, fotografieren falsch parkende Autos und beantworten Fragen von Passanten. Ab dem Frühjahr 2026 sollen sie auch Rotlichtverstöße erfassen. Der Entwickler AiMOGA betont, die Geräte ersetzen keine Polizisten, sondern übernehmen Routinearbeit. Die Standorte legen die örtlichen Behörden fest."
+  },
+  {
+   "titel": "Dexmal lanserer åpen basismodell DM1-Flash for robotoppgaver",
+   "text": "Selskapet Dexmal har lansert basismodellen DM1-Flash og gjort den tilgjengelig som åpen kildekode. Modellen har 5 milliarder parametere og skal lære å sammenstille bilder, talekommandoer, logisk resonnering og bevegelser. Ifølge selskapet finnes modelldataene og koden for bruk på GitHub og Hugging Face. I en test med ekte roboter ga 178 oppgaver til sammen 534 kjøringer, og 336 av dem var vellykkede. Selskapet oppgir at dette tilsvarer en suksessrate på 62,92 prosent. Forgjengeren DM0.5 nådde ifølge Dexmal 24,16 prosent. Ved stabling av gjenstander økte suksessraten fra 15,8 til 64,9 prosent, og ved overlevering med begge hender fra 9,5 til 57,1 prosent. Ifølge Dexmal ble modellen forhåndstrent på mer enn én million timer med robotdata.",
+   "art": "KI und Chips",
+   "bild": "netz",
+   "original": "Dexmal Open-Sources DM1-Flash, a 5B Embodied Foundation Model for Robot Tasks",
+   "quelle": "Pandaily",
+   "link": "https://pandaily.com/dexmal-open-sources-dm1-flash-5b-embodied-foundation-model",
+   "datum": "2026-12-28T06:59:01+00:00",
+   "de": "Das Unternehmen Dexmal hat das Basismodell DM1-Flash veröffentlicht und als Open-Source-Software frei zugänglich gemacht. Das Modell hat 5 Milliarden Parameter und soll Bilder, Sprachbefehle, logisches Schlussfolgern und Bewegungen gemeinsam lernen. Laut Unternehmen sind die Modelldaten und der Code für den Einsatz auf GitHub und Hugging Face verfügbar. In einem Test mit echten Robotern gab es bei 178 Aufgaben in 534 Durchläufen 336 Erfolge. Nach Firmenangaben entspricht das einer Quote von 62,92 Prozent. Der Vorgänger DM0.5 kam laut Dexmal auf 24,16 Prozent. Beim Stapeln von Gegenständen stieg die Quote von 15,8 auf 64,9 Prozent, bei Übergaben mit beiden Händen von 9,5 auf 57,1 Prozent. Laut Dexmal wurde das Modell mit mehr als einer Million Stunden Roboterdaten vortrainiert."
+  },
   {
    "titel": "AgiBot vil presentere den humanoide roboten NORA 29. desember",
    "text": "AgiBot vil presentere roboten NORA 29. desember klokken 14.30. Ifølge selskapet er den verdens første robotidol, altså en humanoid robot til underholdning. Tekniske data, funksjoner, pris og salgsplaner er ennå ikke kjent. AgiBot har lenge brukt roboter i underholdning. Under en forestilling i februar deltok over 200 roboter i tolv programposter. 24 roboter av typen Lingxi X2 åpnet showet med en dans som ble styrt felles. Ifølge produsenten kan Lingxi X2 i en ny ungdomsversjon se, forstå tale og kjenne berøring. I tillegg viser den over 30 mimikk- og bevegelseseffekter og snakker mer enn 20 språk. Meldingen er hentet fra IT Home.",
