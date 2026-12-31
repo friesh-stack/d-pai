@@ -1,6 +1,105 @@
 {
- "aktualisiert": "2026-12-30T12:16:16.605991+00:00",
+ "aktualisiert": "2026-12-31T12:43:48.045357+00:00",
  "meldungen": [
+  {
+   "titel": "China requires unique ID codes for civilian drones starting in 2027",
+   "text": "Starting January 1, 2027, China will require a mandatory national standard for the unique product identification code of civilian drones. According to IT Home, citing CCTV News, the code has 20 characters. For drones from a manufacturer, it consists of a four-digit manufacturer code, a four-digit model code and a twelve-digit serial number. Self-assembled devices get the fixed personal code DY00 and a sixteen-digit, automatically generated serial number. All drones made, sold or used in China must be registered in the product information system for civilian drones. The code must be displayed on the packaging and on the housing. Inside the device, it must be stored in nonvolatile memory, meaning memory that retains data without power, and protected by access controls.",
+   "art": "Regeln",
+   "bild": "werkbank",
+   "original": "无人机的 20 位“身份证”，民用无人驾驶航空器唯一产品识别码国家标准明日实施",
+   "quelle": "IT之家",
+   "link": "https://www.ithome.com/1/050/589.htm",
+   "datum": "2026-12-31T10:21:33+00:00",
+   "de": "Ab dem 1. Januar 2027 gilt in China eine verpflichtende nationale Norm für die eindeutige Produktkennung ziviler Drohnen. Laut IT Home, das sich auf CCTV News beruft, umfasst diese Kennung 20 Zeichen. Bei Drohnen eines Herstellers besteht sie aus einem vierstelligen Herstellercode, einem vierstelligen Modellcode und einer zwölfstelligen Seriennummer. Selbst zusammengebaute Geräte erhalten den festen Personenkode DY00 und eine sechzehnstellige, automatisch erzeugte Seriennummer. Alle in China hergestellten, verkauften oder genutzten Drohnen müssen im Produktinformationssystem für zivile Drohnen registriert werden. Die Kennung muss auf der Verpackung und am Gehäuse angebracht sein. Im Gerät ist sie in einem nichtflüchtigen Speicher abzulegen, also einem Speicher, der ohne Strom Daten behält, und durch Zugriffsrechte zu schützen."
+  },
+  {
+   "titel": "Delivery robots take over the last stretch to apartments in Chengdu",
+   "text": "In Chengdu in Sichuan province, delivery robots bring packages and food to the front doors of a large residential complex. In Wenjiang district, the complex includes 50 residential buildings with about 9,000 households, and it handles nearly 1,000 orders a day. The buildings are spread far apart. Drivers and couriers lose a lot of time searching for the right buildings and waiting for elevators. Since September, the property management has been using robots. They find their own way, avoid obstacles and work with elevators and door systems. Drivers and robots now take turns. According to IT Home, the robots run around the clock, even in rain and snow, and handle more than 500 orders a day.",
+   "art": "Selbstfahrend",
+   "bild": "robotaxi",
+   "original": "机器人送外卖上楼，骑手都发愁的 9000 户超大型小区打通配送“最后一百米”",
+   "quelle": "IT之家",
+   "link": "https://www.ithome.com/1/050/465.htm",
+   "datum": "2026-12-31T09:05:04+00:00",
+   "de": "In Chengdu in der Provinz Sichuan bringen Lieferroboter Pakete und Essen in einer großen Wohnanlage bis zur Haustür. Im Bezirk Wenjiang gehören zur Siedlung 50 Wohnhäuser mit rund 9000 Haushalten, dort gibt es fast 1000 Bestellungen am Tag. Die Gebäude liegen weit verstreut. Fahrer und Zusteller verlieren deshalb viel Zeit beim Suchen der Häuser und beim Warten auf Aufzüge. Seit September setzt die Hausverwaltung Roboter ein. Sie finden ihren Weg selbstständig, weichen Hindernissen aus und arbeiten mit Aufzügen und Türsystemen zusammen. Nun wechseln sich Fahrer und Roboter ab. Laut IT Home fahren die Roboter rund um die Uhr, auch bei Regen und Schnee, und schaffen über 500 Bestellungen am Tag."
+  },
+  {
+   "titel": "Report: Warehousing and industry lead in practical readiness of AI robots",
+   "text": "A report from TMTPost and BAAI, backed by JD Cloud, finds that the industry has passed its technical review. It rates 13 industries using scatter charts for feasibility and color maps for speed and value. Before that, it checks certification and ethical limits. Warehousing, logistics and industry perform best, since only there does high potential meet full benefit. Level L4 means one solution runs across several unrelated customers. In an October survey, 61.1% of 41 users named cost reduction as their main goal. Only 30.6% of 30 vendors said their solutions were suited to that. 63.4% of users expect to earn back their money within one to three years. Health care and elder care remain at L2 because certification, insurance and ability to pay are lacking.",
+   "art": "Industrie",
+   "bild": "autowerk",
+   "original": "三张图重排具身智能赛道：跑得快的未必值钱｜钛媒体研究院联合智源研究院发布《具身智能商业化落地白皮书 2026》",
+   "quelle": "TMTPost",
+   "link": "https://www.tmtpost.com/8259185.html",
+   "datum": "2026-12-31T08:29:49+00:00",
+   "de": "Laut Bericht von TMTPost und BAAI, unterstützt von JD Cloud, hat die Branche die technische Prüfung bestanden. Er bewertet 13 Branchen mit Punktdiagrammen zu Umsetzbarkeit und Farbkarten zu Tempo und Wert. Vorab prüft er Zulassung und ethische Grenzen. Am besten schneiden Lager, Logistik und Industrie ab, weil nur dort hohes Potenzial und voller Nutzen zusammenkommen. Stufe L4 heißt: Eine Lösung läuft bei mehreren, nicht verbundenen Kunden. Bei einer Umfrage im Oktober nannten 61,1 Prozent der 41 Anwender Kostensenkung als Hauptziel. Nur 30,6 Prozent der 30 Anbieter sahen ihre Lösungen dafür geeignet. 63,4 Prozent der Anwender erwarten, ihr Geld in ein bis drei Jahren zurückzuverdienen. Gesundheit und Pflege bleiben bei Stufe L2, weil Zulassung, Versicherung und Zahlungsfähigkeit fehlen."
+  },
+  {
+   "titel": "ViTai Robotics unveils VT-TacGlove data glove with tactile sensors",
+   "text": "ViTai Robotics unveiled the VT-TacGlove data glove on December 30. According to the company, it is the world's first glove to combine tactile sensors with image capture. The fingertip sensors are 2.8 mm thick on average. The glove captures tactile images, palm pressure and hand position at the same time. According to the manufacturer, the smallest measurable force is 0.01 N, fingertip accuracy is 1 mm and the sampling rate is 120 Hz. The data can be collected without a robot body and combined with the VT-Ego head camera. Previously, ViTai offered a gripper and a two-finger device. The company says it works with several leading customers and delivers the glove in batches. According to IT Home's December 31 report, ViTai has not yet announced the price, weight, battery life or sales date.",
+   "art": "KI und Chips",
+   "bild": "greifer",
+   "original": "ViTai Robotics Launches VT-TacGlove Visuotactile Data-Collection Glove",
+   "quelle": "Pandaily",
+   "link": "https://pandaily.com/vitai-robotics-vt-tacglove-visuotactile-data-collection-glove",
+   "datum": "2026-12-31T07:03:47+00:00",
+   "de": "ViTai Robotics hat am 30. Dezember den Datenhandschuh VT-TacGlove vorgestellt. Laut Firma ist er der weltweit erste Handschuh, der Tastsensoren mit Bildaufnahmen verbindet. Die Fingerkuppensensoren sind im Schnitt 2,8 mm dick. Er erfasst gleichzeitig Tastbilder, den Druck auf die Handfläche und die Lage der Hand. Laut Hersteller beträgt die kleinste messbare Kraft 0,01 N, die Genauigkeit der Fingerspitzen 1 mm und die Abtastrate 120 Hz. Die Daten lassen sich ohne Roboterkörper sammeln und mit der Kopfkamera VT-Ego kombinieren. Zuvor bot ViTai einen Greifer und ein Zweifingergerät an. Laut Firma arbeitet das Unternehmen mit mehreren führenden Kunden und liefert den Handschuh in Chargen. Preis, Gewicht, Akkulaufzeit und Verkaufstermin nannte ViTai laut IT Home vom 31. Dezember noch nicht."
+  },
+  {
+   "titel": "Amap releases ABot-Sim 0 simulation platform for robot training",
+   "text": "Amap, the location service owned by Alibaba, has released the ABot-Sim 0 simulation platform. It models objects, rooms and movement paths, meaning the routes a robot follows, and links training in simulation with deployment on real robots. The system reconstructs the shape and surface of an object from photos or videos. Moving parts, such as the opening angle of a microwave door, are modeled separately. Interiors can be created from images or 3D data, and shelves and lighting can be changed. According to Amap, the collection contains 3,520 object models and 34 editable interiors. Using about 1,000 purely synthetic training examples, one model achieved a 91.67 percent success rate in restocking and grasping shelves in a supermarket, according to the company.",
+   "art": "KI und Chips",
+   "bild": "netz",
+   "original": "Amap Releases ABot-Sim 0 Embodied Simulation Platform With Open 3D Asset Library",
+   "quelle": "Pandaily",
+   "link": "https://pandaily.com/amap-abot-sim-0-embodied-simulation-platform-3d-assets",
+   "datum": "2026-12-31T07:03:47+00:00",
+   "de": "Amap, der Standortdienst von Alibaba, hat die Simulationsplattform ABot-Sim 0 veröffentlicht. Sie bildet Objekte, Räume und Bewegungsbahnen ab, also die Wege, die ein Roboter abfährt, und verbindet das Training in der Simulation mit dem Einsatz auf echten Robotern. Aus Fotos oder Videos rekonstruiert das System Form und Oberfläche eines Gegenstands. Bewegliche Teile wie der Öffnungswinkel einer Mikrowellentür werden getrennt modelliert. Innenräume lassen sich aus Bildern oder 3D-Daten erstellen, Regale und Beleuchtung ändern. Laut Amap enthält die Sammlung 3.520 Objektmodelle und 34 bearbeitbare Innenräume. Mit rund 1.000 rein synthetischen Trainingsbeispielen erreichte ein Modell nach Firmenangaben im Supermarkt 91,67 Prozent Erfolg beim Auffüllen und Greifen von Regalen."
+  },
+  {
+   "titel": "Geely plans to deploy its EvaBot robot in certain scenarios starting in 2027",
+   "text": "Geely Auto says it plans to use its humanoid robot EvaBot, meaning one that resembles a human, in certain fields of application starting in 2027. Initially it is to handle workflows at the company's own manufacturing sites and sales outlets, according to a report from the Chinese outlet Cailian about an internal strategy presentation dated December 30. The automaker also named two other forms: EvaCar, an autonomous mobile space for private users, and EvaCab, a system made up of vehicles, an operating platform, power supply, maintenance and dispatch, meaning deployment planning, for operators in urban transportation. Geely also plans three business units covering energy, electronics and AI agents. The goal is to shift from a maker of intelligent manufacturing to an AI technology company.",
+   "art": "Humanoide",
+   "bild": "apollo",
+   "original": "Geely plans to deploy embodied robot EvaBot in specific scenarios in 2027, report says",
+   "quelle": "CnEVPost",
+   "link": "https://cnevpost.com/2026/12/31/geely-plans-deploy-robot-evabot-specific-scenarios-2027/?ref=rss",
+   "datum": "2026-12-31T01:30:57+00:00",
+   "de": "Geely Auto will laut Angaben des Unternehmens seinen humanoiden, also menschenähnlichen Roboter EvaBot ab 2027 in bestimmten Einsatzbereichen nutzen. Zunächst soll er Arbeitsabläufe in den eigenen Fertigungsstandorten und Verkaufsstellen übernehmen, so ein Bericht des chinesischen Mediums Cailian über eine interne Strategiepräsentation vom 30. Dezember. Daneben nannte der Autobauer zwei weitere Formen: EvaCar, einen autonomen mobilen Raum für Privatnutzer, und EvaCab, ein System aus Fahrzeugen, Betriebsplattform, Energieversorgung, Wartung und Disposition, also der Einsatzplanung, für Betreiber im Stadtverkehr. Außerdem plant Geely drei Geschäftsbereiche für Energie, Elektronik und KI-Agenten. Ziel ist der Wandel vom Hersteller intelligenter Fertigung zu einem KI-Technologieunternehmen."
+  },
+  {
+   "titel": "AI² Robotics unveils AlphaBrain 2.0 with long-term memory",
+   "text": "AI² Robotics published a technical report on AlphaBrain 2.0 on December 29, according to the company. It is a new foundation model for AI that controls robots, and the company says it will be released as open-source software. The company says the model posted top scores among comparable models on the RoboDojo and RoboTwin 2.0 tests. On RoboDojo, the score was 50.87, across 42 tasks and 6,300 simulation tests. On RoboTwin 2.0, the company reports an average success rate of 93.22 percent. The new memory module, SynapMem, accounts for about 1.6 percent of the model's internal parameters. The company says the memory now spans minutes to hours, reaching back about 2.4 hours.",
+   "art": "KI und Chips",
+   "bild": "rechenzentrum",
+   "original": "AI² Robotics Releases AlphaBrain 2.0 Embodied Model With Hour-Scale Memory",
+   "quelle": "Pandaily",
+   "link": "https://pandaily.com/ai2-robotics-alphabrain-2-embodied-model-hour-scale-memory",
+   "datum": "2026-12-30T07:23:11+00:00",
+   "de": "AI² Robotics hat nach eigenen Angaben am 29. Dezember einen technischen Bericht zu AlphaBrain 2.0 veröffentlicht. Das ist ein neues Basismodell für KI, die Roboter steuert. Das Unternehmen kündigt an, es als Open-Source-Software bereitzustellen. Laut Firma erzielte es in den Tests RoboDojo und RoboTwin 2.0 Bestwerte unter vergleichbaren Modellen. Bei RoboDojo lag der Wert bei 50,87, bei 42 Aufgaben und 6.300 Simulationstests. Bei RoboTwin 2.0 lag die mittlere Trefferquote laut Unternehmen bei 93,22 Prozent. Neu ist das Speichermodul SynapMem. Es macht rund 1,6 Prozent der internen Rechenwerte des Modells aus. Laut Unternehmen reicht das Gedächtnis nun von Minuten bis Stunden: bis etwa 2,4 Stunden zurück."
+  },
+  {
+   "titel": "Xiaomi unveils Xiaomi-Robotics-2 foundation model for robots",
+   "text": "Xiaomi introduced its Xiaomi-Robotics-2 foundation model on December 30. According to the company, it completed more than 200 tasks in unfamiliar settings using only voice commands, such as folding laundry or mopping the floor. On 48 tasks, it succeeded on average in 54.2 percent of attempts. On six tasks, it achieved more than twice as many successes as the best comparison model while using only 20 percent of the training data. In an automobile factory, two robots folded 3,294 boxes over 20 hours without a break. In a home test, a robot gathered clothes from the sofa, put them in the washing machine, and then folded or hung them up. It worked for more than 25 minutes without human help. Xiaomi plans to make the model freely available. It is not yet available for download.",
+   "art": "KI und Chips",
+   "bild": "netz",
+   "original": "Xiaomi Releases Xiaomi-Robotics-2 Embodied Model After 20-Hour Factory Run",
+   "quelle": "Pandaily",
+   "link": "https://pandaily.com/xiaomi-robotics-2-embodied-model-20-hour-factory-run",
+   "datum": "2026-12-30T07:23:08+00:00",
+   "de": "Xiaomi hat am 30. Dezember das Grundmodell Xiaomi-Robotics-2 vorgestellt. Laut Firma erledigte es in fremden Umgebungen über 200 Aufgaben nur anhand von Sprachbefehlen, etwa Wäsche falten oder den Boden wischen. Bei 48 Aufgaben gelang es im Schnitt in 54,2 Prozent der Versuche. Bei sechs Aufgaben erreichte es mit nur 20 Prozent der Trainingsdaten mehr als doppelt so viele Erfolge wie das beste Vergleichsmodell. In der Autofabrik falteten zwei Roboter 20 Stunden lang ohne Pause 3.294 Kartons. Im Haushaltstest sammelte ein Roboter Kleidung vom Sofa, legte sie in die Waschmaschine und faltete oder hängte sie weg. Er arbeitete mehr als 25 Minuten ohne menschliche Hilfe. Xiaomi plant, das Modell frei zugänglich zu machen. Bisher ist es noch nicht zum Herunterladen verfügbar."
+  },
+  {
+   "titel": "Horizon Robotics overtakes Nvidia in China's driver-assistance chip market",
+   "text": "The Chinese chipmaker Horizon Robotics overtook Nvidia for the first time in November in the number of chips installed monthly in cars in China. The chips power central control units for driver assistance systems that support the driver. According to market research firm NE Times, 282,002 chips were installed, a market share of 29.65 percent. The main reason is the Journey 6 chip series, which enables features such as navigation assistance in city traffic, even in less expensive cars. In total, Horizon Robotics has so far shipped 17 million Journey chips for just under 500 vehicle models from more than 40 brands. According to a report, BYD also plans to increase its stake in Horizon Robotics, with an investment of up to $100 million.",
+   "art": "KI und Chips",
+   "bild": "labor",
+   "original": "Horizon Robotics overtakes Nvidia in China’s advanced driver-assistance chip market",
+   "quelle": "TechNode",
+   "link": "https://technode.com/2026/12/30/horizon-robotics-overtakes-nvidia-in-chinas-advanced-driver-assistance-chip-market/",
+   "datum": "2026-12-30T06:18:44+00:00",
+   "de": "Der chinesische Chiphersteller Horizon Robotics hat im November erstmals Nvidia überholt, was die Zahl der monatlich in Autos verbauten Chips in China angeht. Die Chips steuern zentrale Steuergeräte für Assistenzsysteme, die den Fahrer unterstützen. Laut der Marktforschungsfirma NE Times wurden 282.002 Chips verbaut, ein Marktanteil von 29,65 Prozent. Hauptgrund ist die Chipreihe Journey 6. Sie ermöglicht Funktionen wie Navigationshilfe im Stadtverkehr auch in günstigeren Autos. Insgesamt hat Horizon Robotics bisher 17 Millionen Journey-Chips ausgeliefert, für knapp 500 Fahrzeugmodelle von über 40 Marken. Außerdem plant BYD laut Bericht, seine Beteiligung an Horizon Robotics auszubauen, mit einer Investition von bis zu 100 Millionen US-Dollar."
+  },
   {
    "titel": "Unitree open-sources Dex5-S software for pen spinning and camera teleoperation",
    "text": "According to Unitree's own announcement on December 28, the company has released two capabilities for its Dex5-S robotic hand as open source: spinning a pen and remote control through a camera. The pen-spinning skill was learned in a simulation, where a model helped predict movements and contact between the hand and the pen. Trial and error with rewards refined the control. On the real robot, a sensor recognizes the hand without markers. According to the company, the joints can rotate at up to 402 degrees per second (7.02 rad/s). Remote control works without gloves or special motion capture equipment. An ordinary camera captures hand posture at up to 30 frames per second and uses it to control the 22 movable axes, including fine finger movements.",
