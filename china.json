@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-31T12:43:48.045357+00:00",
+ "aktualisiert": "2027-01-01T13:12:12.333664+00:00",
  "meldungen": [
   {
    "titel": "China führt Pflicht-Kennung für zivile Drohnen ein, gültig ab 2027",
@@ -10,6 +10,16 @@
    "quelle": "IT之家",
    "link": "https://www.ithome.com/1/050/589.htm",
    "datum": "2026-12-31T10:21:33+00:00"
+  },
+  {
+   "titel": "Chinesische Roboter: Wie nah Humanoide und Haushaltsroboter dem Alltag kommen",
+   "text": "Ein Rückblick von TechNode fragt, wie nah Roboter dem Alltag sind. Bei einem Live-Video vom X-Humanoid-Ökosystemtag in Peking im Dezember bauten Tianyi-Roboter auf Rädern Chips und Batterien in Humanoide vom Typ Tiangong 3.0 ein. Dabei waren noch Menschen beteiligt. GigaAI zeigte im Mai den Haushaltsroboter SeeLight S1, der laut Firma kochen, Wäsche waschen und Betten machen kann. Testläufe in Wuhan sind für 2027 geplant. Der Zielpreis liegt laut Firma unter 100.000 Yuan. XPENG plant, den Humanoiden IRON Anfang 2027 als Verkaufshelfer zu testen. Investoren zweifeln jedoch: Die Aktie von Unitree fiel bis Mitte Oktober um mehr als 60 Prozent vom Höchststand. Geld für Firmen, die KI in körperlichen Robotern entwickeln, sank im Oktober und November um 57,3 Prozent gegenüber dem dritten Quartal.",
+   "art": "Humanoide",
+   "bild": "vorstadt",
+   "original": "From kung fu robots to the Microducks, 2026 offered clues about how close robots are to becoming part of everyday life | 2026 in Review",
+   "quelle": "TechNode",
+   "link": "https://technode.com/2026/12/31/from-kung-fu-robots-to-the-microducks-2026-offered-clues-about-how-close-robots-are-to-becoming-part-of-everyday-life-2026-in-review/",
+   "datum": "2026-12-31T09:16:47+00:00"
   },
   {
    "titel": "Lieferroboter übernehmen in Chengdu die letzte Strecke zu den Wohnungen",

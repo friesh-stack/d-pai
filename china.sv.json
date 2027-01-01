@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-31T12:43:48.045357+00:00",
+ "aktualisiert": "2027-01-01T13:12:12.333664+00:00",
  "meldungen": [
   {
    "titel": "Kina inför obligatorisk identifieringskod för civila drönare från 2027",
@@ -11,6 +11,17 @@
    "link": "https://www.ithome.com/1/050/589.htm",
    "datum": "2026-12-31T10:21:33+00:00",
    "de": "Ab dem 1. Januar 2027 gilt in China eine verpflichtende nationale Norm für die eindeutige Produktkennung ziviler Drohnen. Laut IT Home, das sich auf CCTV News beruft, umfasst diese Kennung 20 Zeichen. Bei Drohnen eines Herstellers besteht sie aus einem vierstelligen Herstellercode, einem vierstelligen Modellcode und einer zwölfstelligen Seriennummer. Selbst zusammengebaute Geräte erhalten den festen Personenkode DY00 und eine sechzehnstellige, automatisch erzeugte Seriennummer. Alle in China hergestellten, verkauften oder genutzten Drohnen müssen im Produktinformationssystem für zivile Drohnen registriert werden. Die Kennung muss auf der Verpackung und am Gehäuse angebracht sein. Im Gerät ist sie in einem nichtflüchtigen Speicher abzulegen, also einem Speicher, der ohne Strom Daten behält, und durch Zugriffsrechte zu schützen."
+  },
+  {
+   "titel": "Kinesiska robotar: Hur nära humanoider och hushållsrobotar är vardagen",
+   "text": "En tillbakablick från TechNode frågar hur nära robotarna är vardagen. Vid en livesändning från X-Humanoid-ekosystemdagen i Peking i december monterade Tianyi-robotar på hjul chips och batterier i humanoider av typen Tiangong 3.0. Människor var fortfarande inblandade. I maj visade GigaAI hushållsroboten SeeLight S1, som enligt företaget kan laga mat, tvätta kläder och bädda sängar. Testkörningar i Wuhan är planerade till 2027. Målpriset ligger enligt företaget under 100 000 yuan. XPENG planerar att i början av 2027 testa den humanoida roboten IRON som försäljningsassistent. Investerare är dock tveksamma. Aktien i Unitree föll med mer än 60 procent från toppnoteringen fram till mitten av oktober. Finansieringen till företag som utvecklar AI för fysiska robotar minskade i oktober och november med 57,3 procent jämfört med tredje kvartalet.",
+   "art": "Humanoide",
+   "bild": "vorstadt",
+   "original": "From kung fu robots to the Microducks, 2026 offered clues about how close robots are to becoming part of everyday life | 2026 in Review",
+   "quelle": "TechNode",
+   "link": "https://technode.com/2026/12/31/from-kung-fu-robots-to-the-microducks-2026-offered-clues-about-how-close-robots-are-to-becoming-part-of-everyday-life-2026-in-review/",
+   "datum": "2026-12-31T09:16:47+00:00",
+   "de": "Ein Rückblick von TechNode fragt, wie nah Roboter dem Alltag sind. Bei einem Live-Video vom X-Humanoid-Ökosystemtag in Peking im Dezember bauten Tianyi-Roboter auf Rädern Chips und Batterien in Humanoide vom Typ Tiangong 3.0 ein. Dabei waren noch Menschen beteiligt. GigaAI zeigte im Mai den Haushaltsroboter SeeLight S1, der laut Firma kochen, Wäsche waschen und Betten machen kann. Testläufe in Wuhan sind für 2027 geplant. Der Zielpreis liegt laut Firma unter 100.000 Yuan. XPENG plant, den Humanoiden IRON Anfang 2027 als Verkaufshelfer zu testen. Investoren zweifeln jedoch: Die Aktie von Unitree fiel bis Mitte Oktober um mehr als 60 Prozent vom Höchststand. Geld für Firmen, die KI in körperlichen Robotern entwickeln, sank im Oktober und November um 57,3 Prozent gegenüber dem dritten Quartal."
   },
   {
    "titel": "Leveransrobotar tar över den sista sträckan till lägenheterna i Chengdu",
